@@ -1,15 +1,25 @@
 {
-  "updated": "2026-11-30T13:46:50Z",
+  "updated": "2026-12-01T05:49:40Z",
   "source_note": "Automated aggregator; article titles and abstracts link to original publishers. Verify claims independently.",
   "news": [
     {
-      "title": "40-year-old nuclear fusion reactor code on trapping hot plasma solved - Interesting Engineering",
+      "title": "Scientists solve 40-year nuclear fusion reactor puzzle on trapping superheated plasma - Interesting Engineering",
       "date": "2026-11-30",
       "region": "Global",
       "tag": "Plasma",
       "source": "Interesting Engineering",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYm5VNk1femVQOENnUFZnQmxpR1I0TXdvRE9uM3NjSHVWVDdLTVAzRHZUeE9CdUd2U3JtNmd4THFaOHlaREJ5QXlGQXpiRmliTjFkMkxCNElPamN1b21pRmg0a0NuellBaUpVTEoySHBOdV9TS2hUTkhUaDZBSzVvNVF6ZlRDa25EQWkzUS1Gaw?oc=5",
-      "summary": "40-year-old nuclear fusion reactor code on trapping hot plasma solved Interesting Engineering",
+      "summary": "Scientists solve 40-year nuclear fusion reactor puzzle on trapping superheated plasma Interesting Engineering",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
+      "title": "Proxima Fusion completes first 3D radial plate for stellarator coil - Interesting Engineering",
+      "date": "2026-11-30",
+      "region": "Europe · Global",
+      "tag": "Plasma",
+      "source": "Interesting Engineering",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRWRrWmFYQUlQbDRmWFlhbkRhWlY3TkZYOC1SUlNCTGVBM3AtMUdHdXhzd0lqVnVIR3M2N283MWlFYUZVOFk2N3pDTlRXeFJJRk1fU2xoQmRkLXF6ZkF1VWxFRldyc2VtMkdQeTBxdlFLRHF0Yml3TVFXSHpTVW9Gamt5b3cxOVNxZ0E?oc=5",
+      "summary": "Proxima Fusion completes first 3D radial plate for stellarator coil Interesting Engineering",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -90,16 +100,6 @@
       "source": "ITER",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBONGZGeFlHcFItVUozanZnV0hMNnBSX3pDZEtjeUgtNFV0dzM1UGNuZDdnRjgyU3RkNm5MeVAtQVRuQWNENDBQNjlobF95NzZoWjZBYml6c0lUbnlXTG5wMjczRElIM0l6Z1RwNWJtTmtRZHhYeTRHeQ?oc=5",
       "summary": "An international gathering on fusion in Vienna ITER",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
-      "title": "The 330-tonne magnet built to cage a 150-million-degree plasma - Interesting Engineering",
-      "date": "2026-11-14",
-      "region": "Global",
-      "tag": "Magnets",
-      "source": "Interesting Engineering",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQkNJYmpyanNrZi14TUpuTjFDbi01M3ZINEhsWU5rWm91R2o4SGpOUWd1NHoyWG5GYnJKMEg4TlRoenRnNUNqMmxxeFlJclBDV2MtZGZvYmJTNVNKa0NNRXFQNmF2eHhjMHpTWmFsRkFkTFVXYllTU0MzTlFWaVViT3RGYi1abkh5TnRWMTd5NGYxZHNmUHBtdkhHcVBRSzl4MGNVZ09wYw?oc=5",
-      "summary": "The 330-tonne magnet built to cage a 150-million-degree plasma Interesting Engineering",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -243,13 +243,13 @@
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
-      "title": "Fusion companies sign agreements during Japan-Germany meeting - American Nuclear Society -- ANS",
+      "title": "US fusion reactor could unlock 24/7 power using helicon current drive - Interesting Engineering",
       "date": "2026-11-03",
-      "region": "Asia",
-      "tag": "Collaboration",
-      "source": "American Nuclear Society -- ANS",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRkQ0dVhzTlRoN212bDVoU19ON3llZkVUMjVXaFFXOHUyZXNOOHFzZnVVSmtXUVA3VC12QllWdC12a0ZURTZmRy1DMFlCT1FZQmhKNS00M2xNVGU2b0lTbEpJSUo4UENPc3JUSHNoSGhZc1Q1cGdyM3dWYlZ6ZFVlZUhoeFlHV1FHM09aYnVEV1hZWnNnd1hlcVYyRGlUU2NWcHQxLW9Ib3NLUFBYMjhr?oc=5",
-      "summary": "Fusion companies sign agreements during Japan-Germany meeting American Nuclear Society -- ANS",
+      "region": "North America",
+      "tag": "Global news",
+      "source": "Interesting Engineering",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORFN5LWlZQWhDT1NwZ3UzcnNmdk95T0hYdEYtdWpHeG1wcEVvdW9aaU53dTVJZmJabnFOREZGckFnb3JYN1dHTWUzX2FYV1Z3a040ajNxeVU1eTFrazZfdDJJWGxCV25aRDIycXFRZjB3MUlhVkdLS1lIcjNxVi1mZDhRRQ?oc=5",
+      "summary": "US fusion reactor could unlock 24/7 power using helicon current drive Interesting Engineering",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -264,6 +264,36 @@
     }
   ],
   "papers": [
+    {
+      "title": "Scalable Solvers for Implicit Eulerian Models of Magnetized Plasmas",
+      "date": "2026-11-30",
+      "field": "Simulation",
+      "level": "Preprint · check review status",
+      "url": "http://arxiv.org/abs/2611.40181v1",
+      "authors": "Mark F. Adams",
+      "summary": "Implicit Eulerian models of magnetized plasmas need GPU solvers for their stiff terms: the advection along the magnetic field, the field equation and the collisions. This paper describes such solvers in a discontinuous Galerkin co…",
+      "question": "What is new, what evidence is shown, and what are the limitations?"
+    },
+    {
+      "title": "Dynamics-Informed Adaptive Offline RL for Real-Time Tokamak Plasma Control",
+      "date": "2026-11-29",
+      "field": "Diagnostics",
+      "level": "Preprint · check review status",
+      "url": "http://arxiv.org/abs/2611.39335v1",
+      "authors": "Rohit Sonker, Xiaoyan Hu, Hiro Josep Farre Kaga et al.",
+      "summary": "Tracking plasma profiles, such as electron temperature and rotation, remains a challenging task in tokamak nuclear fusion. While RL-based approaches offer a promising path for multi-input-multi-output control systems, existing fra…",
+      "question": "What is new, what evidence is shown, and what are the limitations?"
+    },
+    {
+      "title": "Free-Boundary Multi-Fluid Tokamak Equilibria with Toroidal Rotation and Species Separation",
+      "date": "2026-11-27",
+      "field": "Simulation",
+      "level": "Preprint · check review status",
+      "url": "http://arxiv.org/abs/2611.38335v1",
+      "authors": "Xingyu Li, Huasheng Xie, Lai Wei et al.",
+      "summary": "We develop MFEQ-FB, an axisymmetric solver that calculates species separation and the plasma boundary self-consistently by extending a reduced rotating multi-fluid model to free-boundary equilibria. Numerical verification recovers…",
+      "question": "What is new, what evidence is shown, and what are the limitations?"
+    },
     {
       "title": "Investigating the mechanisms behind current redistribution and energy transport in magnetic flux pumping scenarios: long-term saturated dynamics",
       "date": "2026-11-27",
@@ -452,36 +482,6 @@
       "url": "http://arxiv.org/abs/2611.23895v1",
       "authors": "Wenbin Liu, Jinping Qian, Long Zeng et al.",
       "summary": "The tokamak, one of the mainstream approaches to magnetic confinement in nuclear fusion devices, will be the first approach to reach reactor class prototyping. Plasma start-up is expected to be more challenging in large supercondu…",
-      "question": "What is new, what evidence is shown, and what are the limitations?"
-    },
-    {
-      "title": "Analytic guiding center formulas for bounce-transit motion in a concentric circular, finite inverse aspect ratio tokamak geometry",
-      "date": "2026-11-17",
-      "field": "Plasma physics",
-      "level": "Preprint · check review status",
-      "url": "http://arxiv.org/abs/2611.23481v1",
-      "authors": "Cole D. Stephens, Xavier Garbet, Frank Jenko",
-      "summary": "Bounce-transit motion in concentric circular magnetic geometry is typically analyzed in the limit that the inverse aspect ratio, $\\varepsilon$, is small. We prove that this approximation is not necessary to study a concentric circ…",
-      "question": "What is new, what evidence is shown, and what are the limitations?"
-    },
-    {
-      "title": "Effect of scrape-off losses and current flattening on runaway electron dynamics in ARC",
-      "date": "2026-11-17",
-      "field": "Materials",
-      "level": "Preprint · check review status",
-      "url": "http://arxiv.org/abs/2611.23412v1",
-      "authors": "William Weeks, István Pusztai, Ida Ekmark et al.",
-      "summary": "Disruptions in high-current tokamaks, such as ARC, may result in megaampere-scale runaway electron currents. In this work, we evaluate mitigation strategies via massive material injection, accounting for the combined impact of scr…",
-      "question": "What is new, what evidence is shown, and what are the limitations?"
-    },
-    {
-      "title": "Modeling of basic physics issues in toroidal pinches and tools for performance control",
-      "date": "2026-11-17",
-      "field": "Simulation",
-      "level": "Preprint · check review status",
-      "url": "http://arxiv.org/abs/2611.22435v1",
-      "authors": "S. Cappello, D. Bonfiglio, Di Giannatale et al.",
-      "summary": "Nonlinear modelling has improved significantly in dealing with physics issues encountered in magnetically confined toroidal pinches, such as the Reversed Field Pinch and Tokamak configurations. Here, recent results relevant to the…",
       "question": "What is new, what evidence is shown, and what are the limitations?"
     }
   ]
