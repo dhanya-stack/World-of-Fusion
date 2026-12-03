@@ -1,15 +1,35 @@
 {
-  "updated": "2026-12-02T13:07:14Z",
+  "updated": "2026-12-03T17:20:01Z",
   "source_note": "Automated aggregator; article titles and abstracts link to original publishers. Verify claims independently.",
   "news": [
     {
-      "title": "Scientists solve 40-year nuclear fusion reactor puzzle on trapping superheated plasma - Interesting Engineering",
+      "title": "Fusion energy: EU leads research, China drives innovation, the US tops investments - EU Science Hub",
+      "date": "2026-12-03",
+      "region": "Asia",
+      "tag": "Policy",
+      "source": "EU Science Hub",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTWFSOWVVX3BGRTVsVEoySTNuOGZUOGFDRXVBaWp5QklQLTRTTkNjQk1zZ1NRODhuVzhiUzZKbTlCUEdFRjEycEMwc2U0VnF5OU16QmhFMjBnZzNqcHlfVldXTVNxMDVyR09ZME44VjQ4bzd6VHhsNW9PVmsxY0ZETnZ2SFN3eWMxdFppVURHUXFsTmhScE16WWpHZTczRFU2cVRiVS1WbTRvTjVSMEN2QlJkVXZCV3JxTDVFLU9LeGpzS0RPU19hM3ZrWGc1N2VuYURxOWtTTXdSTXVkZGw3cEJkdmNYSGtZ?oc=5",
+      "summary": "Fusion energy: EU leads research, China drives innovation, the US tops investments EU Science Hub",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
+      "title": "Record-breaking 6-tesla US magnet could unlock next-gen fusion reactors, colliders - Interesting Engineering",
+      "date": "2026-12-03",
+      "region": "North America",
+      "tag": "Magnets",
+      "source": "Interesting Engineering",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcGpBMWNTSFFMMFNFYmJ1Wk9VekxDZG02T0lHcVIxaHhsY2ZLZXltMl8xdUp2SUZWS19TT3VlOWdZQXFNbGxoUG42ejJxMUZUZ2JUYUlLdUJ5OWswWnNGRnFIbEhrcUdtNHpPLXdybjNZd01GUzFreW9yMnhuUkFub1ZzWU5Jdw?oc=5",
+      "summary": "Record-breaking 6-tesla US magnet could unlock next-gen fusion reactors, colliders Interesting Engineering",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
+      "title": "40-year-old nuclear fusion reactor code on trapping hot plasma solved - Interesting Engineering",
       "date": "2026-11-30",
       "region": "Global",
       "tag": "Plasma",
       "source": "Interesting Engineering",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYm5VNk1femVQOENnUFZnQmxpR1I0TXdvRE9uM3NjSHVWVDdLTVAzRHZUeE9CdUd2U3JtNmd4THFaOHlaREJ5QXlGQXpiRmliTjFkMkxCNElPamN1b21pRmg0a0NuellBaUpVTEoySHBOdV9TS2hUTkhUaDZBSzVvNVF6ZlRDa25EQWkzUS1Gaw?oc=5",
-      "summary": "Scientists solve 40-year nuclear fusion reactor puzzle on trapping superheated plasma Interesting Engineering",
+      "summary": "40-year-old nuclear fusion reactor code on trapping hot plasma solved Interesting Engineering",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -50,26 +70,6 @@
       "source": "Phys.org",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBITFpHS0hrdUlRSTJWUHNLVnEwSmZtLW5kVW5DUnB3WnpaLTllU3IwZHF1bmFVckhPWDhmTDE4WHRDbDg5X1NNejIzWjlXQjNTWEozNVpPZ25rckp2bGtDd0VVSVBmQWhGOGZwZGdmbnJpcXhzdEdzOQ?oc=5",
       "summary": "Theory explains how fusion plasmas enter a state of improved energy confinement, solving a 40-year puzzle Phys.org",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
-      "title": "Pacific Fusion secures key licence for New Mexico campus - World Nuclear News",
-      "date": "2026-11-20",
-      "region": "North America",
-      "tag": "Global news",
-      "source": "World Nuclear News",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNm11bmoxb1QtU21sSlpFeE51VElQbHM4blhoams1bTc1MGNuWG9obDl1SkNrM3V5WTNzSFhuQ1ZQb2psR08xX1hXcVFvOUdEeFI1WWJHd1JPclR6SUxQLU8zTVdEbFJFNExCS0RiRjJDeEFxU3VWR2M5bmdyU2w5d2N2Vms4M0ZNb2pZbUxudURKaXp0VUtLS0szRGc?oc=5",
-      "summary": "Pacific Fusion secures key licence for New Mexico campus World Nuclear News",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
-      "title": "France Announces National Fusion Energy Strategy - Fusion Industry Association",
-      "date": "2026-11-18",
-      "region": "Europe · Global",
-      "tag": "Global news",
-      "source": "Fusion Industry Association",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSHRsVEplVWsxSmFEYy1yU0h1blgydVBBVXlsN1RDOERGVzNIcTJYUkZ0VGctYTQ0YmVvVVljdkJ6TExWY2lYeGpPUFZIYmZ4NTdCUXRBZlBMWFRxQ0Y5MUFNY2xIR1JjZXZxOHVDT05tUVFacFJBUmRHbkxObGl0ajBnTHE0OTBrY0ZxMUoxaG5tRHcwN3c?oc=5",
-      "summary": "France Announces National Fusion Energy Strategy Fusion Industry Association",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -213,16 +213,6 @@
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
-      "title": "Nuclear fusion reactor gets massive 13-ton beam box to achieve 108 million °F - Interesting Engineering",
-      "date": "2026-11-05",
-      "region": "Global",
-      "tag": "Global news",
-      "source": "Interesting Engineering",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSHVVc3pyWEJpR005cV9NUUtLVnluRk9XTVEwaTQzWXBwRnJnaWQxLTZEZkFHNWZEdnFfQldfZE9PWUgteUlSYm1wTE02WkNJVmFVem9QQ2JUYk1BRm96am51U1FOZThxbXNXR2RibnNVZjZKQWMyanZJZDh2NXhQUWRmN0NtUTEtUFFTSm53NHFBUTR6Y0s0bF9ybmhBQTJlRndGT2Y0U09ZamVidHZzNnNWQUZqS2N4dEE?oc=5",
-      "summary": "Nuclear fusion reactor gets massive 13-ton beam box to achieve 108 million °F Interesting Engineering",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
       "title": "Korea Institute of Fusion Energy launches fusion and marine MSR R&D from 2027 - DongA Science - DongA Science",
       "date": "2026-11-05",
       "region": "Asia",
@@ -261,9 +251,119 @@
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQd3VZS1cwcW1TNE1Xa3VWVmJuVXB4VzU5eERsLURvMlVKZERFWEk4TDlBeWNhUkswTG1PRWpiYm45anJkTU1wZHJXT2pPZHVBdTVJakZKbWFoMldNQ1EtandtZnVtcHhiNnhfQmxUZHowbUhKQmhIZ3FtMVpVMTd2ZG9YMUFJbnIzNnNxb0ptU19HLTROTllCbA?oc=5",
       "summary": "Heat raised for UK's MAST Upgrade fusion machine World Nuclear News",
       "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
+      "title": "Nuclear fusion reactor gets massive 13-ton beam box to achieve 108 million °F - Interesting Engineering",
+      "date": "2026-11-04",
+      "region": "Global",
+      "tag": "Global news",
+      "source": "Interesting Engineering",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObFhveW1kLThRdUVhV2RJcXE2cEd6N05RUEV4TWFuY2FYRnR0TkZ2MGZxVHhxNzM4ZTNNUm5XRXdMOTRWbmFYdklLTEJueExlWTlIWlB4Y3FhZnhQQkdJbHpFdXdUQVF5NzY1MGF4cDNkcXBiOFZsTGJuME12YUFyd0x5LXU?oc=5",
+      "summary": "Nuclear fusion reactor gets massive 13-ton beam box to achieve 108 million °F Interesting Engineering",
+      "why": "Aggregation: check the original reporting and publication date."
     }
   ],
   "papers": [
+    {
+      "title": "Frequency-selective initial-value calculation of Alfvén eigenmodes and quasimodes with arbitrary fast-ion distributions",
+      "date": "2026-12-02",
+      "field": "Simulation",
+      "level": "Preprint · check review status",
+      "url": "http://arxiv.org/abs/2612.04075v1",
+      "authors": "Zeyu Cai, Yutian Ren, Huasheng Xie et al.",
+      "summary": "Coherent Alfvén modes can resonate with fast ions in fusion plasmas and affect their transport. Physical-time initial-value simulations favour the branch with the largest net growth rate, making it difficult to separate subdominan…",
+      "question": "What is new, what evidence is shown, and what are the limitations?"
+    },
+    {
+      "title": "Magnetohydrodynamic Investigations of the Magnetic Mirror Dipole",
+      "date": "2026-12-02",
+      "field": "Simulation",
+      "level": "Preprint · check review status",
+      "url": "http://arxiv.org/abs/2612.03225v1",
+      "authors": "Li Jinhai, Wang Jiejun, Liu Teng et al.",
+      "summary": "Magnetic dipole has long been widely recognized as highly promising confinement platforms for fusion research. Nevertheless, this configuration still encounters a set of persistent, unresolved engineering bottlenecks, including ro…",
+      "question": "What is new, what evidence is shown, and what are the limitations?"
+    },
+    {
+      "title": "Plasma Radiation Studies During Inductively Driven Pellet-Induced Disruption Mitigation Experiments on the ADITYA-U Tokamak",
+      "date": "2026-12-01",
+      "field": "Diagnostics",
+      "level": "Preprint · check review status",
+      "url": "http://arxiv.org/abs/2612.01819v1",
+      "authors": "Ashok K. Kumawat, Santosh P. Pandya, Praveena Kumari et al.",
+      "summary": "Disruption mitigation experiments using heavy solid impurities were carried out to investigate the reduction in heat loads on plasma-facing components by radiating the stored plasma energy and externally supplied energy, which is…",
+      "question": "What is new, what evidence is shown, and what are the limitations?"
+    },
+    {
+      "title": "A density-free path to ignition from integrated transport and plasma-wall interaction",
+      "date": "2026-12-01",
+      "field": "Stellarator",
+      "level": "Preprint · check review status",
+      "url": "http://arxiv.org/abs/2612.01751v1",
+      "authors": "Jiaxing Liu, Ping Zhu, Dominique Franck Escande",
+      "summary": "The attainable density of a burning plasma set by the coupled evolution of heat transport, impurity radiation, and plasma-wall interaction has been found well above the Greenwald limit in a tokamak regime. Increased fuel density s…",
+      "question": "What is new, what evidence is shown, and what are the limitations?"
+    },
+    {
+      "title": "Synergistic Effects of Neoclassical Dynamics and Pitch-Angle Scattering on Runaway Electron Avalanche",
+      "date": "2026-12-01",
+      "field": "Simulation",
+      "level": "Preprint · check review status",
+      "url": "http://arxiv.org/abs/2612.01500v1",
+      "authors": "Qihang Li, Yiwei Deng, Zhaoke Yu et al.",
+      "summary": "The exponential growth of high-energy runaway electron populations during disruption events poses a significant challenge to the safe operation of tokamak fusion reactors. Accurate prediction of this avalanche multiplication proce…",
+      "question": "What is new, what evidence is shown, and what are the limitations?"
+    },
+    {
+      "title": "GyroSplat: Direct and Differentiable Linear Representations of Plasma Turbulence",
+      "date": "2026-12-01",
+      "field": "Simulation",
+      "level": "Preprint · check review status",
+      "url": "http://arxiv.org/abs/2612.01444v1",
+      "authors": "Gerald Gutenbrunner, Andreas Radler, Gianluca Galletti et al.",
+      "summary": "Gyrokinetic simulations model the plasma turbulence governing heat transport in magnetically confined fusion devices. Due to their 5D nature, these simulations are computationally expensive and produce massive data volumes, with a…",
+      "question": "What is new, what evidence is shown, and what are the limitations?"
+    },
+    {
+      "title": "High-yield design options for a next-generation indirect-drive inertial confinement fusion facility",
+      "date": "2026-11-30",
+      "field": "Simulation",
+      "level": "Preprint · check review status",
+      "url": "http://arxiv.org/abs/2612.00400v1",
+      "authors": "C. R. Weber, D. S. Clark, S. Davidovits et al.",
+      "summary": "Indirect drive on a future 10 MJ, 351 nm laser facility would deliver high fusion yields well above those demonstrated on the National Ignition Facility (NIF). The predictions for performance depend on the available fuel mass, and…",
+      "question": "What is new, what evidence is shown, and what are the limitations?"
+    },
+    {
+      "title": "Diffusion Priors for Plasma Tomography: Bayesian Data-Driven Methods Applied to Soft X-Ray Reconstruction",
+      "date": "2026-11-30",
+      "field": "Diagnostics",
+      "level": "Preprint · check review status",
+      "url": "http://arxiv.org/abs/2611.41488v1",
+      "authors": "Daniele Hamm, Youssef Haouchat, Christian Theiler",
+      "summary": "Plasma emissivity reconstruction from tomographic data is a severely ill-posed problem. Established approaches rely on penalized likelihood formulations (including Bayesian ones) or, more recently, deep learning. The former are ro…",
+      "question": "What is new, what evidence is shown, and what are the limitations?"
+    },
+    {
+      "title": "Resonant theory with asymptotic-transit effects of toroidal ion-temperature-gradient instability in general geometry",
+      "date": "2026-11-30",
+      "field": "Stellarator",
+      "level": "Preprint · check review status",
+      "url": "http://arxiv.org/abs/2611.41271v1",
+      "authors": "M. C. L. Morren, M. J. Pueschel, J. H. E. Proll et al.",
+      "summary": "Based on an asymptotic expansion for weak parallel-streaming effects, we derive a simplified dispersion relation for the curvature-driven ion-temperature gradient (ITG) instability in the adiabatic-electron limit. The theory is va…",
+      "question": "What is new, what evidence is shown, and what are the limitations?"
+    },
+    {
+      "title": "Efficient Single-Stage Stellarator Optimization via a Modified Alternating Direction Method of Multipliers",
+      "date": "2026-11-30",
+      "field": "Stellarator",
+      "level": "Preprint · check review status",
+      "url": "http://arxiv.org/abs/2611.40936v1",
+      "authors": "Junzhe Liu, Haotian Chen, Xishuo Wei",
+      "summary": "Designing stellarator magnetic fields with favorable confinement properties and practical coils is a challenging task. This design problem can be formulated as either a two-stage or a single-stage numerical optimization problem. T…",
+      "question": "What is new, what evidence is shown, and what are the limitations?"
+    },
     {
       "title": "Scalable Solvers for Implicit Eulerian Models of Magnetized Plasmas",
       "date": "2026-11-30",
@@ -382,106 +482,6 @@
       "url": "http://arxiv.org/abs/2611.31486v1",
       "authors": "Santiago A. Cadena, Andrea Merlo",
       "summary": "In high-dimensional, PDE-constrained design, interpolating between known feasible solutions can reveal trade-offs without repeating expensive optimization campaigns. In stellarator design for fusion energy, direct interpolation of…",
-      "question": "What is new, what evidence is shown, and what are the limitations?"
-    },
-    {
-      "title": "Bypassing the Nanoampere Limit: A Thick-Target Methodology for Ultra-Low-Energy Resonances in the $^{11}$B(p,$α$)2$α$ Reaction",
-      "date": "2026-11-23",
-      "field": "Diagnostics",
-      "level": "Preprint · check review status",
-      "url": "http://arxiv.org/abs/2611.30439v1",
-      "authors": "Xu-Yang Luo, Wen-Qing Wei, Shi-zheng Zhang et al.",
-      "summary": "Precise measurements of the low-energy cross section for the $^{11}$B(p,$α$)2$α$ reaction is critical for nuclear astrophysics and fusion energy research, yet such measurements are experimentally demanding due to the reaction's ex…",
-      "question": "What is new, what evidence is shown, and what are the limitations?"
-    },
-    {
-      "title": "Single-Shot Single-Stage Stellarators",
-      "date": "2026-11-21",
-      "field": "Stellarator",
-      "level": "Preprint · check review status",
-      "url": "http://arxiv.org/abs/2611.29090v1",
-      "authors": "Pedro F. Gil, Lanke Fu, Alan A. Kaptanoglu",
-      "summary": "In stellarator design, the plasma and the coils are so geometrically complex that they are usually designed separately, so that a high-performance plasma may be impossible to reproduce with coils that can actually be manufactured…",
-      "question": "What is new, what evidence is shown, and what are the limitations?"
-    },
-    {
-      "title": "CNN-Based Locked Mode Detection and Prospects for Prediction Utilizing Density Fluctuation Signals",
-      "date": "2026-11-20",
-      "field": "Diagnostics",
-      "level": "Preprint · check review status",
-      "url": "http://arxiv.org/abs/2611.28266v1",
-      "authors": "Randall Clark, Maxim Nurgaliev, Georgy Subbotin et al.",
-      "summary": "The deceleration of Magnetohydrodynamic (MHD) modes in tokamak plasmas is an observed behavior commonly associated with growing mode amplitude. As rotating MHD modes decelerate to a non-rotating state, they can form Locked Modes (…",
-      "question": "What is new, what evidence is shown, and what are the limitations?"
-    },
-    {
-      "title": "Hot-Layer Ignition in High-Gain Inertial Confinement Fusion",
-      "date": "2026-11-20",
-      "field": "Simulation",
-      "level": "Preprint · check review status",
-      "url": "http://arxiv.org/abs/2611.27760v1",
-      "authors": "M. Lourmande, B. Canaud",
-      "summary": "Ignition of the shocked deuterium tritium shell is identified during the thermonuclear combustion of very high-gain targets in inertial confinement fusion (ICF). This mechanism is due to the local energy deposition of the fusion a…",
-      "question": "What is new, what evidence is shown, and what are the limitations?"
-    },
-    {
-      "title": "Edge transport mechanisms in small-ELM and type-I ELM regimes at JET using global gyrokinetic simulations",
-      "date": "2026-11-20",
-      "field": "Simulation",
-      "level": "Preprint · check review status",
-      "url": "http://arxiv.org/abs/2611.27566v1",
-      "authors": "Mattia Dicorato, Jeronimo Garcia, Tobias Görler et al.",
-      "summary": "To explore tokamak operating regimes that combine high energy confinement with edge dynamics relevant for ITER, new regimes with small edge-localized modes (ELMs), referred to as baseline small-ELM (BSE), have been obtained at JET…",
-      "question": "What is new, what evidence is shown, and what are the limitations?"
-    },
-    {
-      "title": "A conservative latent neural ODE for stiff collisional-radiative plasma kinetics",
-      "date": "2026-11-20",
-      "field": "Simulation",
-      "level": "Preprint · check review status",
-      "url": "http://arxiv.org/abs/2611.27027v1",
-      "authors": "Xuping Xie, Xianzhu Tang, Qi Tang",
-      "summary": "Collisional-radiative (CR) models govern the non equilibrium population kinetics of partially ionized plasmas and are a dominant cost in integrated edge and divertor plasma simulations, where a stiff system of dozens to thousands…",
-      "question": "What is new, what evidence is shown, and what are the limitations?"
-    },
-    {
-      "title": "How zonal states beat-driven by Alfven eigenmodes stabilize micro-turbulence in tokamak plasmas",
-      "date": "2026-11-19",
-      "field": "Simulation",
-      "level": "Preprint · check review status",
-      "url": "http://arxiv.org/abs/2611.25571v1",
-      "authors": "Liu Chen, Zhiyong Qiu, Tiancheng Liu et al.",
-      "summary": "The effects of zonal states (ZS) beat-driven by Alfven eigenmodes (AEs) on micro-turbulence stability are investigated; taking toroidal Alfven eigenmode (TAE) and ion temperature gradient mode (ITG) as an example. The analysis is…",
-      "question": "What is new, what evidence is shown, and what are the limitations?"
-    },
-    {
-      "title": "The role of externally-driven density fluctuations in the enhancement of beam spray",
-      "date": "2026-11-18",
-      "field": "Simulation",
-      "level": "Preprint · check review status",
-      "url": "http://arxiv.org/abs/2611.24914v1",
-      "authors": "Kyle R. McMillen, Ian D. Min-Roberts, Russell K. Follett et al.",
-      "summary": "Speckled laser beams, commonly used to ionize and heat plasma for inertial confinement fusion and high-energy-density experiments, are shown to drive long-wavelength plasma-density fluctuations that induce beam spray in other lase…",
-      "question": "What is new, what evidence is shown, and what are the limitations?"
-    },
-    {
-      "title": "Moment-Fourier approach to parallel closures and transport for a toroidally confined multi-ion plasma",
-      "date": "2026-11-18",
-      "field": "Diagnostics",
-      "level": "Preprint · check review status",
-      "url": "http://arxiv.org/abs/2611.24293v1",
-      "authors": "Jeong-Young Ji",
-      "summary": "We develop a multi-ion closure framework for tokamak plasmas by solving the drift-kinetic equation using the moment-Fourier method. The model extends our previous single-ion formulation to plasmas containing multiple ion species a…",
-      "question": "What is new, what evidence is shown, and what are the limitations?"
-    },
-    {
-      "title": "DIVO: a direct divertor configuration plasma start-up scheme aimed at tokamak fusion reactors",
-      "date": "2026-11-18",
-      "field": "Materials",
-      "level": "Preprint · check review status",
-      "url": "http://arxiv.org/abs/2611.23895v1",
-      "authors": "Wenbin Liu, Jinping Qian, Long Zeng et al.",
-      "summary": "The tokamak, one of the mainstream approaches to magnetic confinement in nuclear fusion devices, will be the first approach to reach reactor class prototyping. Plasma start-up is expected to be more challenging in large supercondu…",
       "question": "What is new, what evidence is shown, and what are the limitations?"
     }
   ]
