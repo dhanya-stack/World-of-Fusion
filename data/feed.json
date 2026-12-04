@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T13:47:27Z",
+  "updated": "2026-12-04T22:31:47Z",
   "source_note": "Automated aggregator; article titles and abstracts link to original publishers. Verify claims independently.",
   "news": [
     {
@@ -23,6 +23,16 @@
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
+      "title": "ITER vacuum vessel exempted from fission-based regulation - American Nuclear Society -- ANS",
+      "date": "2026-12-04",
+      "region": "North America",
+      "tag": "Engineering",
+      "source": "American Nuclear Society -- ANS",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTm5oeGVqWnF0VFdQenpuTTdEa2E3OWpva1AzZExHcUNpd3dtanFjZjBZVUw5MGdRaWM2aC1MTTF4SGo5aHBPblRmTDlhMnc3ZkM4Rko3c0JVTmJFdjNUNGFhb1k2TDhCaVk4ZG1OZFV5SnhWT1gtUDV3SmprQ1lWZGRnU2g4WUxnT3VCSmJpRjVVRXg3V3BPM1kxRQ?oc=5",
+      "summary": "ITER vacuum vessel exempted from fission-based regulation American Nuclear Society -- ANS",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
       "title": "Fusion energy: EU leads research, China drives innovation, the US tops investments - EU Science Hub",
       "date": "2026-12-03",
       "region": "Asia",
@@ -30,16 +40,6 @@
       "source": "EU Science Hub",
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTWFSOWVVX3BGRTVsVEoySTNuOGZUOGFDRXVBaWp5QklQLTRTTkNjQk1zZ1NRODhuVzhiUzZKbTlCUEdFRjEycEMwc2U0VnF5OU16QmhFMjBnZzNqcHlfVldXTVNxMDVyR09ZME44VjQ4bzd6VHhsNW9PVmsxY0ZETnZ2SFN3eWMxdFppVURHUXFsTmhScE16WWpHZTczRFU2cVRiVS1WbTRvTjVSMEN2QlJkVXZCV3JxTDVFLU9LeGpzS0RPU19hM3ZrWGc1N2VuYURxOWtTTXdSTXVkZGw3cEJkdmNYSGtZ?oc=5",
       "summary": "Fusion energy: EU leads research, China drives innovation, the US tops investments EU Science Hub",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
-      "title": "Record-breaking 6-tesla US magnet could unlock next-gen fusion reactors, colliders - Interesting Engineering",
-      "date": "2026-12-03",
-      "region": "North America",
-      "tag": "Magnets",
-      "source": "Interesting Engineering",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcGpBMWNTSFFMMFNFYmJ1Wk9VekxDZG02T0lHcVIxaHhsY2ZLZXltMl8xdUp2SUZWS19TT3VlOWdZQXFNbGxoUG42ejJxMUZUZ2JUYUlLdUJ5OWswWnNGRnFIbEhrcUdtNHpPLXdybjNZd01GUzFreW9yMnhuUkFub1ZzWU5Jdw?oc=5",
-      "summary": "Record-breaking 6-tesla US magnet could unlock next-gen fusion reactors, colliders Interesting Engineering",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -63,13 +63,13 @@
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
-      "title": "A Novel Path to Self-Heating Plasma for Fusion Ignition - Department of Energy (.gov)",
+      "title": "Japan's 57 firms form alliance to build nuclear fusion reactor by 2030s - Reuters",
       "date": "2026-11-30",
-      "region": "Global",
-      "tag": "Plasma",
-      "source": "Department of Energy (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUWNqZHlWVXhHUVdTZzRWekU4Q1dJaHRzMTdqZV9NNmx2Y1B3b2JpSjVvSlhHcGNfSDNrNGZBSGJCWUZ6Q3pvQm5sQkZCQlZuZ1lYQzQ4cWo1aVpwRFEwamE2ckMyLTJWT2JIeDByNFJrYTFwdWdWb1Q4NmZ0aklWdGxaS2ZXcl9udGpmVVp3MFFiMmc4?oc=5",
-      "summary": "A Novel Path to Self-Heating Plasma for Fusion Ignition Department of Energy (.gov)",
+      "region": "Asia",
+      "tag": "Global news",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZHlIUHBpNjlTU2Y3NkVMTlc1R0NkbUR1Q014ZjhHRkxWMThCYzB5Y2J1elpfbFNxM2d2T3NVNWpLdjBlXy1fTXFCT1c0aXNmazhEODBUMkNLaEY3S0QybHpRZXV3TkxQR2NmbjNhUDlLb3ExYlMta2J2LWw2LXV4TnN0bUtiQ2pRWFpzaGdkeHN6enpNQzFtcy1RN3JmaXdoakhPamxJYVJ6V2pSR2Qwb0RweVFtQXFKYnZN?oc=5",
+      "summary": "Japan's 57 firms form alliance to build nuclear fusion reactor by 2030s Reuters",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -103,16 +103,6 @@
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
-      "title": "Pacific Fusion secures key licence for New Mexico campus - World Nuclear News",
-      "date": "2026-11-20",
-      "region": "North America",
-      "tag": "Global news",
-      "source": "World Nuclear News",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNm11bmoxb1QtU21sSlpFeE51VElQbHM4blhoams1bTc1MGNuWG9obDl1SkNrM3V5WTNzSFhuQ1ZQb2psR08xX1hXcVFvOUdEeFI1WWJHd1JPclR6SUxQLU8zTVdEbFJFNExCS0RiRjJDeEFxU3VWR2M5bmdyU2w5d2N2Vms4M0ZNb2pZbUxudURKaXp0VUtLS0szRGc?oc=5",
-      "summary": "Pacific Fusion secures key licence for New Mexico campus World Nuclear News",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
       "title": "France launches roadmap for fusion energy development - World Nuclear News",
       "date": "2026-11-17",
       "region": "Europe · Global",
@@ -133,16 +123,6 @@
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
-      "title": "France adopts a national strategy for fusion - ITER",
-      "date": "2026-11-16",
-      "region": "Europe · Global",
-      "tag": "Global news",
-      "source": "ITER",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9CZ3pxLXVLQVJwSVBHYmRsaEdsd1FVYXRJc0J2eWNKdFRlazMyeVo4NXI5LTFYc3JibTRkNTI4ank5eE5jZ0YyTVNGQjBhZEZUZml2Wlp3NHNOWEFmRVFzbU4zcUhvZUhrRlgxeGo3Tko5WlRBQ0FseFpB?oc=5",
-      "summary": "France adopts a national strategy for fusion ITER",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
       "title": "An international gathering on fusion in Vienna - ITER",
       "date": "2026-11-16",
       "region": "Europe · Global",
@@ -153,6 +133,16 @@
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
+      "title": "France adopts a national strategy for fusion - ITER",
+      "date": "2026-11-16",
+      "region": "Europe · Global",
+      "tag": "Global news",
+      "source": "ITER",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9CZ3pxLXVLQVJwSVBHYmRsaEdsd1FVYXRJc0J2eWNKdFRlazMyeVo4NXI5LTFYc3JibTRkNTI4ank5eE5jZ0YyTVNGQjBhZEZUZml2Wlp3NHNOWEFmRVFzbU4zcUhvZUhrRlgxeGo3Tko5WlRBQ0FseFpB?oc=5",
+      "summary": "France adopts a national strategy for fusion ITER",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
       "title": "Into thin air - ITER",
       "date": "2026-11-16",
       "region": "Europe · Global",
@@ -160,16 +150,6 @@
       "source": "ITER",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFByY2JmdnZHUWJNVnBzMUdsdjBiWmFKVW5VVjRuR0VHZUN0aE12Y2JzQXBDenRqRGpPSFpkWGc4NlhwS0ZDQmpfWkFPcGg5NU5Ka0E?oc=5",
       "summary": "Into thin air ITER",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
-      "title": "Nuclear fusion reactor exhaust gets world’s first dipole divertor tech - Interesting Engineering",
-      "date": "2026-11-12",
-      "region": "Global",
-      "tag": "Materials",
-      "source": "Interesting Engineering",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcDZlazByX3Y0Y01mcV9BdmYwdzRkMzJOT2c4bkZnSk9RamZpRnRGV2RmbmtsaFZiQzduMl9FcXptQXFYUGp5eU00MTFLWERMZkpUc25MVHREVnhLTG9ocFl1aFZ1Z3FHUWhhSmRJMG5sdFlwcmNocEhKbVo1ZVBIeGJ0dHA?oc=5",
-      "summary": "Nuclear fusion reactor exhaust gets world’s first dipole divertor tech Interesting Engineering",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -213,16 +193,6 @@
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
-      "title": "Thea Energy, MIT collaborate on testing stellarator magnet technology - American Nuclear Society -- ANS",
-      "date": "2026-11-06",
-      "region": "North America",
-      "tag": "Magnets",
-      "source": "American Nuclear Society -- ANS",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQVhmNXRrcGtVOHBSRi1Sdy1OaUpUZkk1cnF3TnJERWF3T2ZDYzh3eDZ4b2MyeUVHQWY0VVlRTW4zVkk1UGVnTnRqbEFzbjRnOFp2ald1QjNqYU5sQVN2ZC14UUc2QUR0T3FHMU1oY1RrN1FxQkhEc0Z2MnNkWlMwSy1wZ3Z3Mk00bXhpSlItUktBYnpXa0xmU3QwSlpKRkcybFl2LTBMVGlvR2wwNmYzLU43N2ljaGtSLUE?oc=5",
-      "summary": "Thea Energy, MIT collaborate on testing stellarator magnet technology American Nuclear Society -- ANS",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
       "title": "Thea Energy and MIT plan stellarator magnet validation",
       "date": "2026-11-06",
       "region": "North America",
@@ -250,6 +220,16 @@
       "source": "Interesting Engineering",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSHVVc3pyWEJpR005cV9NUUtLVnluRk9XTVEwaTQzWXBwRnJnaWQxLTZEZkFHNWZEdnFfQldfZE9PWUgteUlSYm1wTE02WkNJVmFVem9QQ2JUYk1BRm96am51U1FOZThxbXNXR2RibnNVZjZKQWMyanZJZDh2NXhQUWRmN0NtUTEtUFFTSm53NHFBUTR6Y0s0bF9ybmhBQTJlRndGT2Y0U09ZamVidHZzNnNWQUZqS2N4dEE?oc=5",
       "summary": "Nuclear fusion reactor gets massive 13-ton beam box to achieve 108 million °F Interesting Engineering",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
+      "title": "Korea Institute of Fusion Energy launches fusion and marine MSR R&D from 2027 - DongA Science - DongA Science",
+      "date": "2026-11-05",
+      "region": "Asia",
+      "tag": "Global news",
+      "source": "DongA Science",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5zRUFjdDVPUG9NZXNmYlZpNk5sTmNuY18yVGlyR2d6dVplVkQ5WDV3M1lqTDdLeklLbWEyZGVHa19VZ2haZHU1amdVc1NWR3FmYzkwVw?oc=5",
+      "summary": "Korea Institute of Fusion Energy launches fusion and marine MSR R&D from 2027 - DongA Science DongA Science",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
