@@ -1,7 +1,17 @@
 {
-  "updated": "2026-12-05T12:02:01Z",
+  "updated": "2026-12-05T22:19:48Z",
   "source_note": "Automated aggregator; article titles and abstracts link to original publishers. Verify claims independently.",
   "news": [
+    {
+      "title": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth - Science Daily",
+      "date": "2026-12-05",
+      "region": "Global",
+      "tag": "Global news",
+      "source": "Science Daily",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9oWXlTeHd1UzBXeXZzZFkwXzIyVXlZOTRsUmpzTVJCTG1uNDJ6OGJiYkg2R1haS0JOV25aRllHenFoMHJOZ0d6dFpzOVpMWVBzWFdFdXVBSnBHTWxPSkVsQ0UwNUlMbVlMX1RlaDdR?oc=5",
+      "summary": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth Science Daily",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
     {
       "title": "ITER begins operations at its magnet cold test facility - American Nuclear Society -- ANS",
       "date": "2026-12-04",
@@ -63,23 +73,13 @@
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
-      "title": "Japan's 57 firms form alliance to build nuclear fusion reactor by 2030s - Reuters",
-      "date": "2026-11-30",
-      "region": "Asia",
-      "tag": "Global news",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZHlIUHBpNjlTU2Y3NkVMTlc1R0NkbUR1Q014ZjhHRkxWMThCYzB5Y2J1elpfbFNxM2d2T3NVNWpLdjBlXy1fTXFCT1c0aXNmazhEODBUMkNLaEY3S0QybHpRZXV3TkxQR2NmbjNhUDlLb3ExYlMta2J2LWw2LXV4TnN0bUtiQ2pRWFpzaGdkeHN6enpNQzFtcy1RN3JmaXdoakhPamxJYVJ6V2pSR2Qwb0RweVFtQXFKYnZN?oc=5",
-      "summary": "Japan's 57 firms form alliance to build nuclear fusion reactor by 2030s Reuters",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
-      "title": "A Novel Path to Self-Heating Plasma for Fusion Ignition - Department of Energy (.gov)",
+      "title": "40-year-old nuclear fusion reactor code on trapping hot plasma solved - Interesting Engineering",
       "date": "2026-11-30",
       "region": "Global",
       "tag": "Plasma",
-      "source": "Department of Energy (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUWNqZHlWVXhHUVdTZzRWekU4Q1dJaHRzMTdqZV9NNmx2Y1B3b2JpSjVvSlhHcGNfSDNrNGZBSGJCWUZ6Q3pvQm5sQkZCQlZuZ1lYQzQ4cWo1aVpwRFEwamE2ckMyLTJWT2JIeDByNFJrYTFwdWdWb1Q4NmZ0aklWdGxaS2ZXcl9udGpmVVp3MFFiMmc4?oc=5",
-      "summary": "A Novel Path to Self-Heating Plasma for Fusion Ignition Department of Energy (.gov)",
+      "source": "Interesting Engineering",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYm5VNk1femVQOENnUFZnQmxpR1I0TXdvRE9uM3NjSHVWVDdLTVAzRHZUeE9CdUd2U3JtNmd4THFaOHlaREJ5QXlGQXpiRmliTjFkMkxCNElPamN1b21pRmg0a0NuellBaUpVTEoySHBOdV9TS2hUTkhUaDZBSzVvNVF6ZlRDa25EQWkzUS1Gaw?oc=5",
+      "summary": "40-year-old nuclear fusion reactor code on trapping hot plasma solved Interesting Engineering",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -113,6 +113,16 @@
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
+      "title": "Theory explains how fusion plasmas enter a state of improved energy confinement, solving a 40-year puzzle - Phys.org",
+      "date": "2026-11-20",
+      "region": "Global",
+      "tag": "Plasma",
+      "source": "Phys.org",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBITFpHS0hrdUlRSTJWUHNLVnEwSmZtLW5kVW5DUnB3WnpaLTllU3IwZHF1bmFVckhPWDhmTDE4WHRDbDg5X1NNejIzWjlXQjNTWEozNVpPZ25rckp2bGtDd0VVSVBmQWhGOGZwZGdmbnJpcXhzdEdzOQ?oc=5",
+      "summary": "Theory explains how fusion plasmas enter a state of improved energy confinement, solving a 40-year puzzle Phys.org",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
       "title": "Pacific Fusion secures key licence for New Mexico campus - World Nuclear News",
       "date": "2026-11-20",
       "region": "North America",
@@ -133,6 +143,16 @@
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
+      "title": "Strong lasers could unlock cheaper ignition for nuclear fusion fuel - Interesting Engineering",
+      "date": "2026-11-16",
+      "region": "Global",
+      "tag": "Global news",
+      "source": "Interesting Engineering",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVmk0TmVKOGhvc1V5RVdxWUJIRWhQNDhiZjhsdXZoNjR5cVdsQkpkR2NwajNDd2Y3WXhOSEJJQjducTIyUjUzcW1BSmwxRDNmeGYwNEhMNGxoOW5oS2pIandqMW4zWjNGeGd1QU1rWnpXNnlfc3RVV21waDhjZHB1dlJGaVZKdzZZ?oc=5",
+      "summary": "Strong lasers could unlock cheaper ignition for nuclear fusion fuel Interesting Engineering",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
       "title": "An international gathering on fusion in Vienna - ITER",
       "date": "2026-11-16",
       "region": "Europe · Global",
@@ -143,16 +163,6 @@
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
-      "title": "France adopts a national strategy for fusion - ITER",
-      "date": "2026-11-16",
-      "region": "Europe · Global",
-      "tag": "Global news",
-      "source": "ITER",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9CZ3pxLXVLQVJwSVBHYmRsaEdsd1FVYXRJc0J2eWNKdFRlazMyeVo4NXI5LTFYc3JibTRkNTI4ank5eE5jZ0YyTVNGQjBhZEZUZml2Wlp3NHNOWEFmRVFzbU4zcUhvZUhrRlgxeGo3Tko5WlRBQ0FseFpB?oc=5",
-      "summary": "France adopts a national strategy for fusion ITER",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
       "title": "Into thin air - ITER",
       "date": "2026-11-16",
       "region": "Europe · Global",
@@ -160,6 +170,16 @@
       "source": "ITER",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFByY2JmdnZHUWJNVnBzMUdsdjBiWmFKVW5VVjRuR0VHZUN0aE12Y2JzQXBDenRqRGpPSFpkWGc4NlhwS0ZDQmpfWkFPcGg5NU5Ka0E?oc=5",
       "summary": "Into thin air ITER",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
+      "title": "France adopts a national strategy for fusion - ITER",
+      "date": "2026-11-16",
+      "region": "Europe · Global",
+      "tag": "Global news",
+      "source": "ITER",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9CZ3pxLXVLQVJwSVBHYmRsaEdsd1FVYXRJc0J2eWNKdFRlazMyeVo4NXI5LTFYc3JibTRkNTI4ank5eE5jZ0YyTVNGQjBhZEZUZml2Wlp3NHNOWEFmRVFzbU4zcUhvZUhrRlgxeGo3Tko5WlRBQ0FseFpB?oc=5",
+      "summary": "France adopts a national strategy for fusion ITER",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -183,6 +203,16 @@
       "why": "Follow tolerances, joining, inspection and large-component logistics."
     },
     {
+      "title": "Tungsten 3D-printed at 2,552°F survives 74 plasma blasts in US nuclear fusion reactor - Interesting Engineering",
+      "date": "2026-11-06",
+      "region": "North America",
+      "tag": "Materials",
+      "source": "Interesting Engineering",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZjVHUU5Tbm1WQ2czT3V1Q0pKdXA3RV9BWVFwUlFxcjNvSG5nMjdJMlZrN0ZZV3lOYmNUdS1aNllsb1NQWmtLOWR4S3dJNGJxc1FCZTlTRHgwMWlGQS00YnoyX0Fyejk5OGpuWl9qRWNkRGZwZEpmalM3ZVhWMkpVZnZiM3lqaUtGcUs0RWd3?oc=5",
+      "summary": "Tungsten 3D-printed at 2,552°F survives 74 plasma blasts in US nuclear fusion reactor Interesting Engineering",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
       "title": "Germany and Japan Strengthen Fusion Energy Cooperation - Fusion Industry Association",
       "date": "2026-11-06",
       "region": "Asia",
@@ -200,16 +230,6 @@
       "source": "Fusion Industry Association",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPT0JDcDVGTWZxdDNoYlc2RHF1VFpGbWk5SzQwMy1tYVFiek5TeHhUei1oVU9fdjd3YmJRRkRTREhtcmthSk9aSnNLU1BYYVA4bHowY1dFWDl3VFVwbmYwakotT2NUMnVUNF9uTUlWZ0tqOHYwcWc4NVdRVlBkVzZ2RTdlVThFemhBOVdFenhzLXVueGZqQ2ZDV1VhZnByOWhTdTZieDY2MFhJSnZvRXJmRVdtRDZURDkxMm9neFZB?oc=5",
       "summary": "U.S. Department of Energy Announces $8.5M for INFUSE Public-Private Partnership Program Fusion Industry Association",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
-      "title": "Tungsten 3D-printed at 2,552°F survives 74 plasma blasts in US nuclear fusion reactor - Interesting Engineering",
-      "date": "2026-11-06",
-      "region": "North America",
-      "tag": "Materials",
-      "source": "Interesting Engineering",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZjVHUU5Tbm1WQ2czT3V1Q0pKdXA3RV9BWVFwUlFxcjNvSG5nMjdJMlZrN0ZZV3lOYmNUdS1aNllsb1NQWmtLOWR4S3dJNGJxc1FCZTlTRHgwMWlGQS00YnoyX0Fyejk5OGpuWl9qRWNkRGZwZEpmalM3ZVhWMkpVZnZiM3lqaUtGcUs0RWd3?oc=5",
-      "summary": "Tungsten 3D-printed at 2,552°F survives 74 plasma blasts in US nuclear fusion reactor Interesting Engineering",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
