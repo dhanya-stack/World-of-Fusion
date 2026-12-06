@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T22:19:48Z",
+  "updated": "2026-12-06T11:59:13Z",
   "source_note": "Automated aggregator; article titles and abstracts link to original publishers. Verify claims independently.",
   "news": [
     {
@@ -8,8 +8,18 @@
       "region": "Global",
       "tag": "Global news",
       "source": "Science Daily",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9oWXlTeHd1UzBXeXZzZFkwXzIyVXlZOTRsUmpzTVJCTG1uNDJ6OGJiYkg2R1haS0JOV25aRllHenFoMHJOZ0d6dFpzOVpMWVBzWFdFdXVBSnBHTWxPSkVsQ0UwNUlMbVlMX1RlaDdR?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1BZHBmNVp4VmtCS01ZUTlTNlF2WEJIOTYzYnNYUHY5SW9BNGFramE1NkV6c1VGdzFGNnEtZXR5aHJQU2NKaTdkRVlNcm5jRVBscFBFdVE4OHJET0Q0Rmc3aDJXbjRfZHRrN3ZJTDd5SQ?oc=5",
       "summary": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth Science Daily",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
+      "title": "ITER vacuum vessel exempted from fission-based regulation - American Nuclear Society -- ANS",
+      "date": "2026-12-05",
+      "region": "North America",
+      "tag": "Engineering",
+      "source": "American Nuclear Society -- ANS",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTm5oeGVqWnF0VFdQenpuTTdEa2E3OWpva1AzZExHcUNpd3dtanFjZjBZVUw5MGdRaWM2aC1MTTF4SGo5aHBPblRmTDlhMnc3ZkM4Rko3c0JVTmJFdjNUNGFhb1k2TDhCaVk4ZG1OZFV5SnhWT1gtUDV3SmprQ1lWZGRnU2g4WUxnT3VCSmJpRjVVRXg3V3BPM1kxRQ?oc=5",
+      "summary": "ITER vacuum vessel exempted from fission-based regulation American Nuclear Society -- ANS",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -28,7 +38,7 @@
       "region": "North America",
       "tag": "Global news",
       "source": "American Nuclear Society -- ANS",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTWFtY1FUcVkzVEtoM2p3UWQ5WkNtNEVCa0Y5bUpVaEtJblRpS1FrLWltdVdjOVF2STRvWGdLQ0g0a1c1YUx3UHAxaXBjOGJzQ0RHLWg1aWNFWmcwN2kwZEE2ZURSZzNTSVJha3RMb1ZHZUtkRnE3QzRCdVRKLVR1SzQ4VHlhLTZxOVhjV0RTTmRhcHFvd1pjMWpR?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQY1BaSXBMbzBOM1AxS2ZJdjlub0FmOS1zQ25nN0FlZmYzTnFsQ0haOWNmM3oyOVR1SWdRR09iaVNzaXJRb0R4WFJxYXJJQ0NCOU9VUmstU0dqS0xHeXo4MnpsMmNKX2dOS2xyc0J0a3lLZUd5bnl4VG50dDY4QzRVaUliSG5KMHJHaTVSQ2pZYjBpU0ZiUFN1cldJa0VfYW5aMUI5bUZkZkQ?oc=5",
       "summary": "EC plans fusion framework, calls for new test facilities American Nuclear Society -- ANS",
       "why": "Aggregation: check the original reporting and publication date."
     },
@@ -40,26 +50,6 @@
       "source": "World Nuclear News",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16RF9xcHlCZzk0bDM5VDdtQlQ2b3BzMHpNenZIVnZkRUV4WHVSdGI3UVZNSF9nemRoVFNYYUdWa2pZb3FlcFFYamprSHpSMXE5WW1weXpiV2lDdHRwRlRFcnpEQVNSVk9oby1NZG9jS2ViR2tSaWNrRExKU2liWTA?oc=5",
       "summary": "EU launches fusion energy strategy World Nuclear News",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
-      "title": "ITER vacuum vessel exempted from fission-based regulation - American Nuclear Society -- ANS",
-      "date": "2026-12-04",
-      "region": "North America",
-      "tag": "Engineering",
-      "source": "American Nuclear Society -- ANS",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTm5oeGVqWnF0VFdQenpuTTdEa2E3OWpva1AzZExHcUNpd3dtanFjZjBZVUw5MGdRaWM2aC1MTTF4SGo5aHBPblRmTDlhMnc3ZkM4Rko3c0JVTmJFdjNUNGFhb1k2TDhCaVk4ZG1OZFV5SnhWT1gtUDV3SmprQ1lWZGRnU2g4WUxnT3VCSmJpRjVVRXg3V3BPM1kxRQ?oc=5",
-      "summary": "ITER vacuum vessel exempted from fission-based regulation American Nuclear Society -- ANS",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
-      "title": "Fusion energy: EU leads research, China drives innovation, the US tops investments - EU Science Hub",
-      "date": "2026-12-03",
-      "region": "Asia",
-      "tag": "Policy",
-      "source": "EU Science Hub",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTWFSOWVVX3BGRTVsVEoySTNuOGZUOGFDRXVBaWp5QklQLTRTTkNjQk1zZ1NRODhuVzhiUzZKbTlCUEdFRjEycEMwc2U0VnF5OU16QmhFMjBnZzNqcHlfVldXTVNxMDVyR09ZME44VjQ4bzd6VHhsNW9PVmsxY0ZETnZ2SFN3eWMxdFppVURHUXFsTmhScE16WWpHZTczRFU2cVRiVS1WbTRvTjVSMEN2QlJkVXZCV3JxTDVFLU9LeGpzS0RPU19hM3ZrWGc1N2VuYURxOWtTTXdSTXVkZGw3cEJkdmNYSGtZ?oc=5",
-      "summary": "Fusion energy: EU leads research, China drives innovation, the US tops investments EU Science Hub",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -133,6 +123,16 @@
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
+      "title": "France Announces National Fusion Energy Strategy - Fusion Industry Association",
+      "date": "2026-11-18",
+      "region": "Europe · Global",
+      "tag": "Global news",
+      "source": "Fusion Industry Association",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSHRsVEplVWsxSmFEYy1yU0h1blgydVBBVXlsN1RDOERGVzNIcTJYUkZ0VGctYTQ0YmVvVVljdkJ6TExWY2lYeGpPUFZIYmZ4NTdCUXRBZlBMWFRxQ0Y5MUFNY2xIR1JjZXZxOHVDT05tUVFacFJBUmRHbkxObGl0ajBnTHE0OTBrY0ZxMUoxaG5tRHcwN3c?oc=5",
+      "summary": "France Announces National Fusion Energy Strategy Fusion Industry Association",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
       "title": "France launches roadmap for fusion energy development - World Nuclear News",
       "date": "2026-11-17",
       "region": "Europe · Global",
@@ -201,46 +201,6 @@
       "url": "https://www.iter.org/whatsnew",
       "summary": "All the major components for the machine's core are on site, shifting attention to complex assembly, weld quality and integration.",
       "why": "Follow tolerances, joining, inspection and large-component logistics."
-    },
-    {
-      "title": "Tungsten 3D-printed at 2,552°F survives 74 plasma blasts in US nuclear fusion reactor - Interesting Engineering",
-      "date": "2026-11-06",
-      "region": "North America",
-      "tag": "Materials",
-      "source": "Interesting Engineering",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZjVHUU5Tbm1WQ2czT3V1Q0pKdXA3RV9BWVFwUlFxcjNvSG5nMjdJMlZrN0ZZV3lOYmNUdS1aNllsb1NQWmtLOWR4S3dJNGJxc1FCZTlTRHgwMWlGQS00YnoyX0Fyejk5OGpuWl9qRWNkRGZwZEpmalM3ZVhWMkpVZnZiM3lqaUtGcUs0RWd3?oc=5",
-      "summary": "Tungsten 3D-printed at 2,552°F survives 74 plasma blasts in US nuclear fusion reactor Interesting Engineering",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
-      "title": "Germany and Japan Strengthen Fusion Energy Cooperation - Fusion Industry Association",
-      "date": "2026-11-06",
-      "region": "Asia",
-      "tag": "Global news",
-      "source": "Fusion Industry Association",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPM0FFV0YxVzdSYmdJLWdmVi0yUTk0SW1GMlhDV0xSb08yWmJ3Z1BlODdvdnJISkk4NEl1cEVHekNEdk1lWFptblhick5kZkxldDVYZXdRUFEzSV9ucDZiOGF5eGNKejZhZkNxSFZjaW9qT1VieTFueVU5Q2xqa0kzb3JqYUhoanNmREJUeGs2bDRRTDh4ZndfVVdoQnRNQQ?oc=5",
-      "summary": "Germany and Japan Strengthen Fusion Energy Cooperation Fusion Industry Association",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
-      "title": "U.S. Department of Energy Announces $8.5M for INFUSE Public-Private Partnership Program - Fusion Industry Association",
-      "date": "2026-11-06",
-      "region": "North America",
-      "tag": "Collaboration",
-      "source": "Fusion Industry Association",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPT0JDcDVGTWZxdDNoYlc2RHF1VFpGbWk5SzQwMy1tYVFiek5TeHhUei1oVU9fdjd3YmJRRkRTREhtcmthSk9aSnNLU1BYYVA4bHowY1dFWDl3VFVwbmYwakotT2NUMnVUNF9uTUlWZ0tqOHYwcWc4NVdRVlBkVzZ2RTdlVThFemhBOVdFenhzLXVueGZqQ2ZDV1VhZnByOWhTdTZieDY2MFhJSnZvRXJmRVdtRDZURDkxMm9neFZB?oc=5",
-      "summary": "U.S. Department of Energy Announces $8.5M for INFUSE Public-Private Partnership Program Fusion Industry Association",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
-      "title": "Thea Energy, MIT collaborate on testing stellarator magnet technology - American Nuclear Society -- ANS",
-      "date": "2026-11-06",
-      "region": "North America",
-      "tag": "Magnets",
-      "source": "American Nuclear Society -- ANS",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQVhmNXRrcGtVOHBSRi1Sdy1OaUpUZkk1cnF3TnJERWF3T2ZDYzh3eDZ4b2MyeUVHQWY0VVlRTW4zVkk1UGVnTnRqbEFzbjRnOFp2ald1QjNqYU5sQVN2ZC14UUc2QUR0T3FHMU1oY1RrN1FxQkhEc0Z2MnNkWlMwSy1wZ3Z3Mk00bXhpSlItUktBYnpXa0xmU3QwSlpKRkcybFl2LTBMVGlvR2wwNmYzLU43N2ljaGtSLUE?oc=5",
-      "summary": "Thea Energy, MIT collaborate on testing stellarator magnet technology American Nuclear Society -- ANS",
-      "why": "Aggregation: check the original reporting and publication date."
     },
     {
       "title": "Thea Energy and MIT plan stellarator magnet validation",
