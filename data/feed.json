@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T22:23:59Z",
+  "updated": "2026-12-07T13:34:13Z",
   "source_note": "Automated aggregator; article titles and abstracts link to original publishers. Verify claims independently.",
   "news": [
     {
@@ -10,16 +10,6 @@
       "source": "Science Daily",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1BZHBmNVp4VmtCS01ZUTlTNlF2WEJIOTYzYnNYUHY5SW9BNGFramE1NkV6c1VGdzFGNnEtZXR5aHJQU2NKaTdkRVlNcm5jRVBscFBFdVE4OHJET0Q0Rmc3aDJXbjRfZHRrN3ZJTDd5SQ?oc=5",
       "summary": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth Science Daily",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
-      "title": "ITER vacuum vessel exempted from fission-based regulation - American Nuclear Society -- ANS",
-      "date": "2026-12-05",
-      "region": "North America",
-      "tag": "Engineering",
-      "source": "American Nuclear Society -- ANS",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTm5oeGVqWnF0VFdQenpuTTdEa2E3OWpva1AzZExHcUNpd3dtanFjZjBZVUw5MGdRaWM2aC1MTTF4SGo5aHBPblRmTDlhMnc3ZkM4Rko3c0JVTmJFdjNUNGFhb1k2TDhCaVk4ZG1OZFV5SnhWT1gtUDV3SmprQ1lWZGRnU2g4WUxnT3VCSmJpRjVVRXg3V3BPM1kxRQ?oc=5",
-      "summary": "ITER vacuum vessel exempted from fission-based regulation American Nuclear Society -- ANS",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -50,6 +40,16 @@
       "source": "World Nuclear News",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16RF9xcHlCZzk0bDM5VDdtQlQ2b3BzMHpNenZIVnZkRUV4WHVSdGI3UVZNSF9nemRoVFNYYUdWa2pZb3FlcFFYamprSHpSMXE5WW1weXpiV2lDdHRwRlRFcnpEQVNSVk9oby1NZG9jS2ViR2tSaWNrRExKU2liWTA?oc=5",
       "summary": "EU launches fusion energy strategy World Nuclear News",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
+      "title": "Fusion energy: EU leads research, China drives innovation, the US tops investments - EU Science Hub",
+      "date": "2026-12-03",
+      "region": "Asia",
+      "tag": "Policy",
+      "source": "EU Science Hub",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTWFSOWVVX3BGRTVsVEoySTNuOGZUOGFDRXVBaWp5QklQLTRTTkNjQk1zZ1NRODhuVzhiUzZKbTlCUEdFRjEycEMwc2U0VnF5OU16QmhFMjBnZzNqcHlfVldXTVNxMDVyR09ZME44VjQ4bzd6VHhsNW9PVmsxY0ZETnZ2SFN3eWMxdFppVURHUXFsTmhScE16WWpHZTczRFU2cVRiVS1WbTRvTjVSMEN2QlJkVXZCV3JxTDVFLU9LeGpzS0RPU19hM3ZrWGc1N2VuYURxOWtTTXdSTXVkZGw3cEJkdmNYSGtZ?oc=5",
+      "summary": "Fusion energy: EU leads research, China drives innovation, the US tops investments EU Science Hub",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -130,6 +130,16 @@
       "source": "Fusion Industry Association",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSHRsVEplVWsxSmFEYy1yU0h1blgydVBBVXlsN1RDOERGVzNIcTJYUkZ0VGctYTQ0YmVvVVljdkJ6TExWY2lYeGpPUFZIYmZ4NTdCUXRBZlBMWFRxQ0Y5MUFNY2xIR1JjZXZxOHVDT05tUVFacFJBUmRHbkxObGl0ajBnTHE0OTBrY0ZxMUoxaG5tRHcwN3c?oc=5",
       "summary": "France Announces National Fusion Energy Strategy Fusion Industry Association",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
+      "title": "IAEA Fusion Outlook Finds Record Money, AI Plasma Tools and an $80 Billion Gap Before Power Reaches the Grid - Nature World News",
+      "date": "2026-11-18",
+      "region": "Global",
+      "tag": "Plasma",
+      "source": "Nature World News",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdmVUUXd4VE5Bc3NCVnd2UGJxT2ZuX29HWjBTaUJ2Nk9TUDRwTGYzaVo4a29SNmthRHZIY0RaYjdDYVRwSWE3LTUyWDRWN3U4blhLdjhCZDllYUZHRUhyaUpnc04tMWNBXzhzN21JNVlSSTM3NXMwaEViUEVaNGpSVGl0TDEwYUJJQ3ZBZWUyaENjN25oTm1BUGU4NkdXbGxkSkZ3TnlISEZ3SHhRZUltUFc2amxWWFh6cjZrczRBRXh4dzhSc08tS2k1a0JibFNQR2ZtUTgxSTM3NGFXX1d3a24zLVFPcWhQZkVj?oc=5",
+      "summary": "IAEA Fusion Outlook Finds Record Money, AI Plasma Tools and an $80 Billion Gap Before Power Reaches the Grid Nature World News",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -224,6 +234,16 @@
     }
   ],
   "papers": [
+    {
+      "title": "How the geometry of a QI equilibrium sets coil feasibility: learnings from a dataset of filamentary coils",
+      "date": "2026-12-04",
+      "field": "Stellarator",
+      "level": "Preprint · check review status",
+      "url": "http://arxiv.org/abs/2612.06939v1",
+      "authors": "Andrea Pavone, Sehyun Kwak, Felix Warmer",
+      "summary": "Stellarators usually require non-planar modular coils. How the shape of the plasma boundary sets the complexity of these coils is an open question of stellarator design, and the answer decides whether an optimised boundary can be…",
+      "question": "What is new, what evidence is shown, and what are the limitations?"
+    },
     {
       "title": "Exact collision-invariant reduction and semi-analytical propagation of the full linearized Fokker-Planck operator",
       "date": "2026-12-03",
@@ -432,16 +452,6 @@
       "url": "http://arxiv.org/abs/2611.33618v1",
       "authors": "Jonathan Squire, Christopher Hill, Laoisa Huckle",
       "summary": "Whereas most magnetic-confinement concepts seek to suppress turbulent transport, the levitated dipole exploits it, with plasma turbulently self-organising to concentrate into the stronger-field region near the levitating coil. In…",
-      "question": "What is new, what evidence is shown, and what are the limitations?"
-    },
-    {
-      "title": "Toward divertor plasma detachment in pure D-T plasma in fusion reactor with H-mode-like plasma confinement",
-      "date": "2026-11-23",
-      "field": "Materials",
-      "level": "Preprint · check review status",
-      "url": "http://arxiv.org/abs/2611.31616v1",
-      "authors": "S. I. Krasheninnikov, R. D. Smirnov, M. V. Umansky",
-      "summary": "The conditions between the separatrix plasma density and the heat flux into the scrape-off layer region allowing reaching an ultimate divertor plasma detachment with H-mode confinement in pure hydrogen (deuterium or the mixture of…",
       "question": "What is new, what evidence is shown, and what are the limitations?"
     }
   ]
