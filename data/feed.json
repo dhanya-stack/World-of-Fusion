@@ -1,7 +1,17 @@
 {
-  "updated": "2026-12-07T13:34:13Z",
+  "updated": "2026-12-08T04:25:55Z",
   "source_note": "Automated aggregator; article titles and abstracts link to original publishers. Verify claims independently.",
   "news": [
+    {
+      "title": "ITER vacuum vessel exempted from fission-based regulation - American Nuclear Society -- ANS",
+      "date": "2026-12-07",
+      "region": "North America",
+      "tag": "Engineering",
+      "source": "American Nuclear Society -- ANS",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTm5oeGVqWnF0VFdQenpuTTdEa2E3OWpva1AzZExHcUNpd3dtanFjZjBZVUw5MGdRaWM2aC1MTTF4SGo5aHBPblRmTDlhMnc3ZkM4Rko3c0JVTmJFdjNUNGFhb1k2TDhCaVk4ZG1OZFV5SnhWT1gtUDV3SmprQ1lWZGRnU2g4WUxnT3VCSmJpRjVVRXg3V3BPM1kxRQ?oc=5",
+      "summary": "ITER vacuum vessel exempted from fission-based regulation American Nuclear Society -- ANS",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
     {
       "title": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth - Science Daily",
       "date": "2026-12-05",
@@ -73,13 +83,23 @@
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
-      "title": "Proxima Fusion completes first 3D radial plate for stellarator coil - Interesting Engineering",
+      "title": "A Novel Path to Self-Heating Plasma for Fusion Ignition - Department of Energy (.gov)",
       "date": "2026-11-30",
-      "region": "Europe · Global",
+      "region": "Global",
       "tag": "Plasma",
-      "source": "Interesting Engineering",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRWRrWmFYQUlQbDRmWFlhbkRhWlY3TkZYOC1SUlNCTGVBM3AtMUdHdXhzd0lqVnVIR3M2N283MWlFYUZVOFk2N3pDTlRXeFJJRk1fU2xoQmRkLXF6ZkF1VWxFRldyc2VtMkdQeTBxdlFLRHF0Yml3TVFXSHpTVW9Gamt5b3cxOVNxZ0E?oc=5",
-      "summary": "Proxima Fusion completes first 3D radial plate for stellarator coil Interesting Engineering",
+      "source": "Department of Energy (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUWNqZHlWVXhHUVdTZzRWekU4Q1dJaHRzMTdqZV9NNmx2Y1B3b2JpSjVvSlhHcGNfSDNrNGZBSGJCWUZ6Q3pvQm5sQkZCQlZuZ1lYQzQ4cWo1aVpwRFEwamE2ckMyLTJWT2JIeDByNFJrYTFwdWdWb1Q4NmZ0aklWdGxaS2ZXcl9udGpmVVp3MFFiMmc4?oc=5",
+      "summary": "A Novel Path to Self-Heating Plasma for Fusion Ignition Department of Energy (.gov)",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
+      "title": "A tight squeeze - ITER",
+      "date": "2026-11-27",
+      "region": "Europe · Global",
+      "tag": "Global news",
+      "source": "ITER",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE41S1FfNHVwSk0yNFUzT3ZxMjBmV1R4aUs5RTRPSjRiV0tnX3J5c0tSTk1TV2Z2QldweDd4bHpJYnBsd0YtR2FaNHJfYzFlS25kWnl4V2VqM08?oc=5",
+      "summary": "A tight squeeze ITER",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -234,6 +254,36 @@
     }
   ],
   "papers": [
+    {
+      "title": "PLASMAFLOW: Data-driven simulation of tokamak plasma diagnostics",
+      "date": "2026-12-06",
+      "field": "Diagnostics",
+      "level": "Preprint · check review status",
+      "url": "http://arxiv.org/abs/2612.09728v1",
+      "authors": "Milan Tresoor, Mohammadmahdi Mehmanchi, Simon Martinus Koop et al.",
+      "summary": "Simulators of fusion reactors can support the search for plasma control strategies. They must be able to predict Edge Localized Modes (ELMs): instability events that come with the planned operating regime, but can damage reactor c…",
+      "question": "What is new, what evidence is shown, and what are the limitations?"
+    },
+    {
+      "title": "MDG-Net: Recovering Disrupted Plasma Density Signals for the EAST Tokamak",
+      "date": "2026-12-05",
+      "field": "Diagnostics",
+      "level": "Preprint · check review status",
+      "url": "http://arxiv.org/abs/2612.08685v1",
+      "authors": "Xiao Wang, Jiale Hu, Hao Si et al.",
+      "summary": "Electron density is key for tokamak operation. On EAST, the POINT diagnostic measures it as eleven line-integrated channels. A channel is occasionally corrupted. Since corruption can span the whole window, it cannot be recovered f…",
+      "question": "What is new, what evidence is shown, and what are the limitations?"
+    },
+    {
+      "title": "Investigating the effect of profile shaping on Trapped Electron Mode turbulence in the Helically Symmetric eXperiment with global gyrokinetics",
+      "date": "2026-12-05",
+      "field": "Stellarator",
+      "level": "Preprint · check review status",
+      "url": "http://arxiv.org/abs/2612.08500v1",
+      "authors": "J. L. Marshall, A. Bañón Navarro, P. W. Terry et al.",
+      "summary": "As the world's only quasi-helically symmetric (QHS) stellarator, the Helically Symmetric eXperiment (HSX) provides a unique testbed for investigating turbulent transport in low shear quasi-symmetric stellarators. Global gyrokineti…",
+      "question": "What is new, what evidence is shown, and what are the limitations?"
+    },
     {
       "title": "How the geometry of a QI equilibrium sets coil feasibility: learnings from a dataset of filamentary coils",
       "date": "2026-12-04",
@@ -422,36 +472,6 @@
       "url": "http://arxiv.org/abs/2611.36156v1",
       "authors": "Xinxu Du, Xiao Wang, Xiang Gao et al.",
       "summary": "Observations of tokamak edge turbulence have limited resolution, sparse sampling, or missing physical fields. Reconstruction and forecasting must accommodate these conditions while retaining localized density structures that avera…",
-      "question": "What is new, what evidence is shown, and what are the limitations?"
-    },
-    {
-      "title": "Model-resilient multivariable tokamak feedback control using reinforcement learning",
-      "date": "2026-11-26",
-      "field": "Diagnostics",
-      "level": "Preprint · check review status",
-      "url": "http://arxiv.org/abs/2611.35663v1",
-      "authors": "JangWoo Choi, Hyungkeun Nam, Jaemin Seo",
-      "summary": "Sustaining high-performance plasmas in nuclear fusion reactors requires simultaneous feedback control of multiple plasma parameters to their desired values. However, adjusting individual actuators in tokamaks induces coupled respo…",
-      "question": "What is new, what evidence is shown, and what are the limitations?"
-    },
-    {
-      "title": "A 2D fluid model in BOUT++/Hermes-3 for simulating detached divertor plasmas in tokamaks",
-      "date": "2026-11-25",
-      "field": "Simulation",
-      "level": "Preprint · check review status",
-      "url": "http://arxiv.org/abs/2611.34717v1",
-      "authors": "Malamas Tsagkaridis, Ben Dudson, Mike Kryjak et al.",
-      "summary": "Detached divertor operation is essential for controlling target heat fluxes in future high-power tokamaks. We present a two-dimensional fluid model implemented in BOUT++/Hermes-3 for simulating detached divertor plasmas with plasm…",
-      "question": "What is new, what evidence is shown, and what are the limitations?"
-    },
-    {
-      "title": "Global self-organisation via driven interchange turbulence in a hard-core Z-pinch",
-      "date": "2026-11-25",
-      "field": "Simulation",
-      "level": "Preprint · check review status",
-      "url": "http://arxiv.org/abs/2611.33618v1",
-      "authors": "Jonathan Squire, Christopher Hill, Laoisa Huckle",
-      "summary": "Whereas most magnetic-confinement concepts seek to suppress turbulent transport, the levitated dipole exploits it, with plasma turbulently self-organising to concentrate into the stronger-field region near the levitating coil. In…",
       "question": "What is new, what evidence is shown, and what are the limitations?"
     }
   ]
