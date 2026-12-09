@@ -1,17 +1,7 @@
 {
-  "updated": "2026-12-09T01:19:15Z",
+  "updated": "2026-12-09T16:50:50Z",
   "source_note": "Automated aggregator; article titles and abstracts link to original publishers. Verify claims independently.",
   "news": [
-    {
-      "title": "ITER vacuum vessel exempted from fission-based regulation - American Nuclear Society -- ANS",
-      "date": "2026-12-07",
-      "region": "North America",
-      "tag": "Engineering",
-      "source": "American Nuclear Society -- ANS",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTm5oeGVqWnF0VFdQenpuTTdEa2E3OWpva1AzZExHcUNpd3dtanFjZjBZVUw5MGdRaWM2aC1MTTF4SGo5aHBPblRmTDlhMnc3ZkM4Rko3c0JVTmJFdjNUNGFhb1k2TDhCaVk4ZG1OZFV5SnhWT1gtUDV3SmprQ1lWZGRnU2g4WUxnT3VCSmJpRjVVRXg3V3BPM1kxRQ?oc=5",
-      "summary": "ITER vacuum vessel exempted from fission-based regulation American Nuclear Society -- ANS",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
     {
       "title": "16th ITER International School concludes in India - ITER",
       "date": "2026-12-07",
@@ -23,6 +13,16 @@
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
+      "title": "Trial by plasma - ITER",
+      "date": "2026-12-07",
+      "region": "Europe · Global",
+      "tag": "Plasma",
+      "source": "ITER",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE13QUE0ZlZoMXdlUkYzSUw5MEtlMEdhUndHdVNvYnNoUzB0N0E2c0ZUN3RZWFQwdktyVzU0a1hyMkU3amQ0Zy1uV1A0UEtHQVZKTUcxM1Q2VQ?oc=5",
+      "summary": "Trial by plasma ITER",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
       "title": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth - Science Daily",
       "date": "2026-12-05",
       "region": "Global",
@@ -30,26 +30,6 @@
       "source": "Science Daily",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1BZHBmNVp4VmtCS01ZUTlTNlF2WEJIOTYzYnNYUHY5SW9BNGFramE1NkV6c1VGdzFGNnEtZXR5aHJQU2NKaTdkRVlNcm5jRVBscFBFdVE4OHJET0Q0Rmc3aDJXbjRfZHRrN3ZJTDd5SQ?oc=5",
       "summary": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth Science Daily",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
-      "title": "EU launches fusion energy strategy - World Nuclear News",
-      "date": "2026-12-04",
-      "region": "Global",
-      "tag": "Global news",
-      "source": "World Nuclear News",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16RF9xcHlCZzk0bDM5VDdtQlQ2b3BzMHpNenZIVnZkRUV4WHVSdGI3UVZNSF9nemRoVFNYYUdWa2pZb3FlcFFYamprSHpSMXE5WW1weXpiV2lDdHRwRlRFcnpEQVNSVk9oby1NZG9jS2ViR2tSaWNrRExKU2liWTA?oc=5",
-      "summary": "EU launches fusion energy strategy World Nuclear News",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
-      "title": "Fusion energy: EU leads research, China drives innovation, the US tops investments - EU Science Hub",
-      "date": "2026-12-03",
-      "region": "Asia",
-      "tag": "Policy",
-      "source": "EU Science Hub",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTWFSOWVVX3BGRTVsVEoySTNuOGZUOGFDRXVBaWp5QklQLTRTTkNjQk1zZ1NRODhuVzhiUzZKbTlCUEdFRjEycEMwc2U0VnF5OU16QmhFMjBnZzNqcHlfVldXTVNxMDVyR09ZME44VjQ4bzd6VHhsNW9PVmsxY0ZETnZ2SFN3eWMxdFppVURHUXFsTmhScE16WWpHZTczRFU2cVRiVS1WbTRvTjVSMEN2QlJkVXZCV3JxTDVFLU9LeGpzS0RPU19hM3ZrWGc1N2VuYURxOWtTTXdSTXVkZGw3cEJkdmNYSGtZ?oc=5",
-      "summary": "Fusion energy: EU leads research, China drives innovation, the US tops investments EU Science Hub",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -225,6 +205,26 @@
   ],
   "papers": [
     {
+      "title": "Hydrodynamic scaling implosions with laser wavelength for inertial fusion energy",
+      "date": "2026-12-08",
+      "field": "Plasma physics",
+      "level": "Preprint · check review status",
+      "url": "http://arxiv.org/abs/2612.13436v1",
+      "authors": "Duncan Barlow, Marion Lafon, Stephane Laffite et al.",
+      "summary": "Two central topics of inertial fusion, the coupling of energy to the target and the hydrodynamics of implosions will be reexamined with a new methodology. Laser-plasma (I$λ$^2 ) and hydrodynamic (adiabat, IFAR, pressure, velocity)…",
+      "question": "What is new, what evidence is shown, and what are the limitations?"
+    },
+    {
+      "title": "The edge radial electric field dependence on the tokamak magnetic configuration as a constrained response to mean-field pressure asymmetries",
+      "date": "2026-12-08",
+      "field": "Simulation",
+      "level": "Preprint · check review status",
+      "url": "http://arxiv.org/abs/2612.13237v1",
+      "authors": "Michele Lambresa, Raffael Dull, Hugo Bufferand et al.",
+      "summary": "Understanding the dependence of the edge radial electric field $E_r$ on the magnetic configuration is essential to better predict the transition to the high-confinement mode in tokamaks. In this work, we elucidate the mean-field m…",
+      "question": "What is new, what evidence is shown, and what are the limitations?"
+    },
+    {
       "title": "BOUT++-K: A kinetic--fluid hybrid extension of BOUT++",
       "date": "2026-12-07",
       "field": "Simulation",
@@ -249,7 +249,7 @@
       "date": "2026-12-05",
       "field": "Diagnostics",
       "level": "Preprint · check review status",
-      "url": "http://arxiv.org/abs/2612.08685v1",
+      "url": "http://arxiv.org/abs/2612.08685v2",
       "authors": "Xiao Wang, Jiale Hu, Hao Si et al.",
       "summary": "Electron density is key for tokamak operation. On EAST, the POINT diagnostic measures it as eleven line-integrated channels. A channel is occasionally corrupted. Since corruption can span the whole window, it cannot be recovered f…",
       "question": "What is new, what evidence is shown, and what are the limitations?"
@@ -262,6 +262,16 @@
       "url": "http://arxiv.org/abs/2612.08500v1",
       "authors": "J. L. Marshall, A. Bañón Navarro, P. W. Terry et al.",
       "summary": "As the world's only quasi-helically symmetric (QHS) stellarator, the Helically Symmetric eXperiment (HSX) provides a unique testbed for investigating turbulent transport in low shear quasi-symmetric stellarators. Global gyrokineti…",
+      "question": "What is new, what evidence is shown, and what are the limitations?"
+    },
+    {
+      "title": "MDG-Net: Recovering Disrupted Plasma Density Signals for the EAST Tokamak",
+      "date": "2026-12-05",
+      "field": "Diagnostics",
+      "level": "Preprint · check review status",
+      "url": "http://arxiv.org/abs/2612.08685v1",
+      "authors": "Xiao Wang, Jiale Hu, Hao Si et al.",
+      "summary": "Electron density is key for tokamak operation. On EAST, the POINT diagnostic measures it as eleven line-integrated channels. A channel is occasionally corrupted. Since corruption can span the whole window, it cannot be recovered f…",
       "question": "What is new, what evidence is shown, and what are the limitations?"
     },
     {
@@ -412,36 +422,6 @@
       "url": "http://arxiv.org/abs/2611.39335v1",
       "authors": "Rohit Sonker, Xiaoyan Hu, Hiro Josep Farre Kaga et al.",
       "summary": "Tracking plasma profiles, such as electron temperature and rotation, remains a challenging task in tokamak nuclear fusion. While RL-based approaches offer a promising path for multi-input-multi-output control systems, existing fra…",
-      "question": "What is new, what evidence is shown, and what are the limitations?"
-    },
-    {
-      "title": "Free-Boundary Multi-Fluid Tokamak Equilibria with Toroidal Rotation and Species Separation",
-      "date": "2026-11-27",
-      "field": "Simulation",
-      "level": "Preprint · check review status",
-      "url": "http://arxiv.org/abs/2611.38335v1",
-      "authors": "Xingyu Li, Huasheng Xie, Lai Wei et al.",
-      "summary": "We develop MFEQ-FB, an axisymmetric solver that calculates species separation and the plasma boundary self-consistently by extending a reduced rotating multi-fluid model to free-boundary equilibria. Numerical verification recovers…",
-      "question": "What is new, what evidence is shown, and what are the limitations?"
-    },
-    {
-      "title": "Investigating the mechanisms behind current redistribution and energy transport in magnetic flux pumping scenarios: long-term saturated dynamics",
-      "date": "2026-11-27",
-      "field": "Simulation",
-      "level": "Preprint · check review status",
-      "url": "http://arxiv.org/abs/2611.37365v1",
-      "authors": "Federico Stefanelli, Emiliano Fable, Haowei Zhang et al.",
-      "summary": "We develop a reduced analytical and numerical model of the magnetic flux pumping dynamics for a tokamak plasma in the presence of a core saturated quasi-interchange MHD mode. We focus on the long-time quasi-stationary regime where…",
-      "question": "What is new, what evidence is shown, and what are the limitations?"
-    },
-    {
-      "title": "Angular momentum eigenmodes of a cold magnetized plasma",
-      "date": "2026-11-27",
-      "field": "Plasma physics",
-      "level": "Preprint · check review status",
-      "url": "http://arxiv.org/abs/2611.37127v1",
-      "authors": "Jean-Marcel Rax, Julien Langlois, Renaud Gueroult",
-      "summary": "Waves can carry angular momentum, in both the form of spin (SAM) and orbital angular momentum (OAM). In magnetized plasmas, spin eigenmodes described by circularly polarized waves have long been studied, while orbital angular mome…",
       "question": "What is new, what evidence is shown, and what are the limitations?"
     }
   ]
