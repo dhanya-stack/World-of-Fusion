@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T04:25:55Z",
+  "updated": "2026-12-09T01:19:15Z",
   "source_note": "Automated aggregator; article titles and abstracts link to original publishers. Verify claims independently.",
   "news": [
     {
@@ -13,6 +13,16 @@
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
+      "title": "16th ITER International School concludes in India - ITER",
+      "date": "2026-12-07",
+      "region": "Asia",
+      "tag": "Global news",
+      "source": "ITER",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbG1zSVdFbUJGak1tUFFCNjQwLTkwSnlNa3RKblRaUlRZY2NhdlZ5ZXZDcUVfdzEzSHZWZWxTRm1KT19NODdPaEJJY1hrOFdJNWRmUnUySjBBeUMtaGVZN05zM1Q1Wl9RZUJJcjd3YVVXT3RWZXFTZXBtcDlBcndiaTNoV2o?oc=5",
+      "summary": "16th ITER International School concludes in India ITER",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
       "title": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth - Science Daily",
       "date": "2026-12-05",
       "region": "Global",
@@ -20,26 +30,6 @@
       "source": "Science Daily",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1BZHBmNVp4VmtCS01ZUTlTNlF2WEJIOTYzYnNYUHY5SW9BNGFramE1NkV6c1VGdzFGNnEtZXR5aHJQU2NKaTdkRVlNcm5jRVBscFBFdVE4OHJET0Q0Rmc3aDJXbjRfZHRrN3ZJTDd5SQ?oc=5",
       "summary": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth Science Daily",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
-      "title": "ITER begins operations at its magnet cold test facility - American Nuclear Society -- ANS",
-      "date": "2026-12-04",
-      "region": "North America",
-      "tag": "Magnets",
-      "source": "American Nuclear Society -- ANS",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQS3ZBTVFmTXhNMzhfYXlteGh1Tm9pbTNMYWE2M0tvR0IxY3VEUFZLRW5aeS1jRG8ydUpIOXR3bE84ZENWUFdiYy01b3ByMGVvQjJrcHBISjNuR01aYWJPbHJWZnk4cWxKZlZfdS1HaTRTZDc2OUp1bUpUWlA0UkpLNkY3VWZ0azlVeFY0bHBTcHBIYkJPZXhPZFBn?oc=5",
-      "summary": "ITER begins operations at its magnet cold test facility American Nuclear Society -- ANS",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
-      "title": "EC plans fusion framework, calls for new test facilities - American Nuclear Society -- ANS",
-      "date": "2026-12-04",
-      "region": "North America",
-      "tag": "Global news",
-      "source": "American Nuclear Society -- ANS",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQY1BaSXBMbzBOM1AxS2ZJdjlub0FmOS1zQ25nN0FlZmYzTnFsQ0haOWNmM3oyOVR1SWdRR09iaVNzaXJRb0R4WFJxYXJJQ0NCOU9VUmstU0dqS0xHeXo4MnpsMmNKX2dOS2xyc0J0a3lLZUd5bnl4VG50dDY4QzRVaUliSG5KMHJHaTVSQ2pZYjBpU0ZiUFN1cldJa0VfYW5aMUI5bUZkZkQ?oc=5",
-      "summary": "EC plans fusion framework, calls for new test facilities American Nuclear Society -- ANS",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -80,16 +70,6 @@
       "source": "Interesting Engineering",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYm5VNk1femVQOENnUFZnQmxpR1I0TXdvRE9uM3NjSHVWVDdLTVAzRHZUeE9CdUd2U3JtNmd4THFaOHlaREJ5QXlGQXpiRmliTjFkMkxCNElPamN1b21pRmg0a0NuellBaUpVTEoySHBOdV9TS2hUTkhUaDZBSzVvNVF6ZlRDa25EQWkzUS1Gaw?oc=5",
       "summary": "40-year-old nuclear fusion reactor code on trapping hot plasma solved Interesting Engineering",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
-      "title": "A Novel Path to Self-Heating Plasma for Fusion Ignition - Department of Energy (.gov)",
-      "date": "2026-11-30",
-      "region": "Global",
-      "tag": "Plasma",
-      "source": "Department of Energy (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUWNqZHlWVXhHUVdTZzRWekU4Q1dJaHRzMTdqZV9NNmx2Y1B3b2JpSjVvSlhHcGNfSDNrNGZBSGJCWUZ6Q3pvQm5sQkZCQlZuZ1lYQzQ4cWo1aVpwRFEwamE2ckMyLTJWT2JIeDByNFJrYTFwdWdWb1Q4NmZ0aklWdGxaS2ZXcl9udGpmVVp3MFFiMmc4?oc=5",
-      "summary": "A Novel Path to Self-Heating Plasma for Fusion Ignition Department of Energy (.gov)",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -150,16 +130,6 @@
       "source": "Fusion Industry Association",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSHRsVEplVWsxSmFEYy1yU0h1blgydVBBVXlsN1RDOERGVzNIcTJYUkZ0VGctYTQ0YmVvVVljdkJ6TExWY2lYeGpPUFZIYmZ4NTdCUXRBZlBMWFRxQ0Y5MUFNY2xIR1JjZXZxOHVDT05tUVFacFJBUmRHbkxObGl0ajBnTHE0OTBrY0ZxMUoxaG5tRHcwN3c?oc=5",
       "summary": "France Announces National Fusion Energy Strategy Fusion Industry Association",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
-      "title": "IAEA Fusion Outlook Finds Record Money, AI Plasma Tools and an $80 Billion Gap Before Power Reaches the Grid - Nature World News",
-      "date": "2026-11-18",
-      "region": "Global",
-      "tag": "Plasma",
-      "source": "Nature World News",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdmVUUXd4VE5Bc3NCVnd2UGJxT2ZuX29HWjBTaUJ2Nk9TUDRwTGYzaVo4a29SNmthRHZIY0RaYjdDYVRwSWE3LTUyWDRWN3U4blhLdjhCZDllYUZHRUhyaUpnc04tMWNBXzhzN21JNVlSSTM3NXMwaEViUEVaNGpSVGl0TDEwYUJJQ3ZBZWUyaENjN25oTm1BUGU4NkdXbGxkSkZ3TnlISEZ3SHhRZUltUFc2amxWWFh6cjZrczRBRXh4dzhSc08tS2k1a0JibFNQR2ZtUTgxSTM3NGFXX1d3a24zLVFPcWhQZkVj?oc=5",
-      "summary": "IAEA Fusion Outlook Finds Record Money, AI Plasma Tools and an $80 Billion Gap Before Power Reaches the Grid Nature World News",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -254,6 +224,16 @@
     }
   ],
   "papers": [
+    {
+      "title": "BOUT++-K: A kinetic--fluid hybrid extension of BOUT++",
+      "date": "2026-12-07",
+      "field": "Simulation",
+      "level": "Preprint · check review status",
+      "url": "http://arxiv.org/abs/2612.10417v1",
+      "authors": "Kaixuan Fan, Chang Liu, Xueqiao Xu et al.",
+      "summary": "We present BOUT++-K, a hybrid extension of BOUT++ that couples a gyrokinetic description of energetic particles to a reduced two-fluid model of the bulk plasma. A $δf$ particle-in-cell module advances energetic particles in the ev…",
+      "question": "What is new, what evidence is shown, and what are the limitations?"
+    },
     {
       "title": "PLASMAFLOW: Data-driven simulation of tokamak plasma diagnostics",
       "date": "2026-12-06",
@@ -462,16 +442,6 @@
       "url": "http://arxiv.org/abs/2611.37127v1",
       "authors": "Jean-Marcel Rax, Julien Langlois, Renaud Gueroult",
       "summary": "Waves can carry angular momentum, in both the form of spin (SAM) and orbital angular momentum (OAM). In magnetized plasmas, spin eigenmodes described by circularly polarized waves have long been studied, while orbital angular mome…",
-      "question": "What is new, what evidence is shown, and what are the limitations?"
-    },
-    {
-      "title": "UniPlasmaTurb: A Unified Multi-Field Reconstruction and Forecasting Framework for Tokamak Edge Plasma Turbulence",
-      "date": "2026-11-26",
-      "field": "Diagnostics",
-      "level": "Preprint · check review status",
-      "url": "http://arxiv.org/abs/2611.36156v1",
-      "authors": "Xinxu Du, Xiao Wang, Xiang Gao et al.",
-      "summary": "Observations of tokamak edge turbulence have limited resolution, sparse sampling, or missing physical fields. Reconstruction and forecasting must accommodate these conditions while retaining localized density structures that avera…",
       "question": "What is new, what evidence is shown, and what are the limitations?"
     }
   ]
