@@ -1,15 +1,55 @@
 {
-  "updated": "2026-12-09T16:50:50Z",
+  "updated": "2026-12-10T18:20:01Z",
   "source_note": "Automated aggregator; article titles and abstracts link to original publishers. Verify claims independently.",
   "news": [
     {
-      "title": "16th ITER International School concludes in India - ITER",
-      "date": "2026-12-07",
-      "region": "Asia",
+      "title": "EU spreads fusion energy bets beyond ITER - Science|Business",
+      "date": "2026-12-10",
+      "region": "Europe · Global",
       "tag": "Global news",
-      "source": "ITER",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbG1zSVdFbUJGak1tUFFCNjQwLTkwSnlNa3RKblRaUlRZY2NhdlZ5ZXZDcUVfdzEzSHZWZWxTRm1KT19NODdPaEJJY1hrOFdJNWRmUnUySjBBeUMtaGVZN05zM1Q1Wl9RZUJJcjd3YVVXT3RWZXFTZXBtcDlBcndiaTNoV2o?oc=5",
-      "summary": "16th ITER International School concludes in India ITER",
+      "source": "Science|Business",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTTAybF8zbTNGcmdidjUxcG1fSUFYR1AxcFZKT09YYzFFOFZWbEhfMzluVkVKbmF0bFQweWduZFIySzUxdW5saFF6dUo5aE43eHp5a1FnWnVhdmFVVTFtd2NSTmd5dWNVVFhEcHhrWjZxTEtBaVhYbXZ2SnZOaVc5eVR6cmxqWGV5NFViRW1WMlpMM28?oc=5",
+      "summary": "EU spreads fusion energy bets beyond ITER Science|Business",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
+      "title": "ITER vacuum vessel exempted from fission-based regulation - American Nuclear Society -- ANS",
+      "date": "2026-12-10",
+      "region": "North America",
+      "tag": "Engineering",
+      "source": "American Nuclear Society -- ANS",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTm5oeGVqWnF0VFdQenpuTTdEa2E3OWpva1AzZExHcUNpd3dtanFjZjBZVUw5MGdRaWM2aC1MTTF4SGo5aHBPblRmTDlhMnc3ZkM4Rko3c0JVTmJFdjNUNGFhb1k2TDhCaVk4ZG1OZFV5SnhWT1gtUDV3SmprQ1lWZGRnU2g4WUxnT3VCSmJpRjVVRXg3V3BPM1kxRQ?oc=5",
+      "summary": "ITER vacuum vessel exempted from fission-based regulation American Nuclear Society -- ANS",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
+      "title": "Inertia-LLNL fusion partnership reports progress on design - American Nuclear Society -- ANS",
+      "date": "2026-12-09",
+      "region": "North America",
+      "tag": "Collaboration",
+      "source": "American Nuclear Society -- ANS",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVjc2N2Y1WU81N2pHbWlfeVJiUXJmTi1KbHVURzkzczJvcmxEM0phTFNBVzR3azVyZHNWWFNkZ1N0YV9maU5ydmxmcVBwUDd4WENQYThmVUVrUzVZTzhZQzh6NjJlcThHVDBFTlNjREwtbFRRZUwzcnd0eUVGZ0JHS25YbWxEaHBoYktTRDZzV1VOdHh4U2EwQnJuRXQ?oc=5",
+      "summary": "Inertia-LLNL fusion partnership reports progress on design American Nuclear Society -- ANS",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
+      "title": "Plasma sustained for record 11,339 seconds: China’s HH70 fusion reactor claims endurance milestone - Interesting Engineering",
+      "date": "2026-12-08",
+      "region": "Asia",
+      "tag": "Plasma",
+      "source": "Interesting Engineering",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaWpzSkE0U0loYlRtbjhhaDlRUzVBYjRnS1NjZE1tc1ZLMkRvRTlkQWRmc3FDZVZuMUZ4eEtzZVR0a0g4UjhjejNxYTBXamV0Z29oeUVVNVA3Ykg2NXB5LXFJMnF5dlRkRmMwTm5WVmVFNEcyWlFRaFRNS1BwMW1HLXpscFZGdDhvNVM3Zzdn?oc=5",
+      "summary": "Plasma sustained for record 11,339 seconds: China’s HH70 fusion reactor claims endurance milestone Interesting Engineering",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
+      "title": "EC plans fusion framework, calls for new test facilities - American Nuclear Society -- ANS",
+      "date": "2026-12-07",
+      "region": "North America",
+      "tag": "Global news",
+      "source": "American Nuclear Society -- ANS",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTWFtY1FUcVkzVEtoM2p3UWQ5WkNtNEVCa0Y5bUpVaEtJblRpS1FrLWltdVdjOVF2STRvWGdLQ0g0a1c1YUx3UHAxaXBjOGJzQ0RHLWg1aWNFWmcwN2kwZEE2ZURSZzNTSVJha3RMb1ZHZUtkRnE3QzRCdVRKLVR1SzQ4VHlhLTZxOVhjV0RTTmRhcHFvd1pjMWpR?oc=5",
+      "summary": "EC plans fusion framework, calls for new test facilities American Nuclear Society -- ANS",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -23,6 +63,16 @@
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
+      "title": "16th ITER International School concludes in India - ITER",
+      "date": "2026-12-07",
+      "region": "Asia",
+      "tag": "Global news",
+      "source": "ITER",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbG1zSVdFbUJGak1tUFFCNjQwLTkwSnlNa3RKblRaUlRZY2NhdlZ5ZXZDcUVfdzEzSHZWZWxTRm1KT19NODdPaEJJY1hrOFdJNWRmUnUySjBBeUMtaGVZN05zM1Q1Wl9RZUJJcjd3YVVXT3RWZXFTZXBtcDlBcndiaTNoV2o?oc=5",
+      "summary": "16th ITER International School concludes in India ITER",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
       "title": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth - Science Daily",
       "date": "2026-12-05",
       "region": "Global",
@@ -30,6 +80,26 @@
       "source": "Science Daily",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1BZHBmNVp4VmtCS01ZUTlTNlF2WEJIOTYzYnNYUHY5SW9BNGFramE1NkV6c1VGdzFGNnEtZXR5aHJQU2NKaTdkRVlNcm5jRVBscFBFdVE4OHJET0Q0Rmc3aDJXbjRfZHRrN3ZJTDd5SQ?oc=5",
       "summary": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth Science Daily",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
+      "title": "EU launches fusion energy strategy - World Nuclear News",
+      "date": "2026-12-04",
+      "region": "Global",
+      "tag": "Global news",
+      "source": "World Nuclear News",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16RF9xcHlCZzk0bDM5VDdtQlQ2b3BzMHpNenZIVnZkRUV4WHVSdGI3UVZNSF9nemRoVFNYYUdWa2pZb3FlcFFYamprSHpSMXE5WW1weXpiV2lDdHRwRlRFcnpEQVNSVk9oby1NZG9jS2ViR2tSaWNrRExKU2liWTA?oc=5",
+      "summary": "EU launches fusion energy strategy World Nuclear News",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
+      "title": "Fusion energy: EU leads research, China drives innovation, the US tops investments - EU Science Hub",
+      "date": "2026-12-03",
+      "region": "Asia",
+      "tag": "Policy",
+      "source": "EU Science Hub",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTWFSOWVVX3BGRTVsVEoySTNuOGZUOGFDRXVBaWp5QklQLTRTTkNjQk1zZ1NRODhuVzhiUzZKbTlCUEdFRjEycEMwc2U0VnF5OU16QmhFMjBnZzNqcHlfVldXTVNxMDVyR09ZME44VjQ4bzd6VHhsNW9PVmsxY0ZETnZ2SFN3eWMxdFppVURHUXFsTmhScE16WWpHZTczRFU2cVRiVS1WbTRvTjVSMEN2QlJkVXZCV3JxTDVFLU9LeGpzS0RPU19hM3ZrWGc1N2VuYURxOWtTTXdSTXVkZGw3cEJkdmNYSGtZ?oc=5",
+      "summary": "Fusion energy: EU leads research, China drives innovation, the US tops investments EU Science Hub",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -100,16 +170,6 @@
       "source": "World Nuclear News",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNm11bmoxb1QtU21sSlpFeE51VElQbHM4blhoams1bTc1MGNuWG9obDl1SkNrM3V5WTNzSFhuQ1ZQb2psR08xX1hXcVFvOUdEeFI1WWJHd1JPclR6SUxQLU8zTVdEbFJFNExCS0RiRjJDeEFxU3VWR2M5bmdyU2w5d2N2Vms4M0ZNb2pZbUxudURKaXp0VUtLS0szRGc?oc=5",
       "summary": "Pacific Fusion secures key licence for New Mexico campus World Nuclear News",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
-      "title": "France Announces National Fusion Energy Strategy - Fusion Industry Association",
-      "date": "2026-11-18",
-      "region": "Europe · Global",
-      "tag": "Global news",
-      "source": "Fusion Industry Association",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSHRsVEplVWsxSmFEYy1yU0h1blgydVBBVXlsN1RDOERGVzNIcTJYUkZ0VGctYTQ0YmVvVVljdkJ6TExWY2lYeGpPUFZIYmZ4NTdCUXRBZlBMWFRxQ0Y5MUFNY2xIR1JjZXZxOHVDT05tUVFacFJBUmRHbkxObGl0ajBnTHE0OTBrY0ZxMUoxaG5tRHcwN3c?oc=5",
-      "summary": "France Announces National Fusion Energy Strategy Fusion Industry Association",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -204,6 +264,16 @@
     }
   ],
   "papers": [
+    {
+      "title": "Quantum computation of monoenergetic neoclassical transport in stellarators",
+      "date": "2026-12-09",
+      "field": "Stellarator",
+      "level": "Preprint · check review status",
+      "url": "http://arxiv.org/abs/2612.14274v1",
+      "authors": "Jaemin Seo",
+      "summary": "Stellarator development for low-carbon fusion power requires repeated kinetic transport calculations whose response space grows rapidly with resolution. Quantum linear-system algorithms offer a compact route from that response to…",
+      "question": "What is new, what evidence is shown, and what are the limitations?"
+    },
     {
       "title": "Hydrodynamic scaling implosions with laser wavelength for inertial fusion energy",
       "date": "2026-12-08",
@@ -412,16 +482,6 @@
       "url": "http://arxiv.org/abs/2611.40181v1",
       "authors": "Mark F. Adams",
       "summary": "Implicit Eulerian models of magnetized plasmas need GPU solvers for their stiff terms: the advection along the magnetic field, the field equation and the collisions. This paper describes such solvers in a discontinuous Galerkin co…",
-      "question": "What is new, what evidence is shown, and what are the limitations?"
-    },
-    {
-      "title": "Dynamics-Informed Adaptive Offline RL for Real-Time Tokamak Plasma Control",
-      "date": "2026-11-29",
-      "field": "Diagnostics",
-      "level": "Preprint · check review status",
-      "url": "http://arxiv.org/abs/2611.39335v1",
-      "authors": "Rohit Sonker, Xiaoyan Hu, Hiro Josep Farre Kaga et al.",
-      "summary": "Tracking plasma profiles, such as electron temperature and rotation, remains a challenging task in tokamak nuclear fusion. While RL-based approaches offer a promising path for multi-input-multi-output control systems, existing fra…",
       "question": "What is new, what evidence is shown, and what are the limitations?"
     }
   ]
