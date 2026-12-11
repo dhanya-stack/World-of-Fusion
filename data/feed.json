@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T18:20:01Z",
+  "updated": "2026-12-11T19:40:50Z",
   "source_note": "Automated aggregator; article titles and abstracts link to original publishers. Verify claims independently.",
   "news": [
     {
@@ -13,6 +13,16 @@
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
+      "title": "France releases report on nuclear project financing, announces 10-year fusion strategy - American Nuclear Society -- ANS",
+      "date": "2026-12-10",
+      "region": "North America",
+      "tag": "Global news",
+      "source": "American Nuclear Society -- ANS",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNY01UOHFUcHJtdGtEcGI3cFVId0pNMDAxVmRQNE9LRENmSm5weENpa1JvRjlYQ2dmbzBNS0pIRkRnTURMNlpydGRVOUVnWGpxNktPbDh0ZlRoUmtzS0lnbS0wNG1KN2syaFJRMGdlbEp3RjlWcTltTVhuanp5SnBCZWwzNVJya1JkMlhkTE1xSHUwNHoxbThLQjc2NE1GYjVVLXpnX3M3c3FwSXk0c3hQYjNPOGFEWHZWNmtEZ2JBWGo?oc=5",
+      "summary": "France releases report on nuclear project financing, announces 10-year fusion strategy American Nuclear Society -- ANS",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
       "title": "ITER vacuum vessel exempted from fission-based regulation - American Nuclear Society -- ANS",
       "date": "2026-12-10",
       "region": "North America",
@@ -20,36 +30,6 @@
       "source": "American Nuclear Society -- ANS",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTm5oeGVqWnF0VFdQenpuTTdEa2E3OWpva1AzZExHcUNpd3dtanFjZjBZVUw5MGdRaWM2aC1MTTF4SGo5aHBPblRmTDlhMnc3ZkM4Rko3c0JVTmJFdjNUNGFhb1k2TDhCaVk4ZG1OZFV5SnhWT1gtUDV3SmprQ1lWZGRnU2g4WUxnT3VCSmJpRjVVRXg3V3BPM1kxRQ?oc=5",
       "summary": "ITER vacuum vessel exempted from fission-based regulation American Nuclear Society -- ANS",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
-      "title": "Inertia-LLNL fusion partnership reports progress on design - American Nuclear Society -- ANS",
-      "date": "2026-12-09",
-      "region": "North America",
-      "tag": "Collaboration",
-      "source": "American Nuclear Society -- ANS",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVjc2N2Y1WU81N2pHbWlfeVJiUXJmTi1KbHVURzkzczJvcmxEM0phTFNBVzR3azVyZHNWWFNkZ1N0YV9maU5ydmxmcVBwUDd4WENQYThmVUVrUzVZTzhZQzh6NjJlcThHVDBFTlNjREwtbFRRZUwzcnd0eUVGZ0JHS25YbWxEaHBoYktTRDZzV1VOdHh4U2EwQnJuRXQ?oc=5",
-      "summary": "Inertia-LLNL fusion partnership reports progress on design American Nuclear Society -- ANS",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
-      "title": "Plasma sustained for record 11,339 seconds: China’s HH70 fusion reactor claims endurance milestone - Interesting Engineering",
-      "date": "2026-12-08",
-      "region": "Asia",
-      "tag": "Plasma",
-      "source": "Interesting Engineering",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaWpzSkE0U0loYlRtbjhhaDlRUzVBYjRnS1NjZE1tc1ZLMkRvRTlkQWRmc3FDZVZuMUZ4eEtzZVR0a0g4UjhjejNxYTBXamV0Z29oeUVVNVA3Ykg2NXB5LXFJMnF5dlRkRmMwTm5WVmVFNEcyWlFRaFRNS1BwMW1HLXpscFZGdDhvNVM3Zzdn?oc=5",
-      "summary": "Plasma sustained for record 11,339 seconds: China’s HH70 fusion reactor claims endurance milestone Interesting Engineering",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
-      "title": "EC plans fusion framework, calls for new test facilities - American Nuclear Society -- ANS",
-      "date": "2026-12-07",
-      "region": "North America",
-      "tag": "Global news",
-      "source": "American Nuclear Society -- ANS",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTWFtY1FUcVkzVEtoM2p3UWQ5WkNtNEVCa0Y5bUpVaEtJblRpS1FrLWltdVdjOVF2STRvWGdLQ0g0a1c1YUx3UHAxaXBjOGJzQ0RHLWg1aWNFWmcwN2kwZEE2ZURSZzNTSVJha3RMb1ZHZUtkRnE3QzRCdVRKLVR1SzQ4VHlhLTZxOVhjV0RTTmRhcHFvd1pjMWpR?oc=5",
-      "summary": "EC plans fusion framework, calls for new test facilities American Nuclear Society -- ANS",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -83,36 +63,6 @@
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
-      "title": "EU launches fusion energy strategy - World Nuclear News",
-      "date": "2026-12-04",
-      "region": "Global",
-      "tag": "Global news",
-      "source": "World Nuclear News",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16RF9xcHlCZzk0bDM5VDdtQlQ2b3BzMHpNenZIVnZkRUV4WHVSdGI3UVZNSF9nemRoVFNYYUdWa2pZb3FlcFFYamprSHpSMXE5WW1weXpiV2lDdHRwRlRFcnpEQVNSVk9oby1NZG9jS2ViR2tSaWNrRExKU2liWTA?oc=5",
-      "summary": "EU launches fusion energy strategy World Nuclear News",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
-      "title": "Fusion energy: EU leads research, China drives innovation, the US tops investments - EU Science Hub",
-      "date": "2026-12-03",
-      "region": "Asia",
-      "tag": "Policy",
-      "source": "EU Science Hub",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTWFSOWVVX3BGRTVsVEoySTNuOGZUOGFDRXVBaWp5QklQLTRTTkNjQk1zZ1NRODhuVzhiUzZKbTlCUEdFRjEycEMwc2U0VnF5OU16QmhFMjBnZzNqcHlfVldXTVNxMDVyR09ZME44VjQ4bzd6VHhsNW9PVmsxY0ZETnZ2SFN3eWMxdFppVURHUXFsTmhScE16WWpHZTczRFU2cVRiVS1WbTRvTjVSMEN2QlJkVXZCV3JxTDVFLU9LeGpzS0RPU19hM3ZrWGc1N2VuYURxOWtTTXdSTXVkZGw3cEJkdmNYSGtZ?oc=5",
-      "summary": "Fusion energy: EU leads research, China drives innovation, the US tops investments EU Science Hub",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
-      "title": "Record-breaking 6-tesla US magnet could unlock next-gen fusion reactors, colliders - Interesting Engineering",
-      "date": "2026-12-03",
-      "region": "North America",
-      "tag": "Magnets",
-      "source": "Interesting Engineering",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcGpBMWNTSFFMMFNFYmJ1Wk9VekxDZG02T0lHcVIxaHhsY2ZLZXltMl8xdUp2SUZWS19TT3VlOWdZQXFNbGxoUG42ejJxMUZUZ2JUYUlLdUJ5OWswWnNGRnFIbEhrcUdtNHpPLXdybjNZd01GUzFreW9yMnhuUkFub1ZzWU5Jdw?oc=5",
-      "summary": "Record-breaking 6-tesla US magnet could unlock next-gen fusion reactors, colliders Interesting Engineering",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
       "title": "40-year-old nuclear fusion reactor code on trapping hot plasma solved - Interesting Engineering",
       "date": "2026-11-30",
       "region": "Global",
@@ -120,6 +70,16 @@
       "source": "Interesting Engineering",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYm5VNk1femVQOENnUFZnQmxpR1I0TXdvRE9uM3NjSHVWVDdLTVAzRHZUeE9CdUd2U3JtNmd4THFaOHlaREJ5QXlGQXpiRmliTjFkMkxCNElPamN1b21pRmg0a0NuellBaUpVTEoySHBOdV9TS2hUTkhUaDZBSzVvNVF6ZlRDa25EQWkzUS1Gaw?oc=5",
       "summary": "40-year-old nuclear fusion reactor code on trapping hot plasma solved Interesting Engineering",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
+      "title": "16th ITER International School announced in India: \"Tokamaks as Fusion Reactors\" - ITER",
+      "date": "2026-11-30",
+      "region": "Asia",
+      "tag": "Plasma",
+      "source": "ITER",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQ3VhZ3NNYlFXamJBY0VIam5FcDgwRlVpVnhFTnZpb2Jfb3FaQ2RTMlZVUERaWXk1YktlRE94TXI1THdyZ0xpSmZ3M2ZvbmlkNk1uR09US1dEV2pWMlZ6MWhFckJ2c3ZocUtFWFRJb05ZMmk5QTlJc3FOLVpKYnFBV1J5czdaMUpSLTJ1YWN5b0RyZEliWHlOSTdRdVlkajBSUWZNSVB3?oc=5",
+      "summary": "16th ITER International School announced in India: \"Tokamaks as Fusion Reactors\" ITER",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -170,6 +130,16 @@
       "source": "World Nuclear News",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNm11bmoxb1QtU21sSlpFeE51VElQbHM4blhoams1bTc1MGNuWG9obDl1SkNrM3V5WTNzSFhuQ1ZQb2psR08xX1hXcVFvOUdEeFI1WWJHd1JPclR6SUxQLU8zTVdEbFJFNExCS0RiRjJDeEFxU3VWR2M5bmdyU2w5d2N2Vms4M0ZNb2pZbUxudURKaXp0VUtLS0szRGc?oc=5",
       "summary": "Pacific Fusion secures key licence for New Mexico campus World Nuclear News",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
+      "title": "France Announces National Fusion Energy Strategy - Fusion Industry Association",
+      "date": "2026-11-18",
+      "region": "Europe · Global",
+      "tag": "Global news",
+      "source": "Fusion Industry Association",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSHRsVEplVWsxSmFEYy1yU0h1blgydVBBVXlsN1RDOERGVzNIcTJYUkZ0VGctYTQ0YmVvVVljdkJ6TExWY2lYeGpPUFZIYmZ4NTdCUXRBZlBMWFRxQ0Y5MUFNY2xIR1JjZXZxOHVDT05tUVFacFJBUmRHbkxObGl0ajBnTHE0OTBrY0ZxMUoxaG5tRHcwN3c?oc=5",
+      "summary": "France Announces National Fusion Energy Strategy Fusion Industry Association",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -264,6 +234,16 @@
     }
   ],
   "papers": [
+    {
+      "title": "Quantum Effects in Plasmas II: Nonequilibrium",
+      "date": "2026-12-10",
+      "field": "Diagnostics",
+      "level": "Preprint · check review status",
+      "url": "http://arxiv.org/abs/2612.16379v1",
+      "authors": "Michael Bonitz, Hanno Kählert, Daniels Krimans et al.",
+      "summary": "In a recent article [M. Bonitz \\textit{et al.}, Phys. Plasmas \\textbf{33}, 100502 (2026), ``paper I''] an overview on quantum effects in plasmas in equilibrium was given that included a historical overview and a basic introduction…",
+      "question": "What is new, what evidence is shown, and what are the limitations?"
+    },
     {
       "title": "Quantum computation of monoenergetic neoclassical transport in stellarators",
       "date": "2026-12-09",
@@ -472,16 +452,6 @@
       "url": "http://arxiv.org/abs/2611.40936v1",
       "authors": "Junzhe Liu, Haotian Chen, Xishuo Wei",
       "summary": "Designing stellarator magnetic fields with favorable confinement properties and practical coils is a challenging task. This design problem can be formulated as either a two-stage or a single-stage numerical optimization problem. T…",
-      "question": "What is new, what evidence is shown, and what are the limitations?"
-    },
-    {
-      "title": "Scalable Solvers for Implicit Eulerian Models of Magnetized Plasmas",
-      "date": "2026-11-30",
-      "field": "Simulation",
-      "level": "Preprint · check review status",
-      "url": "http://arxiv.org/abs/2611.40181v1",
-      "authors": "Mark F. Adams",
-      "summary": "Implicit Eulerian models of magnetized plasmas need GPU solvers for their stiff terms: the advection along the magnetic field, the field equation and the collisions. This paper describes such solvers in a discontinuous Galerkin co…",
       "question": "What is new, what evidence is shown, and what are the limitations?"
     }
   ]
