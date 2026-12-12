@@ -1,7 +1,17 @@
 {
-  "updated": "2026-12-11T19:40:50Z",
+  "updated": "2026-12-12T18:20:19Z",
   "source_note": "Automated aggregator; article titles and abstracts link to original publishers. Verify claims independently.",
   "news": [
+    {
+      "title": "ITER vacuum vessel exempted from fission-based regulation - American Nuclear Society -- ANS",
+      "date": "2026-12-11",
+      "region": "North America",
+      "tag": "Engineering",
+      "source": "American Nuclear Society -- ANS",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTm5oeGVqWnF0VFdQenpuTTdEa2E3OWpva1AzZExHcUNpd3dtanFjZjBZVUw5MGdRaWM2aC1MTTF4SGo5aHBPblRmTDlhMnc3ZkM4Rko3c0JVTmJFdjNUNGFhb1k2TDhCaVk4ZG1OZFV5SnhWT1gtUDV3SmprQ1lWZGRnU2g4WUxnT3VCSmJpRjVVRXg3V3BPM1kxRQ?oc=5",
+      "summary": "ITER vacuum vessel exempted from fission-based regulation American Nuclear Society -- ANS",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
     {
       "title": "EU spreads fusion energy bets beyond ITER - Science|Business",
       "date": "2026-12-10",
@@ -20,16 +30,6 @@
       "source": "American Nuclear Society -- ANS",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNY01UOHFUcHJtdGtEcGI3cFVId0pNMDAxVmRQNE9LRENmSm5weENpa1JvRjlYQ2dmbzBNS0pIRkRnTURMNlpydGRVOUVnWGpxNktPbDh0ZlRoUmtzS0lnbS0wNG1KN2syaFJRMGdlbEp3RjlWcTltTVhuanp5SnBCZWwzNVJya1JkMlhkTE1xSHUwNHoxbThLQjc2NE1GYjVVLXpnX3M3c3FwSXk0c3hQYjNPOGFEWHZWNmtEZ2JBWGo?oc=5",
       "summary": "France releases report on nuclear project financing, announces 10-year fusion strategy American Nuclear Society -- ANS",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
-      "title": "ITER vacuum vessel exempted from fission-based regulation - American Nuclear Society -- ANS",
-      "date": "2026-12-10",
-      "region": "North America",
-      "tag": "Engineering",
-      "source": "American Nuclear Society -- ANS",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTm5oeGVqWnF0VFdQenpuTTdEa2E3OWpva1AzZExHcUNpd3dtanFjZjBZVUw5MGdRaWM2aC1MTTF4SGo5aHBPblRmTDlhMnc3ZkM4Rko3c0JVTmJFdjNUNGFhb1k2TDhCaVk4ZG1OZFV5SnhWT1gtUDV3SmprQ1lWZGRnU2g4WUxnT3VCSmJpRjVVRXg3V3BPM1kxRQ?oc=5",
-      "summary": "ITER vacuum vessel exempted from fission-based regulation American Nuclear Society -- ANS",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -63,16 +63,6 @@
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
-      "title": "40-year-old nuclear fusion reactor code on trapping hot plasma solved - Interesting Engineering",
-      "date": "2026-11-30",
-      "region": "Global",
-      "tag": "Plasma",
-      "source": "Interesting Engineering",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYm5VNk1femVQOENnUFZnQmxpR1I0TXdvRE9uM3NjSHVWVDdLTVAzRHZUeE9CdUd2U3JtNmd4THFaOHlaREJ5QXlGQXpiRmliTjFkMkxCNElPamN1b21pRmg0a0NuellBaUpVTEoySHBOdV9TS2hUTkhUaDZBSzVvNVF6ZlRDa25EQWkzUS1Gaw?oc=5",
-      "summary": "40-year-old nuclear fusion reactor code on trapping hot plasma solved Interesting Engineering",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
       "title": "16th ITER International School announced in India: \"Tokamaks as Fusion Reactors\" - ITER",
       "date": "2026-11-30",
       "region": "Asia",
@@ -83,6 +73,16 @@
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
+      "title": "40-year-old nuclear fusion reactor code on trapping hot plasma solved - Interesting Engineering",
+      "date": "2026-11-30",
+      "region": "Global",
+      "tag": "Plasma",
+      "source": "Interesting Engineering",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYm5VNk1femVQOENnUFZnQmxpR1I0TXdvRE9uM3NjSHVWVDdLTVAzRHZUeE9CdUd2U3JtNmd4THFaOHlaREJ5QXlGQXpiRmliTjFkMkxCNElPamN1b21pRmg0a0NuellBaUpVTEoySHBOdV9TS2hUTkhUaDZBSzVvNVF6ZlRDa25EQWkzUS1Gaw?oc=5",
+      "summary": "40-year-old nuclear fusion reactor code on trapping hot plasma solved Interesting Engineering",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
       "title": "A tight squeeze - ITER",
       "date": "2026-11-27",
       "region": "Europe · Global",
@@ -90,16 +90,6 @@
       "source": "ITER",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE41S1FfNHVwSk0yNFUzT3ZxMjBmV1R4aUs5RTRPSjRiV0tnX3J5c0tSTk1TV2Z2QldweDd4bHpJYnBsd0YtR2FaNHJfYzFlS25kWnl4V2VqM08?oc=5",
       "summary": "A tight squeeze ITER",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
-      "title": "First radial plate manufactured for Proxima stellarator - World Nuclear News",
-      "date": "2026-11-25",
-      "region": "Europe · Global",
-      "tag": "Plasma",
-      "source": "World Nuclear News",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdGZhU3luRmpKTW1KcEJKeGhza3JEak8xY0Yzc1l1ZW9xS3JqdVlKYV9uSU9RSHdVQy1pdjdRMnVuY0c4LTcwRHVvQ2hXWmVlMWdfNTI4OFZFUjFNaW82YUFCWGpzLWFnblQxWjFOTUthbVpvR1B0MVB2UEpOOXhvb214dDJQaHFlQmk1cEoxM3dRYmhCUnNtOFE3RjEzc2VT?oc=5",
-      "summary": "First radial plate manufactured for Proxima stellarator World Nuclear News",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
