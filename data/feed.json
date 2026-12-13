@@ -1,17 +1,7 @@
 {
-  "updated": "2026-12-12T18:20:19Z",
+  "updated": "2026-12-13T17:51:06Z",
   "source_note": "Automated aggregator; article titles and abstracts link to original publishers. Verify claims independently.",
   "news": [
-    {
-      "title": "ITER vacuum vessel exempted from fission-based regulation - American Nuclear Society -- ANS",
-      "date": "2026-12-11",
-      "region": "North America",
-      "tag": "Engineering",
-      "source": "American Nuclear Society -- ANS",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTm5oeGVqWnF0VFdQenpuTTdEa2E3OWpva1AzZExHcUNpd3dtanFjZjBZVUw5MGdRaWM2aC1MTTF4SGo5aHBPblRmTDlhMnc3ZkM4Rko3c0JVTmJFdjNUNGFhb1k2TDhCaVk4ZG1OZFV5SnhWT1gtUDV3SmprQ1lWZGRnU2g4WUxnT3VCSmJpRjVVRXg3V3BPM1kxRQ?oc=5",
-      "summary": "ITER vacuum vessel exempted from fission-based regulation American Nuclear Society -- ANS",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
     {
       "title": "EU spreads fusion energy bets beyond ITER - Science|Business",
       "date": "2026-12-10",
@@ -20,16 +10,6 @@
       "source": "Science|Business",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTTAybF8zbTNGcmdidjUxcG1fSUFYR1AxcFZKT09YYzFFOFZWbEhfMzluVkVKbmF0bFQweWduZFIySzUxdW5saFF6dUo5aE43eHp5a1FnWnVhdmFVVTFtd2NSTmd5dWNVVFhEcHhrWjZxTEtBaVhYbXZ2SnZOaVc5eVR6cmxqWGV5NFViRW1WMlpMM28?oc=5",
       "summary": "EU spreads fusion energy bets beyond ITER Science|Business",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
-      "title": "France releases report on nuclear project financing, announces 10-year fusion strategy - American Nuclear Society -- ANS",
-      "date": "2026-12-10",
-      "region": "North America",
-      "tag": "Global news",
-      "source": "American Nuclear Society -- ANS",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNY01UOHFUcHJtdGtEcGI3cFVId0pNMDAxVmRQNE9LRENmSm5weENpa1JvRjlYQ2dmbzBNS0pIRkRnTURMNlpydGRVOUVnWGpxNktPbDh0ZlRoUmtzS0lnbS0wNG1KN2syaFJRMGdlbEp3RjlWcTltTVhuanp5SnBCZWwzNVJya1JkMlhkTE1xSHUwNHoxbThLQjc2NE1GYjVVLXpnX3M3c3FwSXk0c3hQYjNPOGFEWHZWNmtEZ2JBWGo?oc=5",
-      "summary": "France releases report on nuclear project financing, announces 10-year fusion strategy American Nuclear Society -- ANS",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -63,16 +43,6 @@
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
-      "title": "16th ITER International School announced in India: \"Tokamaks as Fusion Reactors\" - ITER",
-      "date": "2026-11-30",
-      "region": "Asia",
-      "tag": "Plasma",
-      "source": "ITER",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQ3VhZ3NNYlFXamJBY0VIam5FcDgwRlVpVnhFTnZpb2Jfb3FaQ2RTMlZVUERaWXk1YktlRE94TXI1THdyZ0xpSmZ3M2ZvbmlkNk1uR09US1dEV2pWMlZ6MWhFckJ2c3ZocUtFWFRJb05ZMmk5QTlJc3FOLVpKYnFBV1J5czdaMUpSLTJ1YWN5b0RyZEliWHlOSTdRdVlkajBSUWZNSVB3?oc=5",
-      "summary": "16th ITER International School announced in India: \"Tokamaks as Fusion Reactors\" ITER",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
       "title": "40-year-old nuclear fusion reactor code on trapping hot plasma solved - Interesting Engineering",
       "date": "2026-11-30",
       "region": "Global",
@@ -80,6 +50,16 @@
       "source": "Interesting Engineering",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYm5VNk1femVQOENnUFZnQmxpR1I0TXdvRE9uM3NjSHVWVDdLTVAzRHZUeE9CdUd2U3JtNmd4THFaOHlaREJ5QXlGQXpiRmliTjFkMkxCNElPamN1b21pRmg0a0NuellBaUpVTEoySHBOdV9TS2hUTkhUaDZBSzVvNVF6ZlRDa25EQWkzUS1Gaw?oc=5",
       "summary": "40-year-old nuclear fusion reactor code on trapping hot plasma solved Interesting Engineering",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
+      "title": "16th ITER International School announced in India: \"Tokamaks as Fusion Reactors\" - ITER",
+      "date": "2026-11-30",
+      "region": "Asia",
+      "tag": "Plasma",
+      "source": "ITER",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQ3VhZ3NNYlFXamJBY0VIam5FcDgwRlVpVnhFTnZpb2Jfb3FaQ2RTMlZVUERaWXk1YktlRE94TXI1THdyZ0xpSmZ3M2ZvbmlkNk1uR09US1dEV2pWMlZ6MWhFckJ2c3ZocUtFWFRJb05ZMmk5QTlJc3FOLVpKYnFBV1J5czdaMUpSLTJ1YWN5b0RyZEliWHlOSTdRdVlkajBSUWZNSVB3?oc=5",
+      "summary": "16th ITER International School announced in India: \"Tokamaks as Fusion Reactors\" ITER",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -103,6 +83,16 @@
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
+      "title": "Comment: Fusion hiring boom opens doors to engineers from other sectors - The Engineer",
+      "date": "2026-11-23",
+      "region": "Global",
+      "tag": "Global news",
+      "source": "The Engineer",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYjBEVS0ta0xTNFl5Rmp4RkdtN2lMdjRqRjhOYi12dU5TdVk4LUdKVjZjWHR0Q3dPZ3lycnA2S3BXRURFWVc3QmNmdENydzEtMVZmMk5MTXl3M1N3V2xfS2pXZThyXzFuVmFzR3hfWnFaeUp2cDdOTVpfbVk4cDQ4QnpVWU5IV0NqcW5LMl9vTmpBTGNvVDNNakZ3Y2JSTktmYm90d01R?oc=5",
+      "summary": "Comment: Fusion hiring boom opens doors to engineers from other sectors The Engineer",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
       "title": "Theory explains how fusion plasmas enter a state of improved energy confinement, solving a 40-year puzzle - Phys.org",
       "date": "2026-11-20",
       "region": "Global",
@@ -118,7 +108,7 @@
       "region": "North America",
       "tag": "Global news",
       "source": "World Nuclear News",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNm11bmoxb1QtU21sSlpFeE51VElQbHM4blhoams1bTc1MGNuWG9obDl1SkNrM3V5WTNzSFhuQ1ZQb2psR08xX1hXcVFvOUdEeFI1WWJHd1JPclR6SUxQLU8zTVdEbFJFNExCS0RiRjJDeEFxU3VWR2M5bmdyU2w5d2N2Vms4M0ZNb2pZbUxudURKaXp0VUtLS0szRGc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUFZjZmdCZEtIOXFjMU5lYUhoRnhQeDcyNWtFQ2xUSjlTMGxRc1J3SGhXVEFYWnkwWGx2QklMYVhScXBKUFZjSl9iNXUyUzB0b09JU3otZ1Fzbkx1dEdxVlhfXzNPQVJ3RFlGdGs1VkI0RkU4Nkh6OXViVV9ybGJqUlRLUVZWbkxqZ2lybnEweUhsOVNhX0FmQXpkOWwtdFRSMEE?oc=5",
       "summary": "Pacific Fusion secures key licence for New Mexico campus World Nuclear News",
       "why": "Aggregation: check the original reporting and publication date."
     },
