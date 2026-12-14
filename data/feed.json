@@ -1,7 +1,17 @@
 {
-  "updated": "2026-12-13T17:51:06Z",
+  "updated": "2026-12-14T19:24:32Z",
   "source_note": "Automated aggregator; article titles and abstracts link to original publishers. Verify claims independently.",
   "news": [
+    {
+      "title": "China’s HH70 fusion reactor shatters world record with 5.5-hour plasma run - Interesting Engineering",
+      "date": "2026-12-13",
+      "region": "Asia",
+      "tag": "Plasma",
+      "source": "Interesting Engineering",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZ3R4UkJiSDhwR3V5UlA1TktGQ2pTWmNNV2FVMDlHN1RQRTlOWkhWQkdiN3c1a0w1d3FNQ2t0eXh0NmMzRE53SVd4a3dwZ01aa2M0bzduSHIzR2htNlJuVGFwdDhpMGRzb09KZjhJMGtDcDN5MVc0aGhRY1U1VjNCSUxNZDBjTWM?oc=5",
+      "summary": "China’s HH70 fusion reactor shatters world record with 5.5-hour plasma run Interesting Engineering",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
     {
       "title": "EU spreads fusion energy bets beyond ITER - Science|Business",
       "date": "2026-12-10",
@@ -215,6 +225,46 @@
   ],
   "papers": [
     {
+      "title": "PKURF All Domain FD-FEM-FD Coupling Method of ICRH",
+      "date": "2026-12-11",
+      "field": "Simulation",
+      "level": "Preprint · check review status",
+      "url": "http://arxiv.org/abs/2612.18736v1",
+      "authors": "Pizhao Qin, Ziyu Wang, Yiting Yin et al.",
+      "summary": "Full wave simulation in the ion cyclotron range of frequencies (ICRF) must represent a hot plasma whose dielectric tensor contains kinetic and nonlocal effects. It must also represent the edge plasma and the geometrically complex…",
+      "question": "What is new, what evidence is shown, and what are the limitations?"
+    },
+    {
+      "title": "Application of the FLIPEC, free-boundary, 2D equilibrium code to the interpretation of tokamak discharges with plasma flows and anisotropy",
+      "date": "2026-12-11",
+      "field": "Plasma physics",
+      "level": "Preprint · check review status",
+      "url": "http://arxiv.org/abs/2612.18700v1",
+      "authors": "Sergio García Herreros, Luis Raúl Sánchez Fernández",
+      "summary": "The calculation of MHD equilibrium configurations for tokamak plasmas is routinely performed for these fusion devices. Such calculations are usually performed under the assumption of negligible plasma flows and isotropic pressure.…",
+      "question": "What is new, what evidence is shown, and what are the limitations?"
+    },
+    {
+      "title": "PKURF: A Kinetic Full Wave Solver with FDFD Method",
+      "date": "2026-12-11",
+      "field": "Simulation",
+      "level": "Preprint · check review status",
+      "url": "http://arxiv.org/abs/2612.18133v1",
+      "authors": "Yiting Yin, Ziyu Wang, Pizhao Qin et al.",
+      "summary": "Ion cyclotron resonance heating (ICRH) heats ions directly in magnetic confinement fusion devices and supports plasma heating and current drive.Full wave solvers for ICRH must combine accurate kinetic physics with efficient numeri…",
+      "question": "What is new, what evidence is shown, and what are the limitations?"
+    },
+    {
+      "title": "Selective Electrostatic Control of Energetic Ions in High-\\b{eta} Magnetic Cusps",
+      "date": "2026-12-11",
+      "field": "Simulation",
+      "level": "Preprint · check review status",
+      "url": "http://arxiv.org/abs/2612.18023v1",
+      "authors": "Jaeyoung Park",
+      "summary": "Inertial electrostatic confinement (IEC) seeks to confine energetic ions for fusion, but Debye shielding severely limits the penetration of externally applied electric fields into dense plasmas. We propose a method to circumvent t…",
+      "question": "What is new, what evidence is shown, and what are the limitations?"
+    },
+    {
       "title": "Quantum Effects in Plasmas II: Nonequilibrium",
       "date": "2026-12-10",
       "field": "Diagnostics",
@@ -392,46 +442,6 @@
       "url": "http://arxiv.org/abs/2612.01444v1",
       "authors": "Gerald Gutenbrunner, Andreas Radler, Gianluca Galletti et al.",
       "summary": "Gyrokinetic simulations model the plasma turbulence governing heat transport in magnetically confined fusion devices. Due to their 5D nature, these simulations are computationally expensive and produce massive data volumes, with a…",
-      "question": "What is new, what evidence is shown, and what are the limitations?"
-    },
-    {
-      "title": "High-yield design options for a next-generation indirect-drive inertial confinement fusion facility",
-      "date": "2026-11-30",
-      "field": "Simulation",
-      "level": "Preprint · check review status",
-      "url": "http://arxiv.org/abs/2612.00400v1",
-      "authors": "C. R. Weber, D. S. Clark, S. Davidovits et al.",
-      "summary": "Indirect drive on a future 10 MJ, 351 nm laser facility would deliver high fusion yields well above those demonstrated on the National Ignition Facility (NIF). The predictions for performance depend on the available fuel mass, and…",
-      "question": "What is new, what evidence is shown, and what are the limitations?"
-    },
-    {
-      "title": "Diffusion Priors for Plasma Tomography: Bayesian Data-Driven Methods Applied to Soft X-Ray Reconstruction",
-      "date": "2026-11-30",
-      "field": "Diagnostics",
-      "level": "Preprint · check review status",
-      "url": "http://arxiv.org/abs/2611.41488v1",
-      "authors": "Daniele Hamm, Youssef Haouchat, Christian Theiler",
-      "summary": "Plasma emissivity reconstruction from tomographic data is a severely ill-posed problem. Established approaches rely on penalized likelihood formulations (including Bayesian ones) or, more recently, deep learning. The former are ro…",
-      "question": "What is new, what evidence is shown, and what are the limitations?"
-    },
-    {
-      "title": "Resonant theory with asymptotic-transit effects of toroidal ion-temperature-gradient instability in general geometry",
-      "date": "2026-11-30",
-      "field": "Stellarator",
-      "level": "Preprint · check review status",
-      "url": "http://arxiv.org/abs/2611.41271v1",
-      "authors": "M. C. L. Morren, M. J. Pueschel, J. H. E. Proll et al.",
-      "summary": "Based on an asymptotic expansion for weak parallel-streaming effects, we derive a simplified dispersion relation for the curvature-driven ion-temperature gradient (ITG) instability in the adiabatic-electron limit. The theory is va…",
-      "question": "What is new, what evidence is shown, and what are the limitations?"
-    },
-    {
-      "title": "Efficient Single-Stage Stellarator Optimization via a Modified Alternating Direction Method of Multipliers",
-      "date": "2026-11-30",
-      "field": "Stellarator",
-      "level": "Preprint · check review status",
-      "url": "http://arxiv.org/abs/2611.40936v1",
-      "authors": "Junzhe Liu, Haotian Chen, Xishuo Wei",
-      "summary": "Designing stellarator magnetic fields with favorable confinement properties and practical coils is a challenging task. This design problem can be formulated as either a two-stage or a single-stage numerical optimization problem. T…",
       "question": "What is new, what evidence is shown, and what are the limitations?"
     }
   ]
