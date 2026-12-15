@@ -1,7 +1,37 @@
 {
-  "updated": "2026-12-14T19:24:32Z",
+  "updated": "2026-12-15T23:13:32Z",
   "source_note": "Automated aggregator; article titles and abstracts link to original publishers. Verify claims independently.",
   "news": [
+    {
+      "title": "Japan Passes Fusion Energy Promotion Act - Fusion Industry Association",
+      "date": "2026-12-15",
+      "region": "Asia",
+      "tag": "Global news",
+      "source": "Fusion Industry Association",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOLVpmVnd3QjJ6WXBWS1ZjejRvaGhydjlXNUIwNUZhV19MeEVGeWlrcTJhYkNQWndxZG9ObUxOeXdGTUJqaTV3dnlFX1k1WDRhZ3VtUU14ak4xQVdpLVd5dEZxVFZvQ2ZsMjZTaFItTkhsMFR1UVRQcXFva3RhRnNPQzZ0bjd4a1B6aThR?oc=5",
+      "summary": "Japan Passes Fusion Energy Promotion Act Fusion Industry Association",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
+      "title": "France releases report on nuclear project financing, announces 10-year fusion strategy - American Nuclear Society",
+      "date": "2026-12-15",
+      "region": "North America",
+      "tag": "Global news",
+      "source": "American Nuclear Society",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNY01UOHFUcHJtdGtEcGI3cFVId0pNMDAxVmRQNE9LRENmSm5weENpa1JvRjlYQ2dmbzBNS0pIRkRnTURMNlpydGRVOUVnWGpxNktPbDh0ZlRoUmtzS0lnbS0wNG1KN2syaFJRMGdlbEp3RjlWcTltTVhuanp5SnBCZWwzNVJya1JkMlhkTE1xSHUwNHoxbThLQjc2NE1GYjVVLXpnX3M3c3FwSXk0c3hQYjNPOGFEWHZWNmtEZ2JBWGo?oc=5",
+      "summary": "France releases report on nuclear project financing, announces 10-year fusion strategy American Nuclear Society",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
+      "title": "US deploys 160 NVIDIA GPUs and quantum links for nuclear fusion - Interesting Engineering",
+      "date": "2026-12-14",
+      "region": "North America",
+      "tag": "Global news",
+      "source": "Interesting Engineering",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBTWU04djdnWHl6bmpTSU51cGJYa3BERXlLaGpqckZXMGdfZDVwWUVsNDQySks1YjZ6aVZZc2NKcy01TVhPRHlOZnczN1ZiNlFuc2poOE5Xc3pTakVONDlJbWFTeWE2aHktSml2YnlUbmhxWHF4Z193?oc=5",
+      "summary": "US deploys 160 NVIDIA GPUs and quantum links for nuclear fusion Interesting Engineering",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
     {
       "title": "China’s HH70 fusion reactor shatters world record with 5.5-hour plasma run - Interesting Engineering",
       "date": "2026-12-13",
@@ -10,6 +40,16 @@
       "source": "Interesting Engineering",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZ3R4UkJiSDhwR3V5UlA1TktGQ2pTWmNNV2FVMDlHN1RQRTlOWkhWQkdiN3c1a0w1d3FNQ2t0eXh0NmMzRE53SVd4a3dwZ01aa2M0bzduSHIzR2htNlJuVGFwdDhpMGRzb09KZjhJMGtDcDN5MVc0aGhRY1U1VjNCSUxNZDBjTWM?oc=5",
       "summary": "China’s HH70 fusion reactor shatters world record with 5.5-hour plasma run Interesting Engineering",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
+      "title": "A Novel Path to Self-Heating Plasma for Fusion Ignition - Department of Energy (.gov)",
+      "date": "2026-12-11",
+      "region": "Global",
+      "tag": "Plasma",
+      "source": "Department of Energy (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUWNqZHlWVXhHUVdTZzRWekU4Q1dJaHRzMTdqZV9NNmx2Y1B3b2JpSjVvSlhHcGNfSDNrNGZBSGJCWUZ6Q3pvQm5sQkZCQlZuZ1lYQzQ4cWo1aVpwRFEwamE2ckMyLTJWT2JIeDByNFJrYTFwdWdWb1Q4NmZ0aklWdGxaS2ZXcl9udGpmVVp3MFFiMmc4?oc=5",
+      "summary": "A Novel Path to Self-Heating Plasma for Fusion Ignition Department of Energy (.gov)",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -83,6 +123,16 @@
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
+      "title": "First radial plate manufactured for Proxima stellarator - World Nuclear News",
+      "date": "2026-11-25",
+      "region": "Europe · Global",
+      "tag": "Plasma",
+      "source": "World Nuclear News",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdGZhU3luRmpKTW1KcEJKeGhza3JEak8xY0Yzc1l1ZW9xS3JqdVlKYV9uSU9RSHdVQy1pdjdRMnVuY0c4LTcwRHVvQ2hXWmVlMWdfNTI4OFZFUjFNaW82YUFCWGpzLWFnblQxWjFOTUthbVpvR1B0MVB2UEpOOXhvb214dDJQaHFlQmk1cEoxM3dRYmhCUnNtOFE3RjEzc2VT?oc=5",
+      "summary": "First radial plate manufactured for Proxima stellarator World Nuclear News",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
       "title": "ITER sustains strong project execution - ITER",
       "date": "2026-11-23",
       "region": "Europe · Global",
@@ -123,16 +173,6 @@
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
-      "title": "France Announces National Fusion Energy Strategy - Fusion Industry Association",
-      "date": "2026-11-18",
-      "region": "Europe · Global",
-      "tag": "Global news",
-      "source": "Fusion Industry Association",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSHRsVEplVWsxSmFEYy1yU0h1blgydVBBVXlsN1RDOERGVzNIcTJYUkZ0VGctYTQ0YmVvVVljdkJ6TExWY2lYeGpPUFZIYmZ4NTdCUXRBZlBMWFRxQ0Y5MUFNY2xIR1JjZXZxOHVDT05tUVFacFJBUmRHbkxObGl0ajBnTHE0OTBrY0ZxMUoxaG5tRHcwN3c?oc=5",
-      "summary": "France Announces National Fusion Energy Strategy Fusion Industry Association",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
       "title": "France launches roadmap for fusion energy development - World Nuclear News",
       "date": "2026-11-17",
       "region": "Europe · Global",
@@ -153,6 +193,26 @@
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
+      "title": "France adopts a national strategy for fusion - ITER",
+      "date": "2026-11-16",
+      "region": "Europe · Global",
+      "tag": "Global news",
+      "source": "ITER",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9CZ3pxLXVLQVJwSVBHYmRsaEdsd1FVYXRJc0J2eWNKdFRlazMyeVo4NXI5LTFYc3JibTRkNTI4ank5eE5jZ0YyTVNGQjBhZEZUZml2Wlp3NHNOWEFmRVFzbU4zcUhvZUhrRlgxeGo3Tko5WlRBQ0FseFpB?oc=5",
+      "summary": "France adopts a national strategy for fusion ITER",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
+      "title": "Energy Department to delay atom smasher and speed AI, quantum, and fusion projects - Science | AAAS",
+      "date": "2026-11-16",
+      "region": "Global",
+      "tag": "Global news",
+      "source": "Science | AAAS",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOR3NRWi1GU2tfQ2xzenh6ZTdxNy1pZVdtakVHNHRhOGt1anI2MVFUbHkzYUtRVV9mbEJ3QUR3R0MyenVqdXM1YktvQVdTeVFRQWJ2R3UxMGNhcnRLdGRucTV0ZEN2QnhicURZNlJwOTh2akl2ckdmWnduZm9pTkpMdjZnQ2t1bVJRR2FLUE9KNU04di0yRkFmQ0RWM045WHM4TWl6U0JCb2FVNS1kUU5QczJ2bzV1cG1I?oc=5",
+      "summary": "Energy Department to delay atom smasher and speed AI, quantum, and fusion projects Science | AAAS",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
       "title": "An international gathering on fusion in Vienna - ITER",
       "date": "2026-11-16",
       "region": "Europe · Global",
@@ -170,16 +230,6 @@
       "source": "ITER",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFByY2JmdnZHUWJNVnBzMUdsdjBiWmFKVW5VVjRuR0VHZUN0aE12Y2JzQXBDenRqRGpPSFpkWGc4NlhwS0ZDQmpfWkFPcGg5NU5Ka0E?oc=5",
       "summary": "Into thin air ITER",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
-      "title": "France adopts a national strategy for fusion - ITER",
-      "date": "2026-11-16",
-      "region": "Europe · Global",
-      "tag": "Global news",
-      "source": "ITER",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9CZ3pxLXVLQVJwSVBHYmRsaEdsd1FVYXRJc0J2eWNKdFRlazMyeVo4NXI5LTFYc3JibTRkNTI4ank5eE5jZ0YyTVNGQjBhZEZUZml2Wlp3NHNOWEFmRVFzbU4zcUhvZUhrRlgxeGo3Tko5WlRBQ0FseFpB?oc=5",
-      "summary": "France adopts a national strategy for fusion ITER",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -211,19 +261,59 @@
       "url": "https://www.ans.org/news/2026-11-06/article-8563/thea-energy-mit-collaborate-on-testing-stellarator-magnet-technology/",
       "summary": "A partnership will test an encircling coil concept intended for a stellarator design.",
       "why": "Pay attention to magnetic-field accuracy, coil manufacturing and test validation."
-    },
-    {
-      "title": "Europe starts new buildings for ITER heating systems",
-      "date": "2026-11-05",
-      "region": "Europe",
-      "tag": "Systems",
-      "source": "Fusion for Energy",
-      "url": "https://fusionforenergy.europa.eu/news/europe-starts-works-for-new-iter-heating-buildings/",
-      "summary": "New construction work supports additional heating facilities and bridges at the international fusion site.",
-      "why": "Heating is a systems-integration problem involving high-power electronics, cooling and mechanical services."
     }
   ],
   "papers": [
+    {
+      "title": "The ability to build vacuum stellarators is predetermined",
+      "date": "2026-12-12",
+      "field": "Stellarator",
+      "level": "Preprint · check review status",
+      "url": "http://arxiv.org/abs/2612.20126v1",
+      "authors": "Pedro F. Gil, Alan A. Kaptanoglu",
+      "summary": "Stellarators confine a plasma in a three-dimensional magnetic field made by external coils, and the coils often decide whether a design can be built. Which stellarators admit coils within reactor-relevant engineering limits, and h…",
+      "question": "What is new, what evidence is shown, and what are the limitations?"
+    },
+    {
+      "title": "XCoil: Stellarator coil optimization with thousand-fold speedups",
+      "date": "2026-12-12",
+      "field": "Stellarator",
+      "level": "Preprint · check review status",
+      "url": "http://arxiv.org/abs/2612.20118v1",
+      "authors": "Pedro F. Gil, Alan A. Kaptanoglu",
+      "summary": "The design of stellarator coils can decide whether a stellarator can be built at all. Coils are traditionally designed after the plasma shape has been optimized. Databases now contain hundreds of thousands of optimized plasma shap…",
+      "question": "What is new, what evidence is shown, and what are the limitations?"
+    },
+    {
+      "title": "Finding self-consistent solutions by physics-informed neural network",
+      "date": "2026-12-12",
+      "field": "Plasma physics",
+      "level": "Preprint · check review status",
+      "url": "http://arxiv.org/abs/2612.19933v1",
+      "authors": "Takahiro BANDO, Kotaro OTOMURA, Genta YOSHIMURA et al.",
+      "summary": "A physics-informed neural network (PINN) can be used as a differential equation solver by using only the residuals of the differential equations, boundary conditions, and initial conditions. Owing to advantages such as being mesh-…",
+      "question": "What is new, what evidence is shown, and what are the limitations?"
+    },
+    {
+      "title": "Clean accuracy does not predict how a virtual sensor responds to one faulty sensor",
+      "date": "2026-12-12",
+      "field": "Diagnostics",
+      "level": "Preprint · check review status",
+      "url": "http://arxiv.org/abs/2612.19575v1",
+      "authors": "Samrendra Roy, Kazuma Kobayashi, Yoon Pyo Lee et al.",
+      "summary": "Single-sensor fault vulnerability can differ sharply between trained virtual sensors with nearly identical clean accuracy. We show that the ordering of vulnerable instances persists on later experimental tokamak measurements. A qu…",
+      "question": "What is new, what evidence is shown, and what are the limitations?"
+    },
+    {
+      "title": "Where Fusion Still Breaks",
+      "date": "2026-12-12",
+      "field": "Plasma physics",
+      "level": "Preprint · check review status",
+      "url": "http://arxiv.org/abs/2612.19551v1",
+      "authors": "Matthew Chase Levy, Erik Storm",
+      "summary": "Fusion holds 0.0% of the \\$10 trillion annual global energy market today. Yet it is the only energy source in nature with no physical ceiling below 100% capture. In 2026, what is holding fusion back? This report provides fourteen…",
+      "question": "What is new, what evidence is shown, and what are the limitations?"
+    },
     {
       "title": "PKURF All Domain FD-FEM-FD Coupling Method of ICRH",
       "date": "2026-12-11",
@@ -392,56 +482,6 @@
       "url": "http://arxiv.org/abs/2612.04075v1",
       "authors": "Zeyu Cai, Yutian Ren, Huasheng Xie et al.",
       "summary": "Coherent Alfvén modes can resonate with fast ions in fusion plasmas and affect their transport. Physical-time initial-value simulations favour the branch with the largest net growth rate, making it difficult to separate subdominan…",
-      "question": "What is new, what evidence is shown, and what are the limitations?"
-    },
-    {
-      "title": "Magnetohydrodynamic Investigations of the Magnetic Mirror Dipole",
-      "date": "2026-12-02",
-      "field": "Simulation",
-      "level": "Preprint · check review status",
-      "url": "http://arxiv.org/abs/2612.03225v1",
-      "authors": "Li Jinhai, Wang Jiejun, Liu Teng et al.",
-      "summary": "Magnetic dipole has long been widely recognized as highly promising confinement platforms for fusion research. Nevertheless, this configuration still encounters a set of persistent, unresolved engineering bottlenecks, including ro…",
-      "question": "What is new, what evidence is shown, and what are the limitations?"
-    },
-    {
-      "title": "Plasma Radiation Studies During Inductively Driven Pellet-Induced Disruption Mitigation Experiments on the ADITYA-U Tokamak",
-      "date": "2026-12-01",
-      "field": "Diagnostics",
-      "level": "Preprint · check review status",
-      "url": "http://arxiv.org/abs/2612.01819v1",
-      "authors": "Ashok K. Kumawat, Santosh P. Pandya, Praveena Kumari et al.",
-      "summary": "Disruption mitigation experiments using heavy solid impurities were carried out to investigate the reduction in heat loads on plasma-facing components by radiating the stored plasma energy and externally supplied energy, which is…",
-      "question": "What is new, what evidence is shown, and what are the limitations?"
-    },
-    {
-      "title": "A density-free path to ignition from integrated transport and plasma-wall interaction",
-      "date": "2026-12-01",
-      "field": "Stellarator",
-      "level": "Preprint · check review status",
-      "url": "http://arxiv.org/abs/2612.01751v1",
-      "authors": "Jiaxing Liu, Ping Zhu, Dominique Franck Escande",
-      "summary": "The attainable density of a burning plasma set by the coupled evolution of heat transport, impurity radiation, and plasma-wall interaction has been found well above the Greenwald limit in a tokamak regime. Increased fuel density s…",
-      "question": "What is new, what evidence is shown, and what are the limitations?"
-    },
-    {
-      "title": "Synergistic Effects of Neoclassical Dynamics and Pitch-Angle Scattering on Runaway Electron Avalanche",
-      "date": "2026-12-01",
-      "field": "Simulation",
-      "level": "Preprint · check review status",
-      "url": "http://arxiv.org/abs/2612.01500v1",
-      "authors": "Qihang Li, Yiwei Deng, Zhaoke Yu et al.",
-      "summary": "The exponential growth of high-energy runaway electron populations during disruption events poses a significant challenge to the safe operation of tokamak fusion reactors. Accurate prediction of this avalanche multiplication proce…",
-      "question": "What is new, what evidence is shown, and what are the limitations?"
-    },
-    {
-      "title": "GyroSplat: Direct and Differentiable Linear Representations of Plasma Turbulence",
-      "date": "2026-12-01",
-      "field": "Simulation",
-      "level": "Preprint · check review status",
-      "url": "http://arxiv.org/abs/2612.01444v1",
-      "authors": "Gerald Gutenbrunner, Andreas Radler, Gianluca Galletti et al.",
-      "summary": "Gyrokinetic simulations model the plasma turbulence governing heat transport in magnetically confined fusion devices. Due to their 5D nature, these simulations are computationally expensive and produce massive data volumes, with a…",
       "question": "What is new, what evidence is shown, and what are the limitations?"
     }
   ]
