@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T23:13:32Z",
+  "updated": "2026-12-16T14:27:55Z",
   "source_note": "Automated aggregator; article titles and abstracts link to original publishers. Verify claims independently.",
   "news": [
     {
@@ -33,13 +33,13 @@
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
-      "title": "China’s HH70 fusion reactor shatters world record with 5.5-hour plasma run - Interesting Engineering",
+      "title": "China’s fusion reactor sets world record for 19,835 seconds plasma run - Interesting Engineering",
       "date": "2026-12-13",
       "region": "Asia",
       "tag": "Plasma",
       "source": "Interesting Engineering",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZ3R4UkJiSDhwR3V5UlA1TktGQ2pTWmNNV2FVMDlHN1RQRTlOWkhWQkdiN3c1a0w1d3FNQ2t0eXh0NmMzRE53SVd4a3dwZ01aa2M0bzduSHIzR2htNlJuVGFwdDhpMGRzb09KZjhJMGtDcDN5MVc0aGhRY1U1VjNCSUxNZDBjTWM?oc=5",
-      "summary": "China’s HH70 fusion reactor shatters world record with 5.5-hour plasma run Interesting Engineering",
+      "summary": "China’s fusion reactor sets world record for 19,835 seconds plasma run Interesting Engineering",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -90,6 +90,26 @@
       "source": "Science Daily",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1BZHBmNVp4VmtCS01ZUTlTNlF2WEJIOTYzYnNYUHY5SW9BNGFramE1NkV6c1VGdzFGNnEtZXR5aHJQU2NKaTdkRVlNcm5jRVBscFBFdVE4OHJET0Q0Rmc3aDJXbjRfZHRrN3ZJTDd5SQ?oc=5",
       "summary": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth Science Daily",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
+      "title": "Record-breaking 6-tesla US magnet could unlock next-gen fusion reactors, colliders - Interesting Engineering",
+      "date": "2026-12-03",
+      "region": "North America",
+      "tag": "Magnets",
+      "source": "Interesting Engineering",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcGpBMWNTSFFMMFNFYmJ1Wk9VekxDZG02T0lHcVIxaHhsY2ZLZXltMl8xdUp2SUZWS19TT3VlOWdZQXFNbGxoUG42ejJxMUZUZ2JUYUlLdUJ5OWswWnNGRnFIbEhrcUdtNHpPLXdybjNZd01GUzFreW9yMnhuUkFub1ZzWU5Jdw?oc=5",
+      "summary": "Record-breaking 6-tesla US magnet could unlock next-gen fusion reactors, colliders Interesting Engineering",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
+      "title": "A major fusion puzzle solved after 40 years - Interesting Engineering",
+      "date": "2026-12-01",
+      "region": "Global",
+      "tag": "Global news",
+      "source": "Interesting Engineering",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPS004b2pOdVFHWlNFYnV5cWFKNDlZQ0syYXVqcFhQZEtOUGNvRmpnZmZmcjFmOHpSbkVMbEdIZ3AyM091X2ZFRFRWYXp0anYzeGpTSHBUaVNkVjZrRXA3ZXF4QkdlNG9XeWdEQWs3eXBwbUtuaEJsZU9ycGFaZTVlMmR1VGxQRFg3bU5ZZzRR?oc=5",
+      "summary": "A major fusion puzzle solved after 40 years Interesting Engineering",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -173,6 +193,16 @@
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
+      "title": "IAEA Fusion Outlook Finds Record Money, AI Plasma Tools and an $80 Billion Gap Before Power Reaches the Grid - Nature World News",
+      "date": "2026-11-18",
+      "region": "Global",
+      "tag": "Plasma",
+      "source": "Nature World News",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdmVUUXd4VE5Bc3NCVnd2UGJxT2ZuX29HWjBTaUJ2Nk9TUDRwTGYzaVo4a29SNmthRHZIY0RaYjdDYVRwSWE3LTUyWDRWN3U4blhLdjhCZDllYUZHRUhyaUpnc04tMWNBXzhzN21JNVlSSTM3NXMwaEViUEVaNGpSVGl0TDEwYUJJQ3ZBZWUyaENjN25oTm1BUGU4NkdXbGxkSkZ3TnlISEZ3SHhRZUltUFc2amxWWFh6cjZrczRBRXh4dzhSc08tS2k1a0JibFNQR2ZtUTgxSTM3NGFXX1d3a24zLVFPcWhQZkVj?oc=5",
+      "summary": "IAEA Fusion Outlook Finds Record Money, AI Plasma Tools and an $80 Billion Gap Before Power Reaches the Grid Nature World News",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
       "title": "France launches roadmap for fusion energy development - World Nuclear News",
       "date": "2026-11-17",
       "region": "Europe · Global",
@@ -183,16 +213,6 @@
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
-      "title": "Strong lasers could unlock cheaper ignition for nuclear fusion fuel - Interesting Engineering",
-      "date": "2026-11-16",
-      "region": "Global",
-      "tag": "Global news",
-      "source": "Interesting Engineering",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVmk0TmVKOGhvc1V5RVdxWUJIRWhQNDhiZjhsdXZoNjR5cVdsQkpkR2NwajNDd2Y3WXhOSEJJQjducTIyUjUzcW1BSmwxRDNmeGYwNEhMNGxoOW5oS2pIandqMW4zWjNGeGd1QU1rWnpXNnlfc3RVV21waDhjZHB1dlJGaVZKdzZZ?oc=5",
-      "summary": "Strong lasers could unlock cheaper ignition for nuclear fusion fuel Interesting Engineering",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
       "title": "France adopts a national strategy for fusion - ITER",
       "date": "2026-11-16",
       "region": "Europe · Global",
@@ -200,16 +220,6 @@
       "source": "ITER",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9CZ3pxLXVLQVJwSVBHYmRsaEdsd1FVYXRJc0J2eWNKdFRlazMyeVo4NXI5LTFYc3JibTRkNTI4ank5eE5jZ0YyTVNGQjBhZEZUZml2Wlp3NHNOWEFmRVFzbU4zcUhvZUhrRlgxeGo3Tko5WlRBQ0FseFpB?oc=5",
       "summary": "France adopts a national strategy for fusion ITER",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
-      "title": "Energy Department to delay atom smasher and speed AI, quantum, and fusion projects - Science | AAAS",
-      "date": "2026-11-16",
-      "region": "Global",
-      "tag": "Global news",
-      "source": "Science | AAAS",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOR3NRWi1GU2tfQ2xzenh6ZTdxNy1pZVdtakVHNHRhOGt1anI2MVFUbHkzYUtRVV9mbEJ3QUR3R0MyenVqdXM1YktvQVdTeVFRQWJ2R3UxMGNhcnRLdGRucTV0ZEN2QnhicURZNlJwOTh2akl2ckdmWnduZm9pTkpMdjZnQ2t1bVJRR2FLUE9KNU04di0yRkFmQ0RWM045WHM4TWl6U0JCb2FVNS1kUU5QczJ2bzV1cG1I?oc=5",
-      "summary": "Energy Department to delay atom smasher and speed AI, quantum, and fusion projects Science | AAAS",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -251,19 +261,39 @@
       "url": "https://www.iter.org/whatsnew",
       "summary": "All the major components for the machine's core are on site, shifting attention to complex assembly, weld quality and integration.",
       "why": "Follow tolerances, joining, inspection and large-component logistics."
-    },
-    {
-      "title": "Thea Energy and MIT plan stellarator magnet validation",
-      "date": "2026-11-06",
-      "region": "North America",
-      "tag": "Magnets",
-      "source": "ANS Nuclear Newswire",
-      "url": "https://www.ans.org/news/2026-11-06/article-8563/thea-energy-mit-collaborate-on-testing-stellarator-magnet-technology/",
-      "summary": "A partnership will test an encircling coil concept intended for a stellarator design.",
-      "why": "Pay attention to magnetic-field accuracy, coil manufacturing and test validation."
     }
   ],
   "papers": [
+    {
+      "title": "Gyrokinetic derivation of a nonlinear Schrödinger equation for the description of geodesic acoustic modes in tokamaks",
+      "date": "2026-12-15",
+      "field": "Simulation",
+      "level": "Preprint · check review status",
+      "url": "http://arxiv.org/abs/2612.24381v1",
+      "authors": "David Korger, Emanuele Poli, Fulvio Zonca et al.",
+      "summary": "A reduced model for the dynamics of isolated geodesic acoustic modes (GAMs) and their nonlinear self-interaction is rigorously derived from gyrokinetic theory. A nonlinear Schrödinger equation (NLSE) with cubic nonlinearity is ret…",
+      "question": "What is new, what evidence is shown, and what are the limitations?"
+    },
+    {
+      "title": "A Workflow for Evaluating Implications of Induced Non-axisymmetric Currents in Fusion Devices",
+      "date": "2026-12-15",
+      "field": "Materials",
+      "level": "Preprint · check review status",
+      "url": "http://arxiv.org/abs/2612.24191v1",
+      "authors": "Thomas Wang, Anson Braun, Christopher Hansen et al.",
+      "summary": "We present a workflow that couples the three-dimensional electromagnetic modeling code ThinCurr to the Generalized Perturbed Equilibrium Code (GPEC), evaluating the time-independent ideal-MHD plasma response to time-dependent indu…",
+      "question": "What is new, what evidence is shown, and what are the limitations?"
+    },
+    {
+      "title": "Study on the evolution of safety factor and kink modes in tokamak sawtooth discharges under ohmic heating conditions",
+      "date": "2026-12-15",
+      "field": "Simulation",
+      "level": "Preprint · check review status",
+      "url": "http://arxiv.org/abs/2612.23607v1",
+      "authors": "Yong Shen, Jiaqi Dong, Hongda He et al.",
+      "summary": "Sawtooth discharge is an important discharge mode in tokamak experiments. Based on ohmic discharge experiments in the HL-2A tokamak and employing the MHD equilibrium code EFIT and stability code GATO, this study investigates the e…",
+      "question": "What is new, what evidence is shown, and what are the limitations?"
+    },
     {
       "title": "The ability to build vacuum stellarators is predetermined",
       "date": "2026-12-12",
@@ -452,36 +482,6 @@
       "url": "http://arxiv.org/abs/2612.06939v1",
       "authors": "Andrea Pavone, Sehyun Kwak, Felix Warmer",
       "summary": "Stellarators usually require non-planar modular coils. How the shape of the plasma boundary sets the complexity of these coils is an open question of stellarator design, and the answer decides whether an optimised boundary can be…",
-      "question": "What is new, what evidence is shown, and what are the limitations?"
-    },
-    {
-      "title": "Exact collision-invariant reduction and semi-analytical propagation of the full linearized Fokker-Planck operator",
-      "date": "2026-12-03",
-      "field": "Simulation",
-      "level": "Preprint · check review status",
-      "url": "http://arxiv.org/abs/2612.04933v1",
-      "authors": "Jian Wang, Lei Ye, Yefeng Yu et al.",
-      "summary": "An exact collision-invariant reduction of the full linearized Fokker--Planck operator is developed for collision dynamics in magnetically confined plasmas. In a Legendre--Laguerre spectral representation, the independently conserv…",
-      "question": "What is new, what evidence is shown, and what are the limitations?"
-    },
-    {
-      "title": "Decoder-Predicted Skip Alignment for Multiscale Dynamics with Advection",
-      "date": "2026-12-03",
-      "field": "Simulation",
-      "level": "Preprint · check review status",
-      "url": "http://arxiv.org/abs/2612.04779v1",
-      "authors": "Alexander Khrabry, Igor Kaganovich",
-      "summary": "A central challenge in learning the dynamics of turbulence is its multiscale nature: accurate prediction requires accounting for interactions across features of vastly different scales. Hierarchical multiresolution encoder-decoder…",
-      "question": "What is new, what evidence is shown, and what are the limitations?"
-    },
-    {
-      "title": "Frequency-selective initial-value calculation of Alfvén eigenmodes and quasimodes with arbitrary fast-ion distributions",
-      "date": "2026-12-02",
-      "field": "Simulation",
-      "level": "Preprint · check review status",
-      "url": "http://arxiv.org/abs/2612.04075v1",
-      "authors": "Zeyu Cai, Yutian Ren, Huasheng Xie et al.",
-      "summary": "Coherent Alfvén modes can resonate with fast ions in fusion plasmas and affect their transport. Physical-time initial-value simulations favour the branch with the largest net growth rate, making it difficult to separate subdominan…",
       "question": "What is new, what evidence is shown, and what are the limitations?"
     }
   ]
