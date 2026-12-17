@@ -1,7 +1,27 @@
 {
-  "updated": "2026-12-17T09:55:55Z",
+  "updated": "2026-12-17T19:45:37Z",
   "source_note": "Automated aggregator; article titles and abstracts link to original publishers. Verify claims independently.",
   "news": [
+    {
+      "title": "Nuclear fusion record smashed as Chinese company sustains superhot plasma for 5.5 hours - Live Science",
+      "date": "2026-12-17",
+      "region": "Global",
+      "tag": "Plasma",
+      "source": "Live Science",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNV19kekhhaGVxMzE2b0Z1cmNXXzJpa3FmWXo0eWpsWTZxWERFb2YzemtuaTNzWldzaHJ5MjBJNTVoNjV5ZkxJbE5ITkRHNXJKd1ZHMFM1R0tidFRLSzlSWFNNcTlJZDEzbEZ1TnpGRS1pLWJwV1pSOTA3V3N0aURBRm5MQUZmS3E1ZEdGdDBFQ25ZTW1TS2ZFY0dCSTNTTTdxcW8tMG80bGFiMzF4TUhQcEk1LW1FTnczYXpDV2J4QVIyQ2Q4bk54TklwaE9MQWNvQXVVM0hNRExoc28?oc=5",
+      "summary": "Nuclear fusion record smashed as Chinese company sustains superhot plasma for 5.5 hours Live Science",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
+      "title": "ITER vacuum vessel exempted from fission-based regulation - American Nuclear Society",
+      "date": "2026-12-17",
+      "region": "North America",
+      "tag": "Engineering",
+      "source": "American Nuclear Society",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTm5oeGVqWnF0VFdQenpuTTdEa2E3OWpva1AzZExHcUNpd3dtanFjZjBZVUw5MGdRaWM2aC1MTTF4SGo5aHBPblRmTDlhMnc3ZkM4Rko3c0JVTmJFdjNUNGFhb1k2TDhCaVk4ZG1OZFV5SnhWT1gtUDV3SmprQ1lWZGRnU2g4WUxnT3VCSmJpRjVVRXg3V3BPM1kxRQ?oc=5",
+      "summary": "ITER vacuum vessel exempted from fission-based regulation American Nuclear Society",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
     {
       "title": "NRC publishes report on tritium release at Shine facility - American Nuclear Society",
       "date": "2026-12-16",
@@ -33,6 +53,16 @@
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
+      "title": "US deploys 160 NVIDIA GPUs and quantum links for nuclear fusion - Interesting Engineering",
+      "date": "2026-12-14",
+      "region": "North America",
+      "tag": "Global news",
+      "source": "Interesting Engineering",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBTWU04djdnWHl6bmpTSU51cGJYa3BERXlLaGpqckZXMGdfZDVwWUVsNDQySks1YjZ6aVZZc2NKcy01TVhPRHlOZnczN1ZiNlFuc2poOE5Xc3pTakVONDlJbWFTeWE2aHktSml2YnlUbmhxWHF4Z193?oc=5",
+      "summary": "US deploys 160 NVIDIA GPUs and quantum links for nuclear fusion Interesting Engineering",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
       "title": "China’s fusion reactor sets world record for 19,835 seconds plasma run - Interesting Engineering",
       "date": "2026-12-13",
       "region": "Asia",
@@ -60,6 +90,16 @@
       "source": "Science|Business",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTTAybF8zbTNGcmdidjUxcG1fSUFYR1AxcFZKT09YYzFFOFZWbEhfMzluVkVKbmF0bFQweWduZFIySzUxdW5saFF6dUo5aE43eHp5a1FnWnVhdmFVVTFtd2NSTmd5dWNVVFhEcHhrWjZxTEtBaVhYbXZ2SnZOaVc5eVR6cmxqWGV5NFViRW1WMlpMM28?oc=5",
       "summary": "EU spreads fusion energy bets beyond ITER Science|Business",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
+      "title": "China’s HH70 fusion reactor claims record 11,339-second plasma run - Interesting Engineering",
+      "date": "2026-12-08",
+      "region": "Asia",
+      "tag": "Plasma",
+      "source": "Interesting Engineering",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaWpzSkE0U0loYlRtbjhhaDlRUzVBYjRnS1NjZE1tc1ZLMkRvRTlkQWRmc3FDZVZuMUZ4eEtzZVR0a0g4UjhjejNxYTBXamV0Z29oeUVVNVA3Ykg2NXB5LXFJMnF5dlRkRmMwTm5WVmVFNEcyWlFRaFRNS1BwMW1HLXpscFZGdDhvNVM3Zzdn?oc=5",
+      "summary": "China’s HH70 fusion reactor claims record 11,339-second plasma run Interesting Engineering",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -100,6 +140,26 @@
       "source": "Interesting Engineering",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcGpBMWNTSFFMMFNFYmJ1Wk9VekxDZG02T0lHcVIxaHhsY2ZLZXltMl8xdUp2SUZWS19TT3VlOWdZQXFNbGxoUG42ejJxMUZUZ2JUYUlLdUJ5OWswWnNGRnFIbEhrcUdtNHpPLXdybjNZd01GUzFreW9yMnhuUkFub1ZzWU5Jdw?oc=5",
       "summary": "Record-breaking 6-tesla US magnet could unlock next-gen fusion reactors, colliders Interesting Engineering",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
+      "title": "A major fusion puzzle solved after 40 years - Interesting Engineering",
+      "date": "2026-12-01",
+      "region": "Global",
+      "tag": "Global news",
+      "source": "Interesting Engineering",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPS004b2pOdVFHWlNFYnV5cWFKNDlZQ0syYXVqcFhQZEtOUGNvRmpnZmZmcjFmOHpSbkVMbEdIZ3AyM091X2ZFRFRWYXp0anYzeGpTSHBUaVNkVjZrRXA3ZXF4QkdlNG9XeWdEQWs3eXBwbUtuaEJsZU9ycGFaZTVlMmR1VGxQRFg3bU5ZZzRR?oc=5",
+      "summary": "A major fusion puzzle solved after 40 years Interesting Engineering",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
+      "title": "40-year-old nuclear fusion reactor code on trapping hot plasma solved - Interesting Engineering",
+      "date": "2026-11-30",
+      "region": "Global",
+      "tag": "Plasma",
+      "source": "Interesting Engineering",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYm5VNk1femVQOENnUFZnQmxpR1I0TXdvRE9uM3NjSHVWVDdLTVAzRHZUeE9CdUd2U3JtNmd4THFaOHlaREJ5QXlGQXpiRmliTjFkMkxCNElPamN1b21pRmg0a0NuellBaUpVTEoySHBOdV9TS2hUTkhUaDZBSzVvNVF6ZlRDa25EQWkzUS1Gaw?oc=5",
+      "summary": "40-year-old nuclear fusion reactor code on trapping hot plasma solved Interesting Engineering",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -153,13 +213,13 @@
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
-      "title": "Comment: Fusion hiring boom opens doors to engineers from other sectors - The Engineer",
-      "date": "2026-11-23",
+      "title": "Theory explains how fusion plasmas enter a state of improved energy confinement, solving a 40-year puzzle - Phys.org",
+      "date": "2026-11-20",
       "region": "Global",
-      "tag": "Global news",
-      "source": "The Engineer",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYjBEVS0ta0xTNFl5Rmp4RkdtN2lMdjRqRjhOYi12dU5TdVk4LUdKVjZjWHR0Q3dPZ3lycnA2S3BXRURFWVc3QmNmdENydzEtMVZmMk5MTXl3M1N3V2xfS2pXZThyXzFuVmFzR3hfWnFaeUp2cDdOTVpfbVk4cDQ4QnpVWU5IV0NqcW5LMl9vTmpBTGNvVDNNakZ3Y2JSTktmYm90d01R?oc=5",
-      "summary": "Comment: Fusion hiring boom opens doors to engineers from other sectors The Engineer",
+      "tag": "Plasma",
+      "source": "Phys.org",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBITFpHS0hrdUlRSTJWUHNLVnEwSmZtLW5kVW5DUnB3WnpaLTllU3IwZHF1bmFVckhPWDhmTDE4WHRDbDg5X1NNejIzWjlXQjNTWEozNVpPZ25rckp2bGtDd0VVSVBmQWhGOGZwZGdmbnJpcXhzdEdzOQ?oc=5",
+      "summary": "Theory explains how fusion plasmas enter a state of improved energy confinement, solving a 40-year puzzle Phys.org",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -170,16 +230,6 @@
       "source": "World Nuclear News",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUFZjZmdCZEtIOXFjMU5lYUhoRnhQeDcyNWtFQ2xUSjlTMGxRc1J3SGhXVEFYWnkwWGx2QklMYVhScXBKUFZjSl9iNXUyUzB0b09JU3otZ1Fzbkx1dEdxVlhfXzNPQVJ3RFlGdGs1VkI0RkU4Nkh6OXViVV9ybGJqUlRLUVZWbkxqZ2lybnEweUhsOVNhX0FmQXpkOWwtdFRSMEE?oc=5",
       "summary": "Pacific Fusion secures key licence for New Mexico campus World Nuclear News",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
-      "title": "IAEA Fusion Outlook Finds Record Money, AI Plasma Tools and an $80 Billion Gap Before Power Reaches the Grid - Nature World News",
-      "date": "2026-11-18",
-      "region": "Global",
-      "tag": "Plasma",
-      "source": "Nature World News",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdmVUUXd4VE5Bc3NCVnd2UGJxT2ZuX29HWjBTaUJ2Nk9TUDRwTGYzaVo4a29SNmthRHZIY0RaYjdDYVRwSWE3LTUyWDRWN3U4blhLdjhCZDllYUZHRUhyaUpnc04tMWNBXzhzN21JNVlSSTM3NXMwaEViUEVaNGpSVGl0TDEwYUJJQ3ZBZWUyaENjN25oTm1BUGU4NkdXbGxkSkZ3TnlISEZ3SHhRZUltUFc2amxWWFh6cjZrczRBRXh4dzhSc08tS2k1a0JibFNQR2ZtUTgxSTM3NGFXX1d3a24zLVFPcWhQZkVj?oc=5",
-      "summary": "IAEA Fusion Outlook Finds Record Money, AI Plasma Tools and an $80 Billion Gap Before Power Reaches the Grid Nature World News",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -210,16 +260,6 @@
       "source": "ITER",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFByY2JmdnZHUWJNVnBzMUdsdjBiWmFKVW5VVjRuR0VHZUN0aE12Y2JzQXBDenRqRGpPSFpkWGc4NlhwS0ZDQmpfWkFPcGg5NU5Ka0E?oc=5",
       "summary": "Into thin air ITER",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
-      "title": "Paul-Henri Rebut, a fusion visionary - ITER",
-      "date": "2026-11-09",
-      "region": "Europe · Global",
-      "tag": "Global news",
-      "source": "ITER",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAzYVdOczVjbXhtN0NPXzZHUmVzTGwxM3JnTllnQlAwVjBPT0JkLTJTaTl1cHlkS1BrcUt5TjNvX2JoYVpRMVAzMDZHMk91Tl9sOHgwY25RVUlJWkIyRWE2dWpwemFsVS1ON3dmai13S0RtTXM?oc=5",
-      "summary": "Paul-Henri Rebut, a fusion visionary ITER",
       "why": "Aggregation: check the original reporting and publication date."
     }
   ],
