@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T22:39:19Z",
+  "updated": "2026-12-17T09:55:55Z",
   "source_note": "Automated aggregator; article titles and abstracts link to original publishers. Verify claims independently.",
   "news": [
     {
@@ -33,16 +33,6 @@
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
-      "title": "US deploys 160 NVIDIA GPUs and quantum links for nuclear fusion - Interesting Engineering",
-      "date": "2026-12-14",
-      "region": "North America",
-      "tag": "Global news",
-      "source": "Interesting Engineering",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBTWU04djdnWHl6bmpTSU51cGJYa3BERXlLaGpqckZXMGdfZDVwWUVsNDQySks1YjZ6aVZZc2NKcy01TVhPRHlOZnczN1ZiNlFuc2poOE5Xc3pTakVONDlJbWFTeWE2aHktSml2YnlUbmhxWHF4Z193?oc=5",
-      "summary": "US deploys 160 NVIDIA GPUs and quantum links for nuclear fusion Interesting Engineering",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
       "title": "China’s fusion reactor sets world record for 19,835 seconds plasma run - Interesting Engineering",
       "date": "2026-12-13",
       "region": "Asia",
@@ -73,16 +63,6 @@
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
-      "title": "Trial by plasma - ITER",
-      "date": "2026-12-07",
-      "region": "Europe · Global",
-      "tag": "Plasma",
-      "source": "ITER",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE13QUE0ZlZoMXdlUkYzSUw5MEtlMEdhUndHdVNvYnNoUzB0N0E2c0ZUN3RZWFQwdktyVzU0a1hyMkU3amQ0Zy1uV1A0UEtHQVZKTUcxM1Q2VQ?oc=5",
-      "summary": "Trial by plasma ITER",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
       "title": "16th ITER International School concludes in India - ITER",
       "date": "2026-12-07",
       "region": "Asia",
@@ -90,6 +70,16 @@
       "source": "ITER",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbG1zSVdFbUJGak1tUFFCNjQwLTkwSnlNa3RKblRaUlRZY2NhdlZ5ZXZDcUVfdzEzSHZWZWxTRm1KT19NODdPaEJJY1hrOFdJNWRmUnUySjBBeUMtaGVZN05zM1Q1Wl9RZUJJcjd3YVVXT3RWZXFTZXBtcDlBcndiaTNoV2o?oc=5",
       "summary": "16th ITER International School concludes in India ITER",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
+      "title": "Trial by plasma - ITER",
+      "date": "2026-12-07",
+      "region": "Europe · Global",
+      "tag": "Plasma",
+      "source": "ITER",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE13QUE0ZlZoMXdlUkYzSUw5MEtlMEdhUndHdVNvYnNoUzB0N0E2c0ZUN3RZWFQwdktyVzU0a1hyMkU3amQ0Zy1uV1A0UEtHQVZKTUcxM1Q2VQ?oc=5",
+      "summary": "Trial by plasma ITER",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -110,26 +100,6 @@
       "source": "Interesting Engineering",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcGpBMWNTSFFMMFNFYmJ1Wk9VekxDZG02T0lHcVIxaHhsY2ZLZXltMl8xdUp2SUZWS19TT3VlOWdZQXFNbGxoUG42ejJxMUZUZ2JUYUlLdUJ5OWswWnNGRnFIbEhrcUdtNHpPLXdybjNZd01GUzFreW9yMnhuUkFub1ZzWU5Jdw?oc=5",
       "summary": "Record-breaking 6-tesla US magnet could unlock next-gen fusion reactors, colliders Interesting Engineering",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
-      "title": "A major fusion puzzle solved after 40 years - Interesting Engineering",
-      "date": "2026-12-01",
-      "region": "Global",
-      "tag": "Global news",
-      "source": "Interesting Engineering",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPS004b2pOdVFHWlNFYnV5cWFKNDlZQ0syYXVqcFhQZEtOUGNvRmpnZmZmcjFmOHpSbkVMbEdIZ3AyM091X2ZFRFRWYXp0anYzeGpTSHBUaVNkVjZrRXA3ZXF4QkdlNG9XeWdEQWs3eXBwbUtuaEJsZU9ycGFaZTVlMmR1VGxQRFg3bU5ZZzRR?oc=5",
-      "summary": "A major fusion puzzle solved after 40 years Interesting Engineering",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
-      "title": "40-year-old nuclear fusion reactor code on trapping hot plasma solved - Interesting Engineering",
-      "date": "2026-11-30",
-      "region": "Global",
-      "tag": "Plasma",
-      "source": "Interesting Engineering",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYm5VNk1femVQOENnUFZnQmxpR1I0TXdvRE9uM3NjSHVWVDdLTVAzRHZUeE9CdUd2U3JtNmd4THFaOHlaREJ5QXlGQXpiRmliTjFkMkxCNElPamN1b21pRmg0a0NuellBaUpVTEoySHBOdV9TS2hUTkhUaDZBSzVvNVF6ZlRDa25EQWkzUS1Gaw?oc=5",
-      "summary": "40-year-old nuclear fusion reactor code on trapping hot plasma solved Interesting Engineering",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -173,6 +143,16 @@
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
+      "title": "The nuclear sector needs talent. Women are part of the answer. - ITER",
+      "date": "2026-11-23",
+      "region": "Europe · Global",
+      "tag": "Global news",
+      "source": "ITER",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZFFjbmNpdktndDFWdTh6dnc3UHZQWmtLMjVaQzhyY1hVZlJaQUlyRHpwY2RfTnMwa0UwWGtRRTRYcHBfQmNUVkFIOXZxNWVIQmp6YVdDb19hUjZRZ1FPSk5tZnk5SFpHcWRsS1VlVU1jNEkyVU1ETGRwempEUDFzZ1JUNThEUmRG?oc=5",
+      "summary": "The nuclear sector needs talent. Women are part of the answer. ITER",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
       "title": "Comment: Fusion hiring boom opens doors to engineers from other sectors - The Engineer",
       "date": "2026-11-23",
       "region": "Global",
@@ -180,16 +160,6 @@
       "source": "The Engineer",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYjBEVS0ta0xTNFl5Rmp4RkdtN2lMdjRqRjhOYi12dU5TdVk4LUdKVjZjWHR0Q3dPZ3lycnA2S3BXRURFWVc3QmNmdENydzEtMVZmMk5MTXl3M1N3V2xfS2pXZThyXzFuVmFzR3hfWnFaeUp2cDdOTVpfbVk4cDQ4QnpVWU5IV0NqcW5LMl9vTmpBTGNvVDNNakZ3Y2JSTktmYm90d01R?oc=5",
       "summary": "Comment: Fusion hiring boom opens doors to engineers from other sectors The Engineer",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
-      "title": "Theory explains how fusion plasmas enter a state of improved energy confinement, solving a 40-year puzzle - Phys.org",
-      "date": "2026-11-20",
-      "region": "Global",
-      "tag": "Plasma",
-      "source": "Phys.org",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBITFpHS0hrdUlRSTJWUHNLVnEwSmZtLW5kVW5DUnB3WnpaLTllU3IwZHF1bmFVckhPWDhmTDE4WHRDbDg5X1NNejIzWjlXQjNTWEozNVpPZ25rckp2bGtDd0VVSVBmQWhGOGZwZGdmbnJpcXhzdEdzOQ?oc=5",
-      "summary": "Theory explains how fusion plasmas enter a state of improved energy confinement, solving a 40-year puzzle Phys.org",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -210,16 +180,6 @@
       "source": "Nature World News",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdmVUUXd4VE5Bc3NCVnd2UGJxT2ZuX29HWjBTaUJ2Nk9TUDRwTGYzaVo4a29SNmthRHZIY0RaYjdDYVRwSWE3LTUyWDRWN3U4blhLdjhCZDllYUZHRUhyaUpnc04tMWNBXzhzN21JNVlSSTM3NXMwaEViUEVaNGpSVGl0TDEwYUJJQ3ZBZWUyaENjN25oTm1BUGU4NkdXbGxkSkZ3TnlISEZ3SHhRZUltUFc2amxWWFh6cjZrczRBRXh4dzhSc08tS2k1a0JibFNQR2ZtUTgxSTM3NGFXX1d3a24zLVFPcWhQZkVj?oc=5",
       "summary": "IAEA Fusion Outlook Finds Record Money, AI Plasma Tools and an $80 Billion Gap Before Power Reaches the Grid Nature World News",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
-      "title": "France launches roadmap for fusion energy development - World Nuclear News",
-      "date": "2026-11-17",
-      "region": "Europe · Global",
-      "tag": "Global news",
-      "source": "World Nuclear News",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdWo3MFAwNXVtUkNISVl6NHI4eFBRUkM4ME1nN3FhMmhmeVNpLTBIalNxd0xBNDFFRHJTd3BRVm41TENsdUxIS3FIYkRPbnVWVHItWV95bEJGMGZrb3pDMzhXRXJnY08wVk5uUjBDTmNqNmhHU2pIcG5Tc3BWTVlfMVBxUk5UYWU4bVppZ2pJVHE4U1c5NVcxMw?oc=5",
-      "summary": "France launches roadmap for fusion energy development World Nuclear News",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -265,11 +225,51 @@
   ],
   "papers": [
     {
+      "title": "Quasisymmetry Rigidity Theorem: From strong quasisymmetry to axisymmetry in toroidal magnetohydrostatic equilibria",
+      "date": "2026-12-16",
+      "field": "Stellarator",
+      "level": "Preprint · check review status",
+      "url": "http://arxiv.org/abs/2612.27180v1",
+      "authors": "Li Hengyu, The University of Tokyo",
+      "summary": "In its geometric form, the Garren-Boozer conjecture asks whether exact quasisymmetry forces a toroidal plasma equilibrium to be axisymmetric. We prove this implication for strong quasisymmetry in smooth magnetohydrostatic equilibr…",
+      "question": "What is new, what evidence is shown, and what are the limitations?"
+    },
+    {
+      "title": "Low-collisionality radial neoclassical transport in piecewise omnigenous stellarators",
+      "date": "2026-12-16",
+      "field": "Stellarator",
+      "level": "Preprint · check review status",
+      "url": "http://arxiv.org/abs/2612.26303v1",
+      "authors": "Ivan Calvo, Jose Luis Velasco, Felix I. Parra",
+      "summary": "The recent concept of piecewise omnigenity has broadened the space of known stellarator magnetic fields with optimized radial neoclassical transport, i.e. the space of fields that do not lead to a $1/ν$ regime in the low-collision…",
+      "question": "What is new, what evidence is shown, and what are the limitations?"
+    },
+    {
+      "title": "Raytrax: A Python Package for ECRH Ray Tracing Based on JAX",
+      "date": "2026-12-16",
+      "field": "Stellarator",
+      "level": "Preprint · check review status",
+      "url": "http://arxiv.org/abs/2612.26254v1",
+      "authors": "David M. Straub, Pavel Aleynikov, Nikolai Marushchenko et al.",
+      "summary": "Raytrax is an open-source Python package for simulating electron cyclotron resonance heating (ECRH) of magnetic confinement fusion plasmas in the geometric optics approximation. It solves the ray tracing equations for a cold plasm…",
+      "question": "What is new, what evidence is shown, and what are the limitations?"
+    },
+    {
+      "title": "Nonlinear gyrokinetic prediction of core plasma profiles in the ASDEX-Upgrade tokamak using PORTALS-GX",
+      "date": "2026-12-15",
+      "field": "Stellarator",
+      "level": "Preprint · check review status",
+      "url": "http://arxiv.org/abs/2612.25610v1",
+      "authors": "X. Wang, P. Rodriguez-Fernandez, N. Howard et al.",
+      "summary": "Accurate prediction of fusion plasma density and temperature profiles is essential for assessing confinement and guiding the design of fusion devices. In this work, we introduce PORTALS-GX, a novel profile prediction framework tha…",
+      "question": "What is new, what evidence is shown, and what are the limitations?"
+    },
+    {
       "title": "Gyrokinetic derivation of a nonlinear Schrödinger equation for the description of geodesic acoustic modes in tokamaks",
       "date": "2026-12-15",
       "field": "Simulation",
       "level": "Preprint · check review status",
-      "url": "http://arxiv.org/abs/2612.24381v1",
+      "url": "http://arxiv.org/abs/2612.24381v2",
       "authors": "David Korger, Emanuele Poli, Fulvio Zonca et al.",
       "summary": "A reduced model for the dynamics of isolated geodesic acoustic modes (GAMs) and their nonlinear self-interaction is rigorously derived from gyrokinetic theory. A nonlinear Schrödinger equation (NLSE) with cubic nonlinearity is ret…",
       "question": "What is new, what evidence is shown, and what are the limitations?"
@@ -292,6 +292,16 @@
       "url": "http://arxiv.org/abs/2612.23607v1",
       "authors": "Yong Shen, Jiaqi Dong, Hongda He et al.",
       "summary": "Sawtooth discharge is an important discharge mode in tokamak experiments. Based on ohmic discharge experiments in the HL-2A tokamak and employing the MHD equilibrium code EFIT and stability code GATO, this study investigates the e…",
+      "question": "What is new, what evidence is shown, and what are the limitations?"
+    },
+    {
+      "title": "Gyrokinetic derivation of a nonlinear Schrödinger equation for the description of geodesic acoustic modes in tokamaks",
+      "date": "2026-12-15",
+      "field": "Simulation",
+      "level": "Preprint · check review status",
+      "url": "http://arxiv.org/abs/2612.24381v1",
+      "authors": "David Korger, Emanuele Poli, Fulvio Zonca et al.",
+      "summary": "A reduced model for the dynamics of isolated geodesic acoustic modes (GAMs) and their nonlinear self-interaction is rigorously derived from gyrokinetic theory. A nonlinear Schrödinger equation (NLSE) with cubic nonlinearity is ret…",
       "question": "What is new, what evidence is shown, and what are the limitations?"
     },
     {
@@ -432,56 +442,6 @@
       "url": "http://arxiv.org/abs/2612.10417v1",
       "authors": "Kaixuan Fan, Chang Liu, Xueqiao Xu et al.",
       "summary": "We present BOUT++-K, a hybrid extension of BOUT++ that couples a gyrokinetic description of energetic particles to a reduced two-fluid model of the bulk plasma. A $δf$ particle-in-cell module advances energetic particles in the ev…",
-      "question": "What is new, what evidence is shown, and what are the limitations?"
-    },
-    {
-      "title": "PLASMAFLOW: Data-driven simulation of tokamak plasma diagnostics",
-      "date": "2026-12-06",
-      "field": "Diagnostics",
-      "level": "Preprint · check review status",
-      "url": "http://arxiv.org/abs/2612.09728v1",
-      "authors": "Milan Tresoor, Mohammadmahdi Mehmanchi, Simon Martinus Koop et al.",
-      "summary": "Simulators of fusion reactors can support the search for plasma control strategies. They must be able to predict Edge Localized Modes (ELMs): instability events that come with the planned operating regime, but can damage reactor c…",
-      "question": "What is new, what evidence is shown, and what are the limitations?"
-    },
-    {
-      "title": "MDG-Net: Recovering Disrupted Plasma Density Signals for the EAST Tokamak",
-      "date": "2026-12-05",
-      "field": "Diagnostics",
-      "level": "Preprint · check review status",
-      "url": "http://arxiv.org/abs/2612.08685v2",
-      "authors": "Xiao Wang, Jiale Hu, Hao Si et al.",
-      "summary": "Electron density is key for tokamak operation. On EAST, the POINT diagnostic measures it as eleven line-integrated channels. A channel is occasionally corrupted. Since corruption can span the whole window, it cannot be recovered f…",
-      "question": "What is new, what evidence is shown, and what are the limitations?"
-    },
-    {
-      "title": "Investigating the effect of profile shaping on Trapped Electron Mode turbulence in the Helically Symmetric eXperiment with global gyrokinetics",
-      "date": "2026-12-05",
-      "field": "Stellarator",
-      "level": "Preprint · check review status",
-      "url": "http://arxiv.org/abs/2612.08500v1",
-      "authors": "J. L. Marshall, A. Bañón Navarro, P. W. Terry et al.",
-      "summary": "As the world's only quasi-helically symmetric (QHS) stellarator, the Helically Symmetric eXperiment (HSX) provides a unique testbed for investigating turbulent transport in low shear quasi-symmetric stellarators. Global gyrokineti…",
-      "question": "What is new, what evidence is shown, and what are the limitations?"
-    },
-    {
-      "title": "MDG-Net: Recovering Disrupted Plasma Density Signals for the EAST Tokamak",
-      "date": "2026-12-05",
-      "field": "Diagnostics",
-      "level": "Preprint · check review status",
-      "url": "http://arxiv.org/abs/2612.08685v1",
-      "authors": "Xiao Wang, Jiale Hu, Hao Si et al.",
-      "summary": "Electron density is key for tokamak operation. On EAST, the POINT diagnostic measures it as eleven line-integrated channels. A channel is occasionally corrupted. Since corruption can span the whole window, it cannot be recovered f…",
-      "question": "What is new, what evidence is shown, and what are the limitations?"
-    },
-    {
-      "title": "How the geometry of a QI equilibrium sets coil feasibility: learnings from a dataset of filamentary coils",
-      "date": "2026-12-04",
-      "field": "Stellarator",
-      "level": "Preprint · check review status",
-      "url": "http://arxiv.org/abs/2612.06939v1",
-      "authors": "Andrea Pavone, Sehyun Kwak, Felix Warmer",
-      "summary": "Stellarators usually require non-planar modular coils. How the shape of the plasma boundary sets the complexity of these coils is an open question of stellarator design, and the answer decides whether an optimised boundary can be…",
       "question": "What is new, what evidence is shown, and what are the limitations?"
     }
   ]
