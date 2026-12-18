@@ -1,7 +1,17 @@
 {
-  "updated": "2026-12-18T09:41:11Z",
+  "updated": "2026-12-18T19:47:11Z",
   "source_note": "Automated aggregator; article titles and abstracts link to original publishers. Verify claims independently.",
   "news": [
+    {
+      "title": "Chinese Fusion Reactor Breaks 23-Year-Old Record – It Can Hold Plasma Discharge For 19,835 Seconds - IFLScience",
+      "date": "2026-12-18",
+      "region": "Global",
+      "tag": "Plasma",
+      "source": "IFLScience",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWEkzOUI4RTN1MUVVQlY1enNZQmxCVnNUZzI3LUhLLU1nMFRHYTcya2F3eVJzdzVqdDlXSUJQWVJzQmpYeFo2Xy1NQmJfQWtIRzlqV1lkS21WSnRwRXpOa3k3VTNxQUVVZW4tb0NXcXZTUHlpSjFHUVprMURxbkV3amV3Q0Q0SDBwZVpBYWlLY1RxdlpJaVZ5UFJtZVdKNEN5d0s3Q2d6YmVVVHdUdUNDQWVQb0VvNUswLUZ1eTFrU2dqYTI0V3hV?oc=5",
+      "summary": "Chinese Fusion Reactor Breaks 23-Year-Old Record – It Can Hold Plasma Discharge For 19,835 Seconds IFLScience",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
     {
       "title": "Lattice-structured neutron management for compact D+D fusion sources: material-conditioned source terms, - Nature",
       "date": "2026-12-18",
@@ -33,13 +43,23 @@
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
-      "title": "NRC publishes report on tritium release at Shine facility - American Nuclear Society -- ANS",
+      "title": "NRC publishes report on tritium release at Shine facility - American Nuclear Society",
       "date": "2026-12-17",
       "region": "North America",
       "tag": "Global news",
-      "source": "American Nuclear Society -- ANS",
+      "source": "American Nuclear Society",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOLXJVNVRJS1JCRk5JRkE4OEpHX0hKdjZkSG43Qk1DRVlCcDBVWmFteGcxVjlEZndVdlpJRkdzM3JiVTEwbVpKWGVkcTNiOHNVQ1pEOGVYS29oMlpuZzVTUXphUmNhNkdXSlhBMTZwOWpsTUIzVEU3WGlDeDlEd0VSY2JXM3ZIWEw5RkpnT3ZSOXYyQ2pTOWVjSEtpM0M?oc=5",
-      "summary": "NRC publishes report on tritium release at Shine facility American Nuclear Society -- ANS",
+      "summary": "NRC publishes report on tritium release at Shine facility American Nuclear Society",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
+      "title": "Inertia-LLNL fusion partnership reports progress on design - American Nuclear Society",
+      "date": "2026-12-17",
+      "region": "North America",
+      "tag": "Collaboration",
+      "source": "American Nuclear Society",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVjc2N2Y1WU81N2pHbWlfeVJiUXJmTi1KbHVURzkzczJvcmxEM0phTFNBVzR3azVyZHNWWFNkZ1N0YV9maU5ydmxmcVBwUDd4WENQYThmVUVrUzVZTzhZQzh6NjJlcThHVDBFTlNjREwtbFRRZUwzcnd0eUVGZ0JHS25YbWxEaHBoYktTRDZzV1VOdHh4U2EwQnJuRXQ?oc=5",
+      "summary": "Inertia-LLNL fusion partnership reports progress on design American Nuclear Society",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -50,16 +70,6 @@
       "source": "Fusion Industry Association",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOLVpmVnd3QjJ6WXBWS1ZjejRvaGhydjlXNUIwNUZhV19MeEVGeWlrcTJhYkNQWndxZG9ObUxOeXdGTUJqaTV3dnlFX1k1WDRhZ3VtUU14ak4xQVdpLVd5dEZxVFZvQ2ZsMjZTaFItTkhsMFR1UVRQcXFva3RhRnNPQzZ0bjd4a1B6aThR?oc=5",
       "summary": "Japan Passes Fusion Energy Promotion Act Fusion Industry Association",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
-      "title": "France releases report on nuclear project financing, announces 10-year fusion strategy - American Nuclear Society",
-      "date": "2026-12-15",
-      "region": "North America",
-      "tag": "Global news",
-      "source": "American Nuclear Society",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNY01UOHFUcHJtdGtEcGI3cFVId0pNMDAxVmRQNE9LRENmSm5weENpa1JvRjlYQ2dmbzBNS0pIRkRnTURMNlpydGRVOUVnWGpxNktPbDh0ZlRoUmtzS0lnbS0wNG1KN2syaFJRMGdlbEp3RjlWcTltTVhuanp5SnBCZWwzNVJya1JkMlhkTE1xSHUwNHoxbThLQjc2NE1GYjVVLXpnX3M3c3FwSXk0c3hQYjNPOGFEWHZWNmtEZ2JBWGo?oc=5",
-      "summary": "France releases report on nuclear project financing, announces 10-year fusion strategy American Nuclear Society",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -113,16 +123,6 @@
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
-      "title": "Inertia-LLNL fusion partnership reports progress on design - American Nuclear Society",
-      "date": "2026-12-09",
-      "region": "North America",
-      "tag": "Collaboration",
-      "source": "American Nuclear Society",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVjc2N2Y1WU81N2pHbWlfeVJiUXJmTi1KbHVURzkzczJvcmxEM0phTFNBVzR3azVyZHNWWFNkZ1N0YV9maU5ydmxmcVBwUDd4WENQYThmVUVrUzVZTzhZQzh6NjJlcThHVDBFTlNjREwtbFRRZUwzcnd0eUVGZ0JHS25YbWxEaHBoYktTRDZzV1VOdHh4U2EwQnJuRXQ?oc=5",
-      "summary": "Inertia-LLNL fusion partnership reports progress on design American Nuclear Society",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
       "title": "China’s HH70 fusion reactor claims record 11,339-second plasma run - Interesting Engineering",
       "date": "2026-12-08",
       "region": "Asia",
@@ -163,6 +163,16 @@
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
+      "title": "Fusion energy: EU leads research, China drives innovation, the US tops investments - EU Science Hub",
+      "date": "2026-12-03",
+      "region": "Asia",
+      "tag": "Policy",
+      "source": "EU Science Hub",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTWFSOWVVX3BGRTVsVEoySTNuOGZUOGFDRXVBaWp5QklQLTRTTkNjQk1zZ1NRODhuVzhiUzZKbTlCUEdFRjEycEMwc2U0VnF5OU16QmhFMjBnZzNqcHlfVldXTVNxMDVyR09ZME44VjQ4bzd6VHhsNW9PVmsxY0ZETnZ2SFN3eWMxdFppVURHUXFsTmhScE16WWpHZTczRFU2cVRiVS1WbTRvTjVSMEN2QlJkVXZCV3JxTDVFLU9LeGpzS0RPU19hM3ZrWGc1N2VuYURxOWtTTXdSTXVkZGw3cEJkdmNYSGtZ?oc=5",
+      "summary": "Fusion energy: EU leads research, China drives innovation, the US tops investments EU Science Hub",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
       "title": "Record-breaking 6-tesla US magnet could unlock next-gen fusion reactors, colliders - Interesting Engineering",
       "date": "2026-12-03",
       "region": "North America",
@@ -170,6 +180,26 @@
       "source": "Interesting Engineering",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcGpBMWNTSFFMMFNFYmJ1Wk9VekxDZG02T0lHcVIxaHhsY2ZLZXltMl8xdUp2SUZWS19TT3VlOWdZQXFNbGxoUG42ejJxMUZUZ2JUYUlLdUJ5OWswWnNGRnFIbEhrcUdtNHpPLXdybjNZd01GUzFreW9yMnhuUkFub1ZzWU5Jdw?oc=5",
       "summary": "Record-breaking 6-tesla US magnet could unlock next-gen fusion reactors, colliders Interesting Engineering",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
+      "title": "FIA Welcomes First-Ever EU Fusion Strategy: Time To Build Europe's Next Clean Energy Industry - Fusion Industry Association",
+      "date": "2026-12-02",
+      "region": "Europe · Global",
+      "tag": "Global news",
+      "source": "Fusion Industry Association",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQ0F4eFdnWTRDcmM2TUhDblRUeFRRdTJGVXQ2bVNrZVdrOHRrUlVkR0dfSWZTMVYtVUZNUnY2b3pRWWROSFhuMjEtUlQ0V01Kb3d2S2toRmdNdkVEWVJ5Q0hBSXdCTnpSaG1MNzFRZ01nczVfeFZiNEJCZ21XcTFaa3BYakNnZEJYdk9JazhCMnZiOGpHVXRMY1p3cmRmWE11TC0ySG9MVm5oNkVMUElINFgzM3FPU3VxRm9kQU9JNEVQMENFTmNreDF3THlzRHc?oc=5",
+      "summary": "FIA Welcomes First-Ever EU Fusion Strategy: Time To Build Europe's Next Clean Energy Industry Fusion Industry Association",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
+      "title": "US firm advances fusion technology with improved plasma stability - Interesting Engineering",
+      "date": "2026-12-02",
+      "region": "North America",
+      "tag": "Plasma",
+      "source": "Interesting Engineering",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE93ek5DelBRLXEyWDhnNVpTelJjcGxDTFlXMEF1YXBZMFNCaGRvaUp2SEVMZnFUTWU0Y0JqVkFKeWlyNlR2VkdFMHd2cGNzSzh2T2lKR0I1elVEZGRZVmgyTWo2Y2NxbV94LVdfbnp0VTU5eXlaWk8ySFNEUEF1QQ?oc=5",
+      "summary": "US firm advances fusion technology with improved plasma stability Interesting Engineering",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -213,16 +243,6 @@
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
-      "title": "First radial plate manufactured for Proxima stellarator - World Nuclear News",
-      "date": "2026-11-25",
-      "region": "Europe · Global",
-      "tag": "Plasma",
-      "source": "World Nuclear News",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdGZhU3luRmpKTW1KcEJKeGhza3JEak8xY0Yzc1l1ZW9xS3JqdVlKYV9uSU9RSHdVQy1pdjdRMnVuY0c4LTcwRHVvQ2hXWmVlMWdfNTI4OFZFUjFNaW82YUFCWGpzLWFnblQxWjFOTUthbVpvR1B0MVB2UEpOOXhvb214dDJQaHFlQmk1cEoxM3dRYmhCUnNtOFE3RjEzc2VT?oc=5",
-      "summary": "First radial plate manufactured for Proxima stellarator World Nuclear News",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
       "title": "ITER sustains strong project execution - ITER",
       "date": "2026-11-23",
       "region": "Europe · Global",
@@ -240,26 +260,6 @@
       "source": "ITER",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZFFjbmNpdktndDFWdTh6dnc3UHZQWmtLMjVaQzhyY1hVZlJaQUlyRHpwY2RfTnMwa0UwWGtRRTRYcHBfQmNUVkFIOXZxNWVIQmp6YVdDb19hUjZRZ1FPSk5tZnk5SFpHcWRsS1VlVU1jNEkyVU1ETGRwempEUDFzZ1JUNThEUmRG?oc=5",
       "summary": "The nuclear sector needs talent. Women are part of the answer. ITER",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
-      "title": "France adopts a national strategy for fusion - ITER",
-      "date": "2026-11-16",
-      "region": "Europe · Global",
-      "tag": "Global news",
-      "source": "ITER",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9CZ3pxLXVLQVJwSVBHYmRsaEdsd1FVYXRJc0J2eWNKdFRlazMyeVo4NXI5LTFYc3JibTRkNTI4ank5eE5jZ0YyTVNGQjBhZEZUZml2Wlp3NHNOWEFmRVFzbU4zcUhvZUhrRlgxeGo3Tko5WlRBQ0FseFpB?oc=5",
-      "summary": "France adopts a national strategy for fusion ITER",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
-      "title": "An international gathering on fusion in Vienna - ITER",
-      "date": "2026-11-16",
-      "region": "Europe · Global",
-      "tag": "Global news",
-      "source": "ITER",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBONGZGeFlHcFItVUozanZnV0hMNnBSX3pDZEtjeUgtNFV0dzM1UGNuZDdnRjgyU3RkNm5MeVAtQVRuQWNENDBQNjlobF95NzZoWjZBYml6c0lUbnlXTG5wMjczRElIM0l6Z1RwNWJtTmtRZHhYeTRHeQ?oc=5",
-      "summary": "An international gathering on fusion in Vienna ITER",
       "why": "Aggregation: check the original reporting and publication date."
     }
   ],
