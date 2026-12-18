@@ -1,7 +1,17 @@
 {
-  "updated": "2026-12-17T19:45:37Z",
+  "updated": "2026-12-18T09:41:11Z",
   "source_note": "Automated aggregator; article titles and abstracts link to original publishers. Verify claims independently.",
   "news": [
+    {
+      "title": "Lattice-structured neutron management for compact D+D fusion sources: material-conditioned source terms, - Nature",
+      "date": "2026-12-18",
+      "region": "Global",
+      "tag": "Materials",
+      "source": "Nature",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE41UXBnTG1FX1pXUWxuQ2pSS191bnB4Q29nanJPck12SVQwYklpS3dPNmRFY21ELVJESUxvVWpRQi0xZFV4TXhDSjhyckg2c3Bkb2hxWVFxU3FYV0xScHdZ?oc=5",
+      "summary": "Lattice-structured neutron management for compact D+D fusion sources: material-conditioned source terms, Nature",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
     {
       "title": "Nuclear fusion record smashed as Chinese company sustains superhot plasma for 5.5 hours - Live Science",
       "date": "2026-12-17",
@@ -23,13 +33,13 @@
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
-      "title": "NRC publishes report on tritium release at Shine facility - American Nuclear Society",
-      "date": "2026-12-16",
+      "title": "NRC publishes report on tritium release at Shine facility - American Nuclear Society -- ANS",
+      "date": "2026-12-17",
       "region": "North America",
       "tag": "Global news",
-      "source": "American Nuclear Society",
+      "source": "American Nuclear Society -- ANS",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOLXJVNVRJS1JCRk5JRkE4OEpHX0hKdjZkSG43Qk1DRVlCcDBVWmFteGcxVjlEZndVdlpJRkdzM3JiVTEwbVpKWGVkcTNiOHNVQ1pEOGVYS29oMlpuZzVTUXphUmNhNkdXSlhBMTZwOWpsTUIzVEU3WGlDeDlEd0VSY2JXM3ZIWEw5RkpnT3ZSOXYyQ2pTOWVjSEtpM0M?oc=5",
-      "summary": "NRC publishes report on tritium release at Shine facility American Nuclear Society",
+      "summary": "NRC publishes report on tritium release at Shine facility American Nuclear Society -- ANS",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -90,6 +100,26 @@
       "source": "Science|Business",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTTAybF8zbTNGcmdidjUxcG1fSUFYR1AxcFZKT09YYzFFOFZWbEhfMzluVkVKbmF0bFQweWduZFIySzUxdW5saFF6dUo5aE43eHp5a1FnWnVhdmFVVTFtd2NSTmd5dWNVVFhEcHhrWjZxTEtBaVhYbXZ2SnZOaVc5eVR6cmxqWGV5NFViRW1WMlpMM28?oc=5",
       "summary": "EU spreads fusion energy bets beyond ITER Science|Business",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
+      "title": "Realta Fusion reaches 41 million°F in experiment, advances fusion research - Interesting Engineering",
+      "date": "2026-12-09",
+      "region": "Global",
+      "tag": "Global news",
+      "source": "Interesting Engineering",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBVRTg2cDJMeWdoNjJ6V0hqNXZ0TkJuenZLSmlueF9DXzJwaC1saHBUNWxSM19BUWpoQ0NvWm9sZ1VoRGhFTmItRUZwaktVb0N1cW00aXpra20zWVdrNXBwWTdsbzh5M2sydzNIOFJSTFBXMGt4Wl8yOGpMYw?oc=5",
+      "summary": "Realta Fusion reaches 41 million°F in experiment, advances fusion research Interesting Engineering",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
+      "title": "Inertia-LLNL fusion partnership reports progress on design - American Nuclear Society",
+      "date": "2026-12-09",
+      "region": "North America",
+      "tag": "Collaboration",
+      "source": "American Nuclear Society",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVjc2N2Y1WU81N2pHbWlfeVJiUXJmTi1KbHVURzkzczJvcmxEM0phTFNBVzR3azVyZHNWWFNkZ1N0YV9maU5ydmxmcVBwUDd4WENQYThmVUVrUzVZTzhZQzh6NjJlcThHVDBFTlNjREwtbFRRZUwzcnd0eUVGZ0JHS25YbWxEaHBoYktTRDZzV1VOdHh4U2EwQnJuRXQ?oc=5",
+      "summary": "Inertia-LLNL fusion partnership reports progress on design American Nuclear Society",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -213,26 +243,6 @@
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
-      "title": "Theory explains how fusion plasmas enter a state of improved energy confinement, solving a 40-year puzzle - Phys.org",
-      "date": "2026-11-20",
-      "region": "Global",
-      "tag": "Plasma",
-      "source": "Phys.org",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBITFpHS0hrdUlRSTJWUHNLVnEwSmZtLW5kVW5DUnB3WnpaLTllU3IwZHF1bmFVckhPWDhmTDE4WHRDbDg5X1NNejIzWjlXQjNTWEozNVpPZ25rckp2bGtDd0VVSVBmQWhGOGZwZGdmbnJpcXhzdEdzOQ?oc=5",
-      "summary": "Theory explains how fusion plasmas enter a state of improved energy confinement, solving a 40-year puzzle Phys.org",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
-      "title": "Pacific Fusion secures key licence for New Mexico campus - World Nuclear News",
-      "date": "2026-11-20",
-      "region": "North America",
-      "tag": "Global news",
-      "source": "World Nuclear News",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUFZjZmdCZEtIOXFjMU5lYUhoRnhQeDcyNWtFQ2xUSjlTMGxRc1J3SGhXVEFYWnkwWGx2QklMYVhScXBKUFZjSl9iNXUyUzB0b09JU3otZ1Fzbkx1dEdxVlhfXzNPQVJ3RFlGdGs1VkI0RkU4Nkh6OXViVV9ybGJqUlRLUVZWbkxqZ2lybnEweUhsOVNhX0FmQXpkOWwtdFRSMEE?oc=5",
-      "summary": "Pacific Fusion secures key licence for New Mexico campus World Nuclear News",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
       "title": "France adopts a national strategy for fusion - ITER",
       "date": "2026-11-16",
       "region": "Europe · Global",
@@ -251,19 +261,59 @@
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBONGZGeFlHcFItVUozanZnV0hMNnBSX3pDZEtjeUgtNFV0dzM1UGNuZDdnRjgyU3RkNm5MeVAtQVRuQWNENDBQNjlobF95NzZoWjZBYml6c0lUbnlXTG5wMjczRElIM0l6Z1RwNWJtTmtRZHhYeTRHeQ?oc=5",
       "summary": "An international gathering on fusion in Vienna ITER",
       "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
-      "title": "Into thin air - ITER",
-      "date": "2026-11-16",
-      "region": "Europe · Global",
-      "tag": "Global news",
-      "source": "ITER",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFByY2JmdnZHUWJNVnBzMUdsdjBiWmFKVW5VVjRuR0VHZUN0aE12Y2JzQXBDenRqRGpPSFpkWGc4NlhwS0ZDQmpfWkFPcGg5NU5Ka0E?oc=5",
-      "summary": "Into thin air ITER",
-      "why": "Aggregation: check the original reporting and publication date."
     }
   ],
   "papers": [
+    {
+      "title": "Optimization of direct-drive implosions for economically feasible IFE systems",
+      "date": "2026-12-17",
+      "field": "Simulation",
+      "level": "Preprint · check review status",
+      "url": "http://arxiv.org/abs/2612.28424v1",
+      "authors": "Igor V. Morozov, Esmat Ghorbanpour, Alexander Fuerbach et al.",
+      "summary": "Advances in high-power diode-pumped lasers would enable implosions of targets with a larger deuterium-tritium (DT) fuel mass and facilitate commercial viability of an inertial fusion energy (IFE) power plant due to lower target fa…",
+      "question": "What is new, what evidence is shown, and what are the limitations?"
+    },
+    {
+      "title": "Optimization of Non-stellarator-symmetric Omnigenous Magnetic Fields",
+      "date": "2026-12-17",
+      "field": "Stellarator",
+      "level": "Preprint · check review status",
+      "url": "http://arxiv.org/abs/2612.28230v1",
+      "authors": "Junhao Liu, Guodong Yu, Hengqian Liu et al.",
+      "summary": "Modern stellarator optimization typically imposes stellarator symmetry to reduce the number of degrees of freedom required to describe the three-dimensional plasma boundary. However, stellarator symmetry is not a necessary conditi…",
+      "question": "What is new, what evidence is shown, and what are the limitations?"
+    },
+    {
+      "title": "Gyrokinetics in an inhomogeneous solar wind",
+      "date": "2026-12-17",
+      "field": "Simulation",
+      "level": "Preprint · check review status",
+      "url": "http://arxiv.org/abs/2612.28228v1",
+      "authors": "Vincent David, Toby Adkins, Jonathan Squire et al.",
+      "summary": "How turbulent heating is partitioned in weakly collisional plasmas remains an open question. Despite extensive efforts to predict the ion-to-electron and perpendicular-to-parallel heating ratios in the solar wind and other astroph…",
+      "question": "What is new, what evidence is shown, and what are the limitations?"
+    },
+    {
+      "title": "From Quasisymmetry Rigidity to a Penalty Theory for Magnetic-Axis Design",
+      "date": "2026-12-17",
+      "field": "Plasma physics",
+      "level": "Preprint · check review status",
+      "url": "http://arxiv.org/abs/2612.28015v1",
+      "authors": "Li Hengyu",
+      "summary": "The Quasisymmetry Rigidity Theorem excludes noncircular magnetic axes in a class of toroidal equilibria with exact strong quasisymmetry. We study the quantitative design problem that arises when a noncircular axis is prescribed an…",
+      "question": "What is new, what evidence is shown, and what are the limitations?"
+    },
+    {
+      "title": "A proton spectrometer for high-repetition-rate inertial fusion energy experiments",
+      "date": "2026-12-16",
+      "field": "Simulation",
+      "level": "Preprint · check review status",
+      "url": "http://arxiv.org/abs/2612.27550v1",
+      "authors": "S. B. Reeve, X. Vaisseau, N. R. Schwartz et al.",
+      "summary": "A conceptual design of an active proton spectrometer intended for high-repetition-rate inertial fusion energy experiments is presented. The design builds on the Wedge Range Filter spectrometer by replacing the passive CR-39 detect…",
+      "question": "What is new, what evidence is shown, and what are the limitations?"
+    },
     {
       "title": "Quasisymmetry Rigidity Theorem: From strong quasisymmetry to axisymmetry in toroidal magnetohydrostatic equilibria",
       "date": "2026-12-16",
@@ -432,56 +482,6 @@
       "url": "http://arxiv.org/abs/2612.18023v1",
       "authors": "Jaeyoung Park",
       "summary": "Inertial electrostatic confinement (IEC) seeks to confine energetic ions for fusion, but Debye shielding severely limits the penetration of externally applied electric fields into dense plasmas. We propose a method to circumvent t…",
-      "question": "What is new, what evidence is shown, and what are the limitations?"
-    },
-    {
-      "title": "Quantum Effects in Plasmas II: Nonequilibrium",
-      "date": "2026-12-10",
-      "field": "Diagnostics",
-      "level": "Preprint · check review status",
-      "url": "http://arxiv.org/abs/2612.16379v1",
-      "authors": "Michael Bonitz, Hanno Kählert, Daniels Krimans et al.",
-      "summary": "In a recent article [M. Bonitz \\textit{et al.}, Phys. Plasmas \\textbf{33}, 100502 (2026), ``paper I''] an overview on quantum effects in plasmas in equilibrium was given that included a historical overview and a basic introduction…",
-      "question": "What is new, what evidence is shown, and what are the limitations?"
-    },
-    {
-      "title": "Quantum computation of monoenergetic neoclassical transport in stellarators",
-      "date": "2026-12-09",
-      "field": "Stellarator",
-      "level": "Preprint · check review status",
-      "url": "http://arxiv.org/abs/2612.14274v1",
-      "authors": "Jaemin Seo",
-      "summary": "Stellarator development for low-carbon fusion power requires repeated kinetic transport calculations whose response space grows rapidly with resolution. Quantum linear-system algorithms offer a compact route from that response to…",
-      "question": "What is new, what evidence is shown, and what are the limitations?"
-    },
-    {
-      "title": "Hydrodynamic scaling implosions with laser wavelength for inertial fusion energy",
-      "date": "2026-12-08",
-      "field": "Plasma physics",
-      "level": "Preprint · check review status",
-      "url": "http://arxiv.org/abs/2612.13436v1",
-      "authors": "Duncan Barlow, Marion Lafon, Stephane Laffite et al.",
-      "summary": "Two central topics of inertial fusion, the coupling of energy to the target and the hydrodynamics of implosions will be reexamined with a new methodology. Laser-plasma (I$λ$^2 ) and hydrodynamic (adiabat, IFAR, pressure, velocity)…",
-      "question": "What is new, what evidence is shown, and what are the limitations?"
-    },
-    {
-      "title": "The edge radial electric field dependence on the tokamak magnetic configuration as a constrained response to mean-field pressure asymmetries",
-      "date": "2026-12-08",
-      "field": "Simulation",
-      "level": "Preprint · check review status",
-      "url": "http://arxiv.org/abs/2612.13237v1",
-      "authors": "Michele Lambresa, Raffael Dull, Hugo Bufferand et al.",
-      "summary": "Understanding the dependence of the edge radial electric field $E_r$ on the magnetic configuration is essential to better predict the transition to the high-confinement mode in tokamaks. In this work, we elucidate the mean-field m…",
-      "question": "What is new, what evidence is shown, and what are the limitations?"
-    },
-    {
-      "title": "BOUT++-K: A kinetic--fluid hybrid extension of BOUT++",
-      "date": "2026-12-07",
-      "field": "Simulation",
-      "level": "Preprint · check review status",
-      "url": "http://arxiv.org/abs/2612.10417v1",
-      "authors": "Kaixuan Fan, Chang Liu, Xueqiao Xu et al.",
-      "summary": "We present BOUT++-K, a hybrid extension of BOUT++ that couples a gyrokinetic description of energetic particles to a reduced two-fluid model of the bulk plasma. A $δf$ particle-in-cell module advances energetic particles in the ev…",
       "question": "What is new, what evidence is shown, and what are the limitations?"
     }
   ]
