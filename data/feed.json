@@ -1,17 +1,7 @@
 {
-  "updated": "2026-12-18T19:47:11Z",
+  "updated": "2026-12-19T09:17:33Z",
   "source_note": "Automated aggregator; article titles and abstracts link to original publishers. Verify claims independently.",
   "news": [
-    {
-      "title": "Chinese Fusion Reactor Breaks 23-Year-Old Record – It Can Hold Plasma Discharge For 19,835 Seconds - IFLScience",
-      "date": "2026-12-18",
-      "region": "Global",
-      "tag": "Plasma",
-      "source": "IFLScience",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWEkzOUI4RTN1MUVVQlY1enNZQmxCVnNUZzI3LUhLLU1nMFRHYTcya2F3eVJzdzVqdDlXSUJQWVJzQmpYeFo2Xy1NQmJfQWtIRzlqV1lkS21WSnRwRXpOa3k3VTNxQUVVZW4tb0NXcXZTUHlpSjFHUVprMURxbkV3amV3Q0Q0SDBwZVpBYWlLY1RxdlpJaVZ5UFJtZVdKNEN5d0s3Q2d6YmVVVHdUdUNDQWVQb0VvNUswLUZ1eTFrU2dqYTI0V3hV?oc=5",
-      "summary": "Chinese Fusion Reactor Breaks 23-Year-Old Record – It Can Hold Plasma Discharge For 19,835 Seconds IFLScience",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
     {
       "title": "Lattice-structured neutron management for compact D+D fusion sources: material-conditioned source terms, - Nature",
       "date": "2026-12-18",
@@ -30,6 +20,16 @@
       "source": "Live Science",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNV19kekhhaGVxMzE2b0Z1cmNXXzJpa3FmWXo0eWpsWTZxWERFb2YzemtuaTNzWldzaHJ5MjBJNTVoNjV5ZkxJbE5ITkRHNXJKd1ZHMFM1R0tidFRLSzlSWFNNcTlJZDEzbEZ1TnpGRS1pLWJwV1pSOTA3V3N0aURBRm5MQUZmS3E1ZEdGdDBFQ25ZTW1TS2ZFY0dCSTNTTTdxcW8tMG80bGFiMzF4TUhQcEk1LW1FTnczYXpDV2J4QVIyQ2Q4bk54TklwaE9MQWNvQXVVM0hNRExoc28?oc=5",
       "summary": "Nuclear fusion record smashed as Chinese company sustains superhot plasma for 5.5 hours Live Science",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
+      "title": "Chinese Fusion Reactor Breaks 23-Year-Old Record – It Can Hold Plasma Discharge For 19,835 Seconds - IFLScience",
+      "date": "2026-12-17",
+      "region": "Global",
+      "tag": "Plasma",
+      "source": "IFLScience",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWEkzOUI4RTN1MUVVQlY1enNZQmxCVnNUZzI3LUhLLU1nMFRHYTcya2F3eVJzdzVqdDlXSUJQWVJzQmpYeFo2Xy1NQmJfQWtIRzlqV1lkS21WSnRwRXpOa3k3VTNxQUVVZW4tb0NXcXZTUHlpSjFHUVprMURxbkV3amV3Q0Q0SDBwZVpBYWlLY1RxdlpJaVZ5UFJtZVdKNEN5d0s3Q2d6YmVVVHdUdUNDQWVQb0VvNUswLUZ1eTFrU2dqYTI0V3hV?oc=5",
+      "summary": "Chinese Fusion Reactor Breaks 23-Year-Old Record – It Can Hold Plasma Discharge For 19,835 Seconds IFLScience",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -63,16 +63,6 @@
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
-      "title": "Japan Passes Fusion Energy Promotion Act - Fusion Industry Association",
-      "date": "2026-12-15",
-      "region": "Asia",
-      "tag": "Global news",
-      "source": "Fusion Industry Association",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOLVpmVnd3QjJ6WXBWS1ZjejRvaGhydjlXNUIwNUZhV19MeEVGeWlrcTJhYkNQWndxZG9ObUxOeXdGTUJqaTV3dnlFX1k1WDRhZ3VtUU14ak4xQVdpLVd5dEZxVFZvQ2ZsMjZTaFItTkhsMFR1UVRQcXFva3RhRnNPQzZ0bjd4a1B6aThR?oc=5",
-      "summary": "Japan Passes Fusion Energy Promotion Act Fusion Industry Association",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
       "title": "US deploys 160 NVIDIA GPUs and quantum links for nuclear fusion - Interesting Engineering",
       "date": "2026-12-14",
       "region": "North America",
@@ -90,16 +80,6 @@
       "source": "Interesting Engineering",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZ3R4UkJiSDhwR3V5UlA1TktGQ2pTWmNNV2FVMDlHN1RQRTlOWkhWQkdiN3c1a0w1d3FNQ2t0eXh0NmMzRE53SVd4a3dwZ01aa2M0bzduSHIzR2htNlJuVGFwdDhpMGRzb09KZjhJMGtDcDN5MVc0aGhRY1U1VjNCSUxNZDBjTWM?oc=5",
       "summary": "China’s fusion reactor sets world record for 19,835 seconds plasma run Interesting Engineering",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
-      "title": "A Novel Path to Self-Heating Plasma for Fusion Ignition - Department of Energy (.gov)",
-      "date": "2026-12-11",
-      "region": "Global",
-      "tag": "Plasma",
-      "source": "Department of Energy (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUWNqZHlWVXhHUVdTZzRWekU4Q1dJaHRzMTdqZV9NNmx2Y1B3b2JpSjVvSlhHcGNfSDNrNGZBSGJCWUZ6Q3pvQm5sQkZCQlZuZ1lYQzQ4cWo1aVpwRFEwamE2ckMyLTJWT2JIeDByNFJrYTFwdWdWb1Q4NmZ0aklWdGxaS2ZXcl9udGpmVVp3MFFiMmc4?oc=5",
-      "summary": "A Novel Path to Self-Heating Plasma for Fusion Ignition Department of Energy (.gov)",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -123,13 +103,13 @@
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
-      "title": "China’s HH70 fusion reactor claims record 11,339-second plasma run - Interesting Engineering",
+      "title": "Plasma sustained for record 11,339 seconds: China’s HH70 fusion reactor claims endurance milestone - Interesting Engineering",
       "date": "2026-12-08",
       "region": "Asia",
       "tag": "Plasma",
       "source": "Interesting Engineering",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaWpzSkE0U0loYlRtbjhhaDlRUzVBYjRnS1NjZE1tc1ZLMkRvRTlkQWRmc3FDZVZuMUZ4eEtzZVR0a0g4UjhjejNxYTBXamV0Z29oeUVVNVA3Ykg2NXB5LXFJMnF5dlRkRmMwTm5WVmVFNEcyWlFRaFRNS1BwMW1HLXpscFZGdDhvNVM3Zzdn?oc=5",
-      "summary": "China’s HH70 fusion reactor claims record 11,339-second plasma run Interesting Engineering",
+      "summary": "Plasma sustained for record 11,339 seconds: China’s HH70 fusion reactor claims endurance milestone Interesting Engineering",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -240,6 +220,16 @@
       "source": "ITER",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE41S1FfNHVwSk0yNFUzT3ZxMjBmV1R4aUs5RTRPSjRiV0tnX3J5c0tSTk1TV2Z2QldweDd4bHpJYnBsd0YtR2FaNHJfYzFlS25kWnl4V2VqM08?oc=5",
       "summary": "A tight squeeze ITER",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
+      "title": "First radial plate manufactured for Proxima stellarator - World Nuclear News",
+      "date": "2026-11-25",
+      "region": "Europe · Global",
+      "tag": "Plasma",
+      "source": "World Nuclear News",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdGZhU3luRmpKTW1KcEJKeGhza3JEak8xY0Yzc1l1ZW9xS3JqdVlKYV9uSU9RSHdVQy1pdjdRMnVuY0c4LTcwRHVvQ2hXWmVlMWdfNTI4OFZFUjFNaW82YUFCWGpzLWFnblQxWjFOTUthbVpvR1B0MVB2UEpOOXhvb214dDJQaHFlQmk1cEoxM3dRYmhCUnNtOFE3RjEzc2VT?oc=5",
+      "summary": "First radial plate manufactured for Proxima stellarator World Nuclear News",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
