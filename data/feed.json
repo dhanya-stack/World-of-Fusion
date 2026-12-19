@@ -1,7 +1,27 @@
 {
-  "updated": "2026-12-19T09:17:33Z",
+  "updated": "2026-12-19T19:08:26Z",
   "source_note": "Automated aggregator; article titles and abstracts link to original publishers. Verify claims independently.",
   "news": [
+    {
+      "title": "NRC publishes report on tritium release at Shine facility - American Nuclear Society",
+      "date": "2026-12-19",
+      "region": "North America",
+      "tag": "Global news",
+      "source": "American Nuclear Society",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOLXJVNVRJS1JCRk5JRkE4OEpHX0hKdjZkSG43Qk1DRVlCcDBVWmFteGcxVjlEZndVdlpJRkdzM3JiVTEwbVpKWGVkcTNiOHNVQ1pEOGVYS29oMlpuZzVTUXphUmNhNkdXSlhBMTZwOWpsTUIzVEU3WGlDeDlEd0VSY2JXM3ZIWEw5RkpnT3ZSOXYyQ2pTOWVjSEtpM0M?oc=5",
+      "summary": "NRC publishes report on tritium release at Shine facility American Nuclear Society",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
+      "title": "Chinese Fusion Reactor Breaks 23-Year-Old Record – It Can Hold Plasma Discharge For 19,835 Seconds - IFLScience",
+      "date": "2026-12-18",
+      "region": "Global",
+      "tag": "Plasma",
+      "source": "IFLScience",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWEkzOUI4RTN1MUVVQlY1enNZQmxCVnNUZzI3LUhLLU1nMFRHYTcya2F3eVJzdzVqdDlXSUJQWVJzQmpYeFo2Xy1NQmJfQWtIRzlqV1lkS21WSnRwRXpOa3k3VTNxQUVVZW4tb0NXcXZTUHlpSjFHUVprMURxbkV3amV3Q0Q0SDBwZVpBYWlLY1RxdlpJaVZ5UFJtZVdKNEN5d0s3Q2d6YmVVVHdUdUNDQWVQb0VvNUswLUZ1eTFrU2dqYTI0V3hV?oc=5",
+      "summary": "Chinese Fusion Reactor Breaks 23-Year-Old Record – It Can Hold Plasma Discharge For 19,835 Seconds IFLScience",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
     {
       "title": "Lattice-structured neutron management for compact D+D fusion sources: material-conditioned source terms, - Nature",
       "date": "2026-12-18",
@@ -23,16 +43,6 @@
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
-      "title": "Chinese Fusion Reactor Breaks 23-Year-Old Record – It Can Hold Plasma Discharge For 19,835 Seconds - IFLScience",
-      "date": "2026-12-17",
-      "region": "Global",
-      "tag": "Plasma",
-      "source": "IFLScience",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWEkzOUI4RTN1MUVVQlY1enNZQmxCVnNUZzI3LUhLLU1nMFRHYTcya2F3eVJzdzVqdDlXSUJQWVJzQmpYeFo2Xy1NQmJfQWtIRzlqV1lkS21WSnRwRXpOa3k3VTNxQUVVZW4tb0NXcXZTUHlpSjFHUVprMURxbkV3amV3Q0Q0SDBwZVpBYWlLY1RxdlpJaVZ5UFJtZVdKNEN5d0s3Q2d6YmVVVHdUdUNDQWVQb0VvNUswLUZ1eTFrU2dqYTI0V3hV?oc=5",
-      "summary": "Chinese Fusion Reactor Breaks 23-Year-Old Record – It Can Hold Plasma Discharge For 19,835 Seconds IFLScience",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
       "title": "ITER vacuum vessel exempted from fission-based regulation - American Nuclear Society",
       "date": "2026-12-17",
       "region": "North America",
@@ -40,16 +50,6 @@
       "source": "American Nuclear Society",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTm5oeGVqWnF0VFdQenpuTTdEa2E3OWpva1AzZExHcUNpd3dtanFjZjBZVUw5MGdRaWM2aC1MTTF4SGo5aHBPblRmTDlhMnc3ZkM4Rko3c0JVTmJFdjNUNGFhb1k2TDhCaVk4ZG1OZFV5SnhWT1gtUDV3SmprQ1lWZGRnU2g4WUxnT3VCSmJpRjVVRXg3V3BPM1kxRQ?oc=5",
       "summary": "ITER vacuum vessel exempted from fission-based regulation American Nuclear Society",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
-      "title": "NRC publishes report on tritium release at Shine facility - American Nuclear Society",
-      "date": "2026-12-17",
-      "region": "North America",
-      "tag": "Global news",
-      "source": "American Nuclear Society",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOLXJVNVRJS1JCRk5JRkE4OEpHX0hKdjZkSG43Qk1DRVlCcDBVWmFteGcxVjlEZndVdlpJRkdzM3JiVTEwbVpKWGVkcTNiOHNVQ1pEOGVYS29oMlpuZzVTUXphUmNhNkdXSlhBMTZwOWpsTUIzVEU3WGlDeDlEd0VSY2JXM3ZIWEw5RkpnT3ZSOXYyQ2pTOWVjSEtpM0M?oc=5",
-      "summary": "NRC publishes report on tritium release at Shine facility American Nuclear Society",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -90,6 +90,16 @@
       "source": "Science|Business",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTTAybF8zbTNGcmdidjUxcG1fSUFYR1AxcFZKT09YYzFFOFZWbEhfMzluVkVKbmF0bFQweWduZFIySzUxdW5saFF6dUo5aE43eHp5a1FnWnVhdmFVVTFtd2NSTmd5dWNVVFhEcHhrWjZxTEtBaVhYbXZ2SnZOaVc5eVR6cmxqWGV5NFViRW1WMlpMM28?oc=5",
       "summary": "EU spreads fusion energy bets beyond ITER Science|Business",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
+      "title": "Europe unveils its first fusion energy strategy - ITER",
+      "date": "2026-12-10",
+      "region": "Europe · Global",
+      "tag": "Global news",
+      "source": "ITER",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE91Z3gzd0d1Mzg2ZHJsaVpqOUJxRG94VXF1SEhCcWc2ekZ2NjV0T2d1b19nREsyanNveE9EMzFsR0UxVDZqZ1RFQ2JqMmFOb3FaYWJxOVg4bkFfckNiRXJabTV0UjJVUlhuWGtUWEtqcFJ3TWRlZDdR?oc=5",
+      "summary": "Europe unveils its first fusion energy strategy ITER",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
