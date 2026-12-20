@@ -1,25 +1,15 @@
 {
-  "updated": "2026-12-19T19:08:26Z",
+  "updated": "2026-12-20T09:26:39Z",
   "source_note": "Automated aggregator; article titles and abstracts link to original publishers. Verify claims independently.",
   "news": [
     {
-      "title": "NRC publishes report on tritium release at Shine facility - American Nuclear Society",
-      "date": "2026-12-19",
+      "title": "NRC publishes report on tritium release at Shine facility - American Nuclear Society -- ANS",
+      "date": "2026-12-20",
       "region": "North America",
       "tag": "Global news",
-      "source": "American Nuclear Society",
+      "source": "American Nuclear Society -- ANS",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOLXJVNVRJS1JCRk5JRkE4OEpHX0hKdjZkSG43Qk1DRVlCcDBVWmFteGcxVjlEZndVdlpJRkdzM3JiVTEwbVpKWGVkcTNiOHNVQ1pEOGVYS29oMlpuZzVTUXphUmNhNkdXSlhBMTZwOWpsTUIzVEU3WGlDeDlEd0VSY2JXM3ZIWEw5RkpnT3ZSOXYyQ2pTOWVjSEtpM0M?oc=5",
-      "summary": "NRC publishes report on tritium release at Shine facility American Nuclear Society",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
-      "title": "Chinese Fusion Reactor Breaks 23-Year-Old Record – It Can Hold Plasma Discharge For 19,835 Seconds - IFLScience",
-      "date": "2026-12-18",
-      "region": "Global",
-      "tag": "Plasma",
-      "source": "IFLScience",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWEkzOUI4RTN1MUVVQlY1enNZQmxCVnNUZzI3LUhLLU1nMFRHYTcya2F3eVJzdzVqdDlXSUJQWVJzQmpYeFo2Xy1NQmJfQWtIRzlqV1lkS21WSnRwRXpOa3k3VTNxQUVVZW4tb0NXcXZTUHlpSjFHUVprMURxbkV3amV3Q0Q0SDBwZVpBYWlLY1RxdlpJaVZ5UFJtZVdKNEN5d0s3Q2d6YmVVVHdUdUNDQWVQb0VvNUswLUZ1eTFrU2dqYTI0V3hV?oc=5",
-      "summary": "Chinese Fusion Reactor Breaks 23-Year-Old Record – It Can Hold Plasma Discharge For 19,835 Seconds IFLScience",
+      "summary": "NRC publishes report on tritium release at Shine facility American Nuclear Society -- ANS",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -40,6 +30,16 @@
       "source": "Live Science",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNV19kekhhaGVxMzE2b0Z1cmNXXzJpa3FmWXo0eWpsWTZxWERFb2YzemtuaTNzWldzaHJ5MjBJNTVoNjV5ZkxJbE5ITkRHNXJKd1ZHMFM1R0tidFRLSzlSWFNNcTlJZDEzbEZ1TnpGRS1pLWJwV1pSOTA3V3N0aURBRm5MQUZmS3E1ZEdGdDBFQ25ZTW1TS2ZFY0dCSTNTTTdxcW8tMG80bGFiMzF4TUhQcEk1LW1FTnczYXpDV2J4QVIyQ2Q4bk54TklwaE9MQWNvQXVVM0hNRExoc28?oc=5",
       "summary": "Nuclear fusion record smashed as Chinese company sustains superhot plasma for 5.5 hours Live Science",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
+      "title": "Chinese Fusion Reactor Breaks 23-Year-Old Record – It Can Hold Plasma Discharge For 19,835 Seconds - IFLScience",
+      "date": "2026-12-17",
+      "region": "Global",
+      "tag": "Plasma",
+      "source": "IFLScience",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWEkzOUI4RTN1MUVVQlY1enNZQmxCVnNUZzI3LUhLLU1nMFRHYTcya2F3eVJzdzVqdDlXSUJQWVJzQmpYeFo2Xy1NQmJfQWtIRzlqV1lkS21WSnRwRXpOa3k3VTNxQUVVZW4tb0NXcXZTUHlpSjFHUVprMURxbkV3amV3Q0Q0SDBwZVpBYWlLY1RxdlpJaVZ5UFJtZVdKNEN5d0s3Q2d6YmVVVHdUdUNDQWVQb0VvNUswLUZ1eTFrU2dqYTI0V3hV?oc=5",
+      "summary": "Chinese Fusion Reactor Breaks 23-Year-Old Record – It Can Hold Plasma Discharge For 19,835 Seconds IFLScience",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -83,6 +83,16 @@
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
+      "title": "A Novel Path to Self-Heating Plasma for Fusion Ignition - Department of Energy (.gov)",
+      "date": "2026-12-11",
+      "region": "Global",
+      "tag": "Plasma",
+      "source": "Department of Energy (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUWNqZHlWVXhHUVdTZzRWekU4Q1dJaHRzMTdqZV9NNmx2Y1B3b2JpSjVvSlhHcGNfSDNrNGZBSGJCWUZ6Q3pvQm5sQkZCQlZuZ1lYQzQ4cWo1aVpwRFEwamE2ckMyLTJWT2JIeDByNFJrYTFwdWdWb1Q4NmZ0aklWdGxaS2ZXcl9udGpmVVp3MFFiMmc4?oc=5",
+      "summary": "A Novel Path to Self-Heating Plasma for Fusion Ignition Department of Energy (.gov)",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
       "title": "EU spreads fusion energy bets beyond ITER - Science|Business",
       "date": "2026-12-10",
       "region": "Europe · Global",
@@ -113,13 +123,13 @@
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
-      "title": "Plasma sustained for record 11,339 seconds: China’s HH70 fusion reactor claims endurance milestone - Interesting Engineering",
+      "title": "China’s HH70 fusion reactor claims record 11,339-second plasma run - Interesting Engineering",
       "date": "2026-12-08",
       "region": "Asia",
       "tag": "Plasma",
       "source": "Interesting Engineering",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaWpzSkE0U0loYlRtbjhhaDlRUzVBYjRnS1NjZE1tc1ZLMkRvRTlkQWRmc3FDZVZuMUZ4eEtzZVR0a0g4UjhjejNxYTBXamV0Z29oeUVVNVA3Ykg2NXB5LXFJMnF5dlRkRmMwTm5WVmVFNEcyWlFRaFRNS1BwMW1HLXpscFZGdDhvNVM3Zzdn?oc=5",
-      "summary": "Plasma sustained for record 11,339 seconds: China’s HH70 fusion reactor claims endurance milestone Interesting Engineering",
+      "summary": "China’s HH70 fusion reactor claims record 11,339-second plasma run Interesting Engineering",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -190,16 +200,6 @@
       "source": "Interesting Engineering",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE93ek5DelBRLXEyWDhnNVpTelJjcGxDTFlXMEF1YXBZMFNCaGRvaUp2SEVMZnFUTWU0Y0JqVkFKeWlyNlR2VkdFMHd2cGNzSzh2T2lKR0I1elVEZGRZVmgyTWo2Y2NxbV94LVdfbnp0VTU5eXlaWk8ySFNEUEF1QQ?oc=5",
       "summary": "US firm advances fusion technology with improved plasma stability Interesting Engineering",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
-      "title": "A major fusion puzzle solved after 40 years - Interesting Engineering",
-      "date": "2026-12-01",
-      "region": "Global",
-      "tag": "Global news",
-      "source": "Interesting Engineering",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPS004b2pOdVFHWlNFYnV5cWFKNDlZQ0syYXVqcFhQZEtOUGNvRmpnZmZmcjFmOHpSbkVMbEdIZ3AyM091X2ZFRFRWYXp0anYzeGpTSHBUaVNkVjZrRXA3ZXF4QkdlNG9XeWdEQWs3eXBwbUtuaEJsZU9ycGFaZTVlMmR1VGxQRFg3bU5ZZzRR?oc=5",
-      "summary": "A major fusion puzzle solved after 40 years Interesting Engineering",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
