@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-20T19:22:07Z",
+  "updated": "2026-12-21T10:41:12Z",
   "source_note": "Automated aggregator; article titles and abstracts link to original publishers. Verify claims independently.",
   "news": [
     {
-      "title": "NRC publishes report on tritium release at Shine facility - American Nuclear Society -- ANS",
-      "date": "2026-12-20",
+      "title": "NRC publishes report on tritium release at Shine facility - American Nuclear Society",
+      "date": "2026-12-21",
       "region": "North America",
       "tag": "Global news",
-      "source": "American Nuclear Society -- ANS",
+      "source": "American Nuclear Society",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOLXJVNVRJS1JCRk5JRkE4OEpHX0hKdjZkSG43Qk1DRVlCcDBVWmFteGcxVjlEZndVdlpJRkdzM3JiVTEwbVpKWGVkcTNiOHNVQ1pEOGVYS29oMlpuZzVTUXphUmNhNkdXSlhBMTZwOWpsTUIzVEU3WGlDeDlEd0VSY2JXM3ZIWEw5RkpnT3ZSOXYyQ2pTOWVjSEtpM0M?oc=5",
-      "summary": "NRC publishes report on tritium release at Shine facility American Nuclear Society -- ANS",
+      "summary": "NRC publishes report on tritium release at Shine facility American Nuclear Society",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -43,26 +43,6 @@
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
-      "title": "ITER vacuum vessel exempted from fission-based regulation - American Nuclear Society",
-      "date": "2026-12-17",
-      "region": "North America",
-      "tag": "Engineering",
-      "source": "American Nuclear Society",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTm5oeGVqWnF0VFdQenpuTTdEa2E3OWpva1AzZExHcUNpd3dtanFjZjBZVUw5MGdRaWM2aC1MTTF4SGo5aHBPblRmTDlhMnc3ZkM4Rko3c0JVTmJFdjNUNGFhb1k2TDhCaVk4ZG1OZFV5SnhWT1gtUDV3SmprQ1lWZGRnU2g4WUxnT3VCSmJpRjVVRXg3V3BPM1kxRQ?oc=5",
-      "summary": "ITER vacuum vessel exempted from fission-based regulation American Nuclear Society",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
-      "title": "Inertia-LLNL fusion partnership reports progress on design - American Nuclear Society",
-      "date": "2026-12-17",
-      "region": "North America",
-      "tag": "Collaboration",
-      "source": "American Nuclear Society",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVjc2N2Y1WU81N2pHbWlfeVJiUXJmTi1KbHVURzkzczJvcmxEM0phTFNBVzR3azVyZHNWWFNkZ1N0YV9maU5ydmxmcVBwUDd4WENQYThmVUVrUzVZTzhZQzh6NjJlcThHVDBFTlNjREwtbFRRZUwzcnd0eUVGZ0JHS25YbWxEaHBoYktTRDZzV1VOdHh4U2EwQnJuRXQ?oc=5",
-      "summary": "Inertia-LLNL fusion partnership reports progress on design American Nuclear Society",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
       "title": "US deploys 160 NVIDIA GPUs and quantum links for nuclear fusion - Interesting Engineering",
       "date": "2026-12-14",
       "region": "North America",
@@ -80,16 +60,6 @@
       "source": "Interesting Engineering",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZ3R4UkJiSDhwR3V5UlA1TktGQ2pTWmNNV2FVMDlHN1RQRTlOWkhWQkdiN3c1a0w1d3FNQ2t0eXh0NmMzRE53SVd4a3dwZ01aa2M0bzduSHIzR2htNlJuVGFwdDhpMGRzb09KZjhJMGtDcDN5MVc0aGhRY1U1VjNCSUxNZDBjTWM?oc=5",
       "summary": "China’s fusion reactor sets world record for 19,835 seconds plasma run Interesting Engineering",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
-      "title": "A Novel Path to Self-Heating Plasma for Fusion Ignition - Department of Energy (.gov)",
-      "date": "2026-12-11",
-      "region": "Global",
-      "tag": "Plasma",
-      "source": "Department of Energy (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUWNqZHlWVXhHUVdTZzRWekU4Q1dJaHRzMTdqZV9NNmx2Y1B3b2JpSjVvSlhHcGNfSDNrNGZBSGJCWUZ6Q3pvQm5sQkZCQlZuZ1lYQzQ4cWo1aVpwRFEwamE2ckMyLTJWT2JIeDByNFJrYTFwdWdWb1Q4NmZ0aklWdGxaS2ZXcl9udGpmVVp3MFFiMmc4?oc=5",
-      "summary": "A Novel Path to Self-Heating Plasma for Fusion Ignition Department of Energy (.gov)",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -123,13 +93,23 @@
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
-      "title": "China’s HH70 fusion reactor claims record 11,339-second plasma run - Interesting Engineering",
+      "title": "Inertia-LLNL fusion partnership reports progress on design - American Nuclear Society -- ANS",
+      "date": "2026-12-09",
+      "region": "North America",
+      "tag": "Collaboration",
+      "source": "American Nuclear Society -- ANS",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVjc2N2Y1WU81N2pHbWlfeVJiUXJmTi1KbHVURzkzczJvcmxEM0phTFNBVzR3azVyZHNWWFNkZ1N0YV9maU5ydmxmcVBwUDd4WENQYThmVUVrUzVZTzhZQzh6NjJlcThHVDBFTlNjREwtbFRRZUwzcnd0eUVGZ0JHS25YbWxEaHBoYktTRDZzV1VOdHh4U2EwQnJuRXQ?oc=5",
+      "summary": "Inertia-LLNL fusion partnership reports progress on design American Nuclear Society -- ANS",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
+      "title": "Plasma sustained for record 11,339 seconds: China’s HH70 fusion reactor claims endurance milestone - Interesting Engineering",
       "date": "2026-12-08",
       "region": "Asia",
       "tag": "Plasma",
       "source": "Interesting Engineering",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaWpzSkE0U0loYlRtbjhhaDlRUzVBYjRnS1NjZE1tc1ZLMkRvRTlkQWRmc3FDZVZuMUZ4eEtzZVR0a0g4UjhjejNxYTBXamV0Z29oeUVVNVA3Ykg2NXB5LXFJMnF5dlRkRmMwTm5WVmVFNEcyWlFRaFRNS1BwMW1HLXpscFZGdDhvNVM3Zzdn?oc=5",
-      "summary": "China’s HH70 fusion reactor claims record 11,339-second plasma run Interesting Engineering",
+      "summary": "Plasma sustained for record 11,339 seconds: China’s HH70 fusion reactor claims endurance milestone Interesting Engineering",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -264,6 +244,56 @@
     }
   ],
   "papers": [
+    {
+      "title": "The R-Matrix Method: Future Applications for Laboratory and Astrophysical Plasma Sources",
+      "date": "2026-12-18",
+      "field": "Simulation",
+      "level": "Preprint · check review status",
+      "url": "http://arxiv.org/abs/2612.31044v1",
+      "authors": "Anil K. Pradhan, Sultana N. Nahar, Man Mohan et al.",
+      "summary": "R-matrix method has long been employed as a powerful and versatile approach to treat a variety of atomic processes. Its main application has been in spectral analysis and modeling of astrophysical and laboratory sources. We descri…",
+      "question": "What is new, what evidence is shown, and what are the limitations?"
+    },
+    {
+      "title": "Inhomogeneous Doppler Shift Facilitates the Collapse of Turbulent Transport in H-mode Pedestals",
+      "date": "2026-12-18",
+      "field": "Simulation",
+      "level": "Preprint · check review status",
+      "url": "http://arxiv.org/abs/2612.31019v1",
+      "authors": "Baptiste J. Frei, Roberto Bilato, Wladimir Zholobenko et al.",
+      "summary": "Full-f gyrokinetic simulations of the ASDEX Upgrade H-mode show that the edge ion heat flux collapses through the cross phase, not the amplitude, while eddy decorrelation stays weak despite the strong ExB shear. The cross phase co…",
+      "question": "What is new, what evidence is shown, and what are the limitations?"
+    },
+    {
+      "title": "Mitigating Laser-Plasma Instabilities in Two-Color Light via Shared Langmuir Wave Decay and Cascaded Two-Ion Decay",
+      "date": "2026-12-18",
+      "field": "Simulation",
+      "level": "Preprint · check review status",
+      "url": "http://arxiv.org/abs/2612.31004v1",
+      "authors": "Deji Liu, Qing Wang, Z. Gong et al.",
+      "summary": "Effective control of laser-plasma instabilities is essential for high-gain laser fusion. Using Vlasov-Maxwell simulations of a low-density plasma, we identify two novel nonlinear cross-channel coupling mechanisms, shared Langmuir…",
+      "question": "What is new, what evidence is shown, and what are the limitations?"
+    },
+    {
+      "title": "Impact of profile effects on yield ratios from shock driven DT$^{3}$He-gas-filled inertial confinement fusion implosions",
+      "date": "2026-12-18",
+      "field": "Simulation",
+      "level": "Preprint · check review status",
+      "url": "http://arxiv.org/abs/2612.30965v1",
+      "authors": "Maria Gatu Johnson, Brian Appelbe, Chad Forrest et al.",
+      "summary": "Hydrodynamic profile effects represent the impact of spatially and temporally varying implosion ion temperature (T$_{ion}$) and density on nuclear reaction yields from an inertial confinement fusion (ICF) implosion. If the ratio o…",
+      "question": "What is new, what evidence is shown, and what are the limitations?"
+    },
+    {
+      "title": "Analytic three-dimensional toroidal MHD equilibria with non-parallel flow",
+      "date": "2026-12-18",
+      "field": "Stellarator",
+      "level": "Preprint · check review status",
+      "url": "http://arxiv.org/abs/2612.30621v1",
+      "authors": "D. A. Kaltsas, A. Evangelias, A. Kuiroukidis et al.",
+      "summary": "We construct exact, non-axisymmetric, three-dimensional (3D) magnetohydrodynamic equilibria with isotropic pressure, nested toroidal magnetic surfaces and incompressible flows non-parallel to the magnetic field. The construction e…",
+      "question": "What is new, what evidence is shown, and what are the limitations?"
+    },
     {
       "title": "Optimization of direct-drive implosions for economically feasible IFE systems",
       "date": "2026-12-17",
@@ -432,56 +462,6 @@
       "url": "http://arxiv.org/abs/2612.19575v1",
       "authors": "Samrendra Roy, Kazuma Kobayashi, Yoon Pyo Lee et al.",
       "summary": "Single-sensor fault vulnerability can differ sharply between trained virtual sensors with nearly identical clean accuracy. We show that the ordering of vulnerable instances persists on later experimental tokamak measurements. A qu…",
-      "question": "What is new, what evidence is shown, and what are the limitations?"
-    },
-    {
-      "title": "Where Fusion Still Breaks",
-      "date": "2026-12-12",
-      "field": "Plasma physics",
-      "level": "Preprint · check review status",
-      "url": "http://arxiv.org/abs/2612.19551v1",
-      "authors": "Matthew Chase Levy, Erik Storm",
-      "summary": "Fusion holds 0.0% of the \\$10 trillion annual global energy market today. Yet it is the only energy source in nature with no physical ceiling below 100% capture. In 2026, what is holding fusion back? This report provides fourteen…",
-      "question": "What is new, what evidence is shown, and what are the limitations?"
-    },
-    {
-      "title": "PKURF All Domain FD-FEM-FD Coupling Method of ICRH",
-      "date": "2026-12-11",
-      "field": "Simulation",
-      "level": "Preprint · check review status",
-      "url": "http://arxiv.org/abs/2612.18736v1",
-      "authors": "Pizhao Qin, Ziyu Wang, Yiting Yin et al.",
-      "summary": "Full wave simulation in the ion cyclotron range of frequencies (ICRF) must represent a hot plasma whose dielectric tensor contains kinetic and nonlocal effects. It must also represent the edge plasma and the geometrically complex…",
-      "question": "What is new, what evidence is shown, and what are the limitations?"
-    },
-    {
-      "title": "Application of the FLIPEC, free-boundary, 2D equilibrium code to the interpretation of tokamak discharges with plasma flows and anisotropy",
-      "date": "2026-12-11",
-      "field": "Plasma physics",
-      "level": "Preprint · check review status",
-      "url": "http://arxiv.org/abs/2612.18700v1",
-      "authors": "Sergio García Herreros, Luis Raúl Sánchez Fernández",
-      "summary": "The calculation of MHD equilibrium configurations for tokamak plasmas is routinely performed for these fusion devices. Such calculations are usually performed under the assumption of negligible plasma flows and isotropic pressure.…",
-      "question": "What is new, what evidence is shown, and what are the limitations?"
-    },
-    {
-      "title": "PKURF: A Kinetic Full Wave Solver with FDFD Method",
-      "date": "2026-12-11",
-      "field": "Simulation",
-      "level": "Preprint · check review status",
-      "url": "http://arxiv.org/abs/2612.18133v1",
-      "authors": "Yiting Yin, Ziyu Wang, Pizhao Qin et al.",
-      "summary": "Ion cyclotron resonance heating (ICRH) heats ions directly in magnetic confinement fusion devices and supports plasma heating and current drive.Full wave solvers for ICRH must combine accurate kinetic physics with efficient numeri…",
-      "question": "What is new, what evidence is shown, and what are the limitations?"
-    },
-    {
-      "title": "Selective Electrostatic Control of Energetic Ions in High-\\b{eta} Magnetic Cusps",
-      "date": "2026-12-11",
-      "field": "Simulation",
-      "level": "Preprint · check review status",
-      "url": "http://arxiv.org/abs/2612.18023v1",
-      "authors": "Jaeyoung Park",
-      "summary": "Inertial electrostatic confinement (IEC) seeks to confine energetic ions for fusion, but Debye shielding severely limits the penetration of externally applied electric fields into dense plasmas. We propose a method to circumvent t…",
       "question": "What is new, what evidence is shown, and what are the limitations?"
     }
   ]
