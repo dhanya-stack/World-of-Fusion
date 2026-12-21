@@ -1,25 +1,15 @@
 {
-  "updated": "2026-12-21T10:41:12Z",
+  "updated": "2026-12-21T22:38:58Z",
   "source_note": "Automated aggregator; article titles and abstracts link to original publishers. Verify claims independently.",
   "news": [
     {
-      "title": "NRC publishes report on tritium release at Shine facility - American Nuclear Society",
+      "title": "NRC publishes report on tritium release at Shine facility - American Nuclear Society -- ANS",
       "date": "2026-12-21",
       "region": "North America",
       "tag": "Global news",
-      "source": "American Nuclear Society",
+      "source": "American Nuclear Society -- ANS",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOLXJVNVRJS1JCRk5JRkE4OEpHX0hKdjZkSG43Qk1DRVlCcDBVWmFteGcxVjlEZndVdlpJRkdzM3JiVTEwbVpKWGVkcTNiOHNVQ1pEOGVYS29oMlpuZzVTUXphUmNhNkdXSlhBMTZwOWpsTUIzVEU3WGlDeDlEd0VSY2JXM3ZIWEw5RkpnT3ZSOXYyQ2pTOWVjSEtpM0M?oc=5",
-      "summary": "NRC publishes report on tritium release at Shine facility American Nuclear Society",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
-      "title": "Lattice-structured neutron management for compact D+D fusion sources: material-conditioned source terms, - Nature",
-      "date": "2026-12-18",
-      "region": "Global",
-      "tag": "Materials",
-      "source": "Nature",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE41UXBnTG1FX1pXUWxuQ2pSS191bnB4Q29nanJPck12SVQwYklpS3dPNmRFY21ELVJESUxvVWpRQi0xZFV4TXhDSjhyckg2c3Bkb2hxWVFxU3FYV0xScHdZ?oc=5",
-      "summary": "Lattice-structured neutron management for compact D+D fusion sources: material-conditioned source terms, Nature",
+      "summary": "NRC publishes report on tritium release at Shine facility American Nuclear Society -- ANS",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -103,16 +93,6 @@
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
-      "title": "Plasma sustained for record 11,339 seconds: China’s HH70 fusion reactor claims endurance milestone - Interesting Engineering",
-      "date": "2026-12-08",
-      "region": "Asia",
-      "tag": "Plasma",
-      "source": "Interesting Engineering",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaWpzSkE0U0loYlRtbjhhaDlRUzVBYjRnS1NjZE1tc1ZLMkRvRTlkQWRmc3FDZVZuMUZ4eEtzZVR0a0g4UjhjejNxYTBXamV0Z29oeUVVNVA3Ykg2NXB5LXFJMnF5dlRkRmMwTm5WVmVFNEcyWlFRaFRNS1BwMW1HLXpscFZGdDhvNVM3Zzdn?oc=5",
-      "summary": "Plasma sustained for record 11,339 seconds: China’s HH70 fusion reactor claims endurance milestone Interesting Engineering",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
       "title": "16th ITER International School concludes in India - ITER",
       "date": "2026-12-07",
       "region": "Asia",
@@ -170,16 +150,6 @@
       "source": "Fusion Industry Association",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQ0F4eFdnWTRDcmM2TUhDblRUeFRRdTJGVXQ2bVNrZVdrOHRrUlVkR0dfSWZTMVYtVUZNUnY2b3pRWWROSFhuMjEtUlQ0V01Kb3d2S2toRmdNdkVEWVJ5Q0hBSXdCTnpSaG1MNzFRZ01nczVfeFZiNEJCZ21XcTFaa3BYakNnZEJYdk9JazhCMnZiOGpHVXRMY1p3cmRmWE11TC0ySG9MVm5oNkVMUElINFgzM3FPU3VxRm9kQU9JNEVQMENFTmNreDF3THlzRHc?oc=5",
       "summary": "FIA Welcomes First-Ever EU Fusion Strategy: Time To Build Europe's Next Clean Energy Industry Fusion Industry Association",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
-      "title": "US firm advances fusion technology with improved plasma stability - Interesting Engineering",
-      "date": "2026-12-02",
-      "region": "North America",
-      "tag": "Plasma",
-      "source": "Interesting Engineering",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE93ek5DelBRLXEyWDhnNVpTelJjcGxDTFlXMEF1YXBZMFNCaGRvaUp2SEVMZnFUTWU0Y0JqVkFKeWlyNlR2VkdFMHd2cGNzSzh2T2lKR0I1elVEZGRZVmgyTWo2Y2NxbV94LVdfbnp0VTU5eXlaWk8ySFNEUEF1QQ?oc=5",
-      "summary": "US firm advances fusion technology with improved plasma stability Interesting Engineering",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
