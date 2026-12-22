@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T22:38:58Z",
+  "updated": "2026-12-22T10:18:52Z",
   "source_note": "Automated aggregator; article titles and abstracts link to original publishers. Verify claims independently.",
   "news": [
     {
@@ -24,7 +24,7 @@
     },
     {
       "title": "Chinese Fusion Reactor Breaks 23-Year-Old Record – It Can Hold Plasma Discharge For 19,835 Seconds - IFLScience",
-      "date": "2026-12-17",
+      "date": "2026-12-15",
       "region": "Global",
       "tag": "Plasma",
       "source": "IFLScience",
@@ -215,6 +215,56 @@
   ],
   "papers": [
     {
+      "title": "Bootstrap Neural PDE Solvers for Efficient Simulation of Magnetically Confined Plasmas",
+      "date": "2026-12-21",
+      "field": "Simulation",
+      "level": "Preprint · check review status",
+      "url": "http://arxiv.org/abs/2612.35024v1",
+      "authors": "Ruiqi Feng, Xinan Dai, Tao Zhang et al.",
+      "summary": "In magnetic-confinement fusion, predicting turbulent, high-dimensional kinetic behavior of plasma is central to both device operation and physics research. Yet, traditional numerical simulation is prohibitively costly here. Neural…",
+      "question": "What is new, what evidence is shown, and what are the limitations?"
+    },
+    {
+      "title": "GTC GeFi two fluid and fully kinetic ion simulation for ICRF fast wave propagation",
+      "date": "2026-12-21",
+      "field": "Simulation",
+      "level": "Preprint · check review status",
+      "url": "http://arxiv.org/abs/2612.34603v1",
+      "authors": "Beining Chen, Ziyu Wang, Jian Bao et al.",
+      "summary": "Ion cyclotron resonance heating (ICRH) is one of the most important auxiliary heating schemes for magnetically confined fusion devices. It involves several key physical processes, including wave propagation, mode conversion, and w…",
+      "question": "What is new, what evidence is shown, and what are the limitations?"
+    },
+    {
+      "title": "Study for a combined Second and Third Harmonic dispersion interferometry for plasma density measurement",
+      "date": "2026-12-21",
+      "field": "Diagnostics",
+      "level": "Preprint · check review status",
+      "url": "http://arxiv.org/abs/2612.34535v1",
+      "authors": "F. Filippi, D. Fiorucci, A. Fassina et al.",
+      "summary": "Several fusion devices have been implemented high harmonic dispersion interferometer, which has been used to measure the line-integrated electron density (LIED). This diagnostic technique is based on a laser beam which propagates…",
+      "question": "What is new, what evidence is shown, and what are the limitations?"
+    },
+    {
+      "title": "Orbit-invariant gyrokinetic eigenvalue solutions in stellarator flux tubes with many magnetic wells",
+      "date": "2026-12-20",
+      "field": "Stellarator",
+      "level": "Preprint · check review status",
+      "url": "http://arxiv.org/abs/2612.33395v1",
+      "authors": "Jingyi Yu, Huasheng Xie",
+      "summary": "We extend the orbit-invariant gyrokinetic eigenvalue code MGK to three-dimensional stellarator flux tubes containing many magnetic wells, resolving competing electrostatic and electromagnetic microinstabilities. By integrating eac…",
+      "question": "What is new, what evidence is shown, and what are the limitations?"
+    },
+    {
+      "title": "Particle confinement in magnetic cusp plasmas",
+      "date": "2026-12-19",
+      "field": "Plasma physics",
+      "level": "Preprint · check review status",
+      "url": "http://arxiv.org/abs/2612.32637v1",
+      "authors": "Jan Scheffel",
+      "summary": "An analytical model for the particle confinement time of plasma cusps, including the Novatron configuration, is presented. Owing to the magnetic field nulls, confinement is determined by the combined effects of effusion and diffus…",
+      "question": "What is new, what evidence is shown, and what are the limitations?"
+    },
+    {
       "title": "The R-Matrix Method: Future Applications for Laboratory and Astrophysical Plasma Sources",
       "date": "2026-12-18",
       "field": "Simulation",
@@ -262,6 +312,16 @@
       "url": "http://arxiv.org/abs/2612.30621v1",
       "authors": "D. A. Kaltsas, A. Evangelias, A. Kuiroukidis et al.",
       "summary": "We construct exact, non-axisymmetric, three-dimensional (3D) magnetohydrodynamic equilibria with isotropic pressure, nested toroidal magnetic surfaces and incompressible flows non-parallel to the magnetic field. The construction e…",
+      "question": "What is new, what evidence is shown, and what are the limitations?"
+    },
+    {
+      "title": "FreeGSNKE-JAX: A differentiable framework for free-boundary plasma equilibrium calculations on CPUs and GPUs",
+      "date": "2026-12-17",
+      "field": "Plasma physics",
+      "level": "Preprint · check review status",
+      "url": "http://arxiv.org/abs/2612.31791v1",
+      "authors": "Ubaid Ali Qadri, Nicola Amorisco, George K. Holt et al.",
+      "summary": "Free-boundary Grad--Shafranov equilibrium calculations underpin many aspects of tokamak design, equilibrium reconstruction, plasma control, and scenario development. We present \\textsc{FreeGSNKE-JAX}, a differentiable and hardware…",
       "question": "What is new, what evidence is shown, and what are the limitations?"
     },
     {
@@ -372,66 +432,6 @@
       "url": "http://arxiv.org/abs/2612.24191v1",
       "authors": "Thomas Wang, Anson Braun, Christopher Hansen et al.",
       "summary": "We present a workflow that couples the three-dimensional electromagnetic modeling code ThinCurr to the Generalized Perturbed Equilibrium Code (GPEC), evaluating the time-independent ideal-MHD plasma response to time-dependent indu…",
-      "question": "What is new, what evidence is shown, and what are the limitations?"
-    },
-    {
-      "title": "Study on the evolution of safety factor and kink modes in tokamak sawtooth discharges under ohmic heating conditions",
-      "date": "2026-12-15",
-      "field": "Simulation",
-      "level": "Preprint · check review status",
-      "url": "http://arxiv.org/abs/2612.23607v1",
-      "authors": "Yong Shen, Jiaqi Dong, Hongda He et al.",
-      "summary": "Sawtooth discharge is an important discharge mode in tokamak experiments. Based on ohmic discharge experiments in the HL-2A tokamak and employing the MHD equilibrium code EFIT and stability code GATO, this study investigates the e…",
-      "question": "What is new, what evidence is shown, and what are the limitations?"
-    },
-    {
-      "title": "Gyrokinetic derivation of a nonlinear Schrödinger equation for the description of geodesic acoustic modes in tokamaks",
-      "date": "2026-12-15",
-      "field": "Simulation",
-      "level": "Preprint · check review status",
-      "url": "http://arxiv.org/abs/2612.24381v1",
-      "authors": "David Korger, Emanuele Poli, Fulvio Zonca et al.",
-      "summary": "A reduced model for the dynamics of isolated geodesic acoustic modes (GAMs) and their nonlinear self-interaction is rigorously derived from gyrokinetic theory. A nonlinear Schrödinger equation (NLSE) with cubic nonlinearity is ret…",
-      "question": "What is new, what evidence is shown, and what are the limitations?"
-    },
-    {
-      "title": "The ability to build vacuum stellarators is predetermined",
-      "date": "2026-12-12",
-      "field": "Stellarator",
-      "level": "Preprint · check review status",
-      "url": "http://arxiv.org/abs/2612.20126v1",
-      "authors": "Pedro F. Gil, Alan A. Kaptanoglu",
-      "summary": "Stellarators confine a plasma in a three-dimensional magnetic field made by external coils, and the coils often decide whether a design can be built. Which stellarators admit coils within reactor-relevant engineering limits, and h…",
-      "question": "What is new, what evidence is shown, and what are the limitations?"
-    },
-    {
-      "title": "XCoil: Stellarator coil optimization with thousand-fold speedups",
-      "date": "2026-12-12",
-      "field": "Stellarator",
-      "level": "Preprint · check review status",
-      "url": "http://arxiv.org/abs/2612.20118v1",
-      "authors": "Pedro F. Gil, Alan A. Kaptanoglu",
-      "summary": "The design of stellarator coils can decide whether a stellarator can be built at all. Coils are traditionally designed after the plasma shape has been optimized. Databases now contain hundreds of thousands of optimized plasma shap…",
-      "question": "What is new, what evidence is shown, and what are the limitations?"
-    },
-    {
-      "title": "Finding self-consistent solutions by physics-informed neural network",
-      "date": "2026-12-12",
-      "field": "Plasma physics",
-      "level": "Preprint · check review status",
-      "url": "http://arxiv.org/abs/2612.19933v1",
-      "authors": "Takahiro BANDO, Kotaro OTOMURA, Genta YOSHIMURA et al.",
-      "summary": "A physics-informed neural network (PINN) can be used as a differential equation solver by using only the residuals of the differential equations, boundary conditions, and initial conditions. Owing to advantages such as being mesh-…",
-      "question": "What is new, what evidence is shown, and what are the limitations?"
-    },
-    {
-      "title": "Clean accuracy does not predict how a virtual sensor responds to one faulty sensor",
-      "date": "2026-12-12",
-      "field": "Diagnostics",
-      "level": "Preprint · check review status",
-      "url": "http://arxiv.org/abs/2612.19575v1",
-      "authors": "Samrendra Roy, Kazuma Kobayashi, Yoon Pyo Lee et al.",
-      "summary": "Single-sensor fault vulnerability can differ sharply between trained virtual sensors with nearly identical clean accuracy. We show that the ordering of vulnerable instances persists on later experimental tokamak measurements. A qu…",
       "question": "What is new, what evidence is shown, and what are the limitations?"
     }
   ]
