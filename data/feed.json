@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T20:52:03Z",
+  "updated": "2026-12-23T10:09:49Z",
   "source_note": "Automated aggregator; article titles and abstracts link to original publishers. Verify claims independently.",
   "news": [
     {
@@ -23,6 +23,16 @@
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
+      "title": "Japan Passes Fusion Energy Promotion Act - Fusion Industry Association",
+      "date": "2026-12-15",
+      "region": "Asia",
+      "tag": "Global news",
+      "source": "Fusion Industry Association",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOLVpmVnd3QjJ6WXBWS1ZjejRvaGhydjlXNUIwNUZhV19MeEVGeWlrcTJhYkNQWndxZG9ObUxOeXdGTUJqaTV3dnlFX1k1WDRhZ3VtUU14ak4xQVdpLVd5dEZxVFZvQ2ZsMjZTaFItTkhsMFR1UVRQcXFva3RhRnNPQzZ0bjd4a1B6aThR?oc=5",
+      "summary": "Japan Passes Fusion Energy Promotion Act Fusion Industry Association",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
       "title": "US deploys 160 NVIDIA GPUs and quantum links for nuclear fusion - Interesting Engineering",
       "date": "2026-12-14",
       "region": "North America",
@@ -30,6 +40,16 @@
       "source": "Interesting Engineering",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBTWU04djdnWHl6bmpTSU51cGJYa3BERXlLaGpqckZXMGdfZDVwWUVsNDQySks1YjZ6aVZZc2NKcy01TVhPRHlOZnczN1ZiNlFuc2poOE5Xc3pTakVONDlJbWFTeWE2aHktSml2YnlUbmhxWHF4Z193?oc=5",
       "summary": "US deploys 160 NVIDIA GPUs and quantum links for nuclear fusion Interesting Engineering",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
+      "title": "China’s fusion reactor sets world record for 19,835 seconds plasma run - Interesting Engineering",
+      "date": "2026-12-13",
+      "region": "Asia",
+      "tag": "Plasma",
+      "source": "Interesting Engineering",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZ3R4UkJiSDhwR3V5UlA1TktGQ2pTWmNNV2FVMDlHN1RQRTlOWkhWQkdiN3c1a0w1d3FNQ2t0eXh0NmMzRE53SVd4a3dwZ01aa2M0bzduSHIzR2htNlJuVGFwdDhpMGRzb09KZjhJMGtDcDN5MVc0aGhRY1U1VjNCSUxNZDBjTWM?oc=5",
+      "summary": "China’s fusion reactor sets world record for 19,835 seconds plasma run Interesting Engineering",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -60,6 +80,16 @@
       "source": "ITER",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE91Z3gzd0d1Mzg2ZHJsaVpqOUJxRG94VXF1SEhCcWc2ekZ2NjV0T2d1b19nREsyanNveE9EMzFsR0UxVDZqZ1RFQ2JqMmFOb3FaYWJxOVg4bkFfckNiRXJabTV0UjJVUlhuWGtUWEtqcFJ3TWRlZDdR?oc=5",
       "summary": "Europe unveils its first fusion energy strategy ITER",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
+      "title": "Realta Fusion reaches 41 million°F in experiment, advances fusion research - Interesting Engineering",
+      "date": "2026-12-09",
+      "region": "Global",
+      "tag": "Global news",
+      "source": "Interesting Engineering",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBVRTg2cDJMeWdoNjJ6V0hqNXZ0TkJuenZLSmlueF9DXzJwaC1saHBUNWxSM19BUWpoQ0NvWm9sZ1VoRGhFTmItRUZwaktVb0N1cW00aXpra20zWVdrNXBwWTdsbzh5M2sydzNIOFJSTFBXMGt4Wl8yOGpMYw?oc=5",
+      "summary": "Realta Fusion reaches 41 million°F in experiment, advances fusion research Interesting Engineering",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -110,6 +140,16 @@
       "source": "Science Daily",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1BZHBmNVp4VmtCS01ZUTlTNlF2WEJIOTYzYnNYUHY5SW9BNGFramE1NkV6c1VGdzFGNnEtZXR5aHJQU2NKaTdkRVlNcm5jRVBscFBFdVE4OHJET0Q0Rmc3aDJXbjRfZHRrN3ZJTDd5SQ?oc=5",
       "summary": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth Science Daily",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
+      "title": "Solid-state laser firing 10 times a second could power US fusion plant - Interesting Engineering",
+      "date": "2026-12-04",
+      "region": "North America",
+      "tag": "Global news",
+      "source": "Interesting Engineering",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcTBCRXBJX195V2gwT0hVU1g1aFNHaUNvWV9OWVJQOEFRY0k1UlMyRW8zTF9LSHBQZFhOUVA1TXZSaGJKbFR1U25Tc2dadmFzRmtocGFSc2FqWlNOTm9PemN3ZzN2ZFlDWXlESmF3UUtXWGgwNzB3XzFVY3hpSUlVWDBn?oc=5",
+      "summary": "Solid-state laser firing 10 times a second could power US fusion plant Interesting Engineering",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -204,6 +244,26 @@
     }
   ],
   "papers": [
+    {
+      "title": "Review on advances in controlled nuclear fusion",
+      "date": "2026-12-22",
+      "field": "Plasma physics",
+      "level": "Preprint · check review status",
+      "url": "http://arxiv.org/abs/2612.37527v1",
+      "authors": "Gabriel Cancho-Pérez, Gabriel Pérez-Callejo",
+      "summary": "Nations and societies require increasingly more energy to sustain their development and welfare, making fusion energy the ultimate solution to this growing demand and offering an environmentally respectful alternative to non-renew…",
+      "question": "What is new, what evidence is shown, and what are the limitations?"
+    },
+    {
+      "title": "Sparse-grid sensitivity analysis and reduced modeling of the GEMX/CST gyrokinetic model for power handling",
+      "date": "2026-12-21",
+      "field": "Simulation",
+      "level": "Preprint · check review status",
+      "url": "http://arxiv.org/abs/2612.35742v1",
+      "authors": "Calder Haubrich, Ionuţ-Gabriel Farcaş, Zhichen Feng et al.",
+      "summary": "Predicting the divertor heat-flux falloff length, $λ_q$, is central to assessing power handling in tokamaks. We investigate how uncertainties in blob dynamics and background fields affect predictions of $λ_q$ using GEMX/CST, a com…",
+      "question": "What is new, what evidence is shown, and what are the limitations?"
+    },
     {
       "title": "Bootstrap Neural PDE Solvers for Efficient Simulation of Magnetically Confined Plasmas",
       "date": "2026-12-21",
@@ -402,26 +462,6 @@
       "url": "http://arxiv.org/abs/2612.25610v1",
       "authors": "X. Wang, P. Rodriguez-Fernandez, N. Howard et al.",
       "summary": "Accurate prediction of fusion plasma density and temperature profiles is essential for assessing confinement and guiding the design of fusion devices. In this work, we introduce PORTALS-GX, a novel profile prediction framework tha…",
-      "question": "What is new, what evidence is shown, and what are the limitations?"
-    },
-    {
-      "title": "Gyrokinetic derivation of a nonlinear Schrödinger equation for the description of geodesic acoustic modes in tokamaks",
-      "date": "2026-12-15",
-      "field": "Simulation",
-      "level": "Preprint · check review status",
-      "url": "http://arxiv.org/abs/2612.24381v2",
-      "authors": "David Korger, Emanuele Poli, Fulvio Zonca et al.",
-      "summary": "A reduced model for the dynamics of isolated geodesic acoustic modes (GAMs) and their nonlinear self-interaction is rigorously derived from gyrokinetic theory. A nonlinear Schrödinger equation (NLSE) with cubic nonlinearity is ret…",
-      "question": "What is new, what evidence is shown, and what are the limitations?"
-    },
-    {
-      "title": "A Workflow for Evaluating Implications of Induced Non-axisymmetric Currents in Fusion Devices",
-      "date": "2026-12-15",
-      "field": "Materials",
-      "level": "Preprint · check review status",
-      "url": "http://arxiv.org/abs/2612.24191v1",
-      "authors": "Thomas Wang, Anson Braun, Christopher Hansen et al.",
-      "summary": "We present a workflow that couples the three-dimensional electromagnetic modeling code ThinCurr to the Generalized Perturbed Equilibrium Code (GPEC), evaluating the time-independent ideal-MHD plasma response to time-dependent indu…",
       "question": "What is new, what evidence is shown, and what are the limitations?"
     }
   ]
