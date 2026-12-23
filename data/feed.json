@@ -1,7 +1,17 @@
 {
-  "updated": "2026-12-23T10:09:49Z",
+  "updated": "2026-12-23T20:43:58Z",
   "source_note": "Automated aggregator; article titles and abstracts link to original publishers. Verify claims independently.",
   "news": [
+    {
+      "title": "ITER vacuum vessel exempted from fission-based regulation - American Nuclear Society -- ANS",
+      "date": "2026-12-23",
+      "region": "North America",
+      "tag": "Engineering",
+      "source": "American Nuclear Society -- ANS",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTm5oeGVqWnF0VFdQenpuTTdEa2E3OWpva1AzZExHcUNpd3dtanFjZjBZVUw5MGdRaWM2aC1MTTF4SGo5aHBPblRmTDlhMnc3ZkM4Rko3c0JVTmJFdjNUNGFhb1k2TDhCaVk4ZG1OZFV5SnhWT1gtUDV3SmprQ1lWZGRnU2g4WUxnT3VCSmJpRjVVRXg3V3BPM1kxRQ?oc=5",
+      "summary": "ITER vacuum vessel exempted from fission-based regulation American Nuclear Society -- ANS",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
     {
       "title": "Nuclear fusion record smashed as Chinese company sustains superhot plasma for 5.5 hours - Live Science",
       "date": "2026-12-17",
@@ -10,16 +20,6 @@
       "source": "Live Science",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNV19kekhhaGVxMzE2b0Z1cmNXXzJpa3FmWXo0eWpsWTZxWERFb2YzemtuaTNzWldzaHJ5MjBJNTVoNjV5ZkxJbE5ITkRHNXJKd1ZHMFM1R0tidFRLSzlSWFNNcTlJZDEzbEZ1TnpGRS1pLWJwV1pSOTA3V3N0aURBRm5MQUZmS3E1ZEdGdDBFQ25ZTW1TS2ZFY0dCSTNTTTdxcW8tMG80bGFiMzF4TUhQcEk1LW1FTnczYXpDV2J4QVIyQ2Q4bk54TklwaE9MQWNvQXVVM0hNRExoc28?oc=5",
       "summary": "Nuclear fusion record smashed as Chinese company sustains superhot plasma for 5.5 hours Live Science",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
-      "title": "Chinese Fusion Reactor Breaks 23-Year-Old Record – It Can Hold Plasma Discharge For 19,835 Seconds - IFLScience",
-      "date": "2026-12-15",
-      "region": "Global",
-      "tag": "Plasma",
-      "source": "IFLScience",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWEkzOUI4RTN1MUVVQlY1enNZQmxCVnNUZzI3LUhLLU1nMFRHYTcya2F3eVJzdzVqdDlXSUJQWVJzQmpYeFo2Xy1NQmJfQWtIRzlqV1lkS21WSnRwRXpOa3k3VTNxQUVVZW4tb0NXcXZTUHlpSjFHUVprMURxbkV3amV3Q0Q0SDBwZVpBYWlLY1RxdlpJaVZ5UFJtZVdKNEN5d0s3Q2d6YmVVVHdUdUNDQWVQb0VvNUswLUZ1eTFrU2dqYTI0V3hV?oc=5",
-      "summary": "Chinese Fusion Reactor Breaks 23-Year-Old Record – It Can Hold Plasma Discharge For 19,835 Seconds IFLScience",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -33,6 +33,16 @@
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
+      "title": "Chinese Fusion Reactor Breaks 23-Year-Old Record – It Can Hold Plasma Discharge For 19,835 Seconds - IFLScience",
+      "date": "2026-12-14",
+      "region": "Global",
+      "tag": "Plasma",
+      "source": "IFLScience",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWEkzOUI4RTN1MUVVQlY1enNZQmxCVnNUZzI3LUhLLU1nMFRHYTcya2F3eVJzdzVqdDlXSUJQWVJzQmpYeFo2Xy1NQmJfQWtIRzlqV1lkS21WSnRwRXpOa3k3VTNxQUVVZW4tb0NXcXZTUHlpSjFHUVprMURxbkV3amV3Q0Q0SDBwZVpBYWlLY1RxdlpJaVZ5UFJtZVdKNEN5d0s3Q2d6YmVVVHdUdUNDQWVQb0VvNUswLUZ1eTFrU2dqYTI0V3hV?oc=5",
+      "summary": "Chinese Fusion Reactor Breaks 23-Year-Old Record – It Can Hold Plasma Discharge For 19,835 Seconds IFLScience",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
       "title": "US deploys 160 NVIDIA GPUs and quantum links for nuclear fusion - Interesting Engineering",
       "date": "2026-12-14",
       "region": "North America",
@@ -40,16 +50,6 @@
       "source": "Interesting Engineering",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBTWU04djdnWHl6bmpTSU51cGJYa3BERXlLaGpqckZXMGdfZDVwWUVsNDQySks1YjZ6aVZZc2NKcy01TVhPRHlOZnczN1ZiNlFuc2poOE5Xc3pTakVONDlJbWFTeWE2aHktSml2YnlUbmhxWHF4Z193?oc=5",
       "summary": "US deploys 160 NVIDIA GPUs and quantum links for nuclear fusion Interesting Engineering",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
-      "title": "China’s fusion reactor sets world record for 19,835 seconds plasma run - Interesting Engineering",
-      "date": "2026-12-13",
-      "region": "Asia",
-      "tag": "Plasma",
-      "source": "Interesting Engineering",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZ3R4UkJiSDhwR3V5UlA1TktGQ2pTWmNNV2FVMDlHN1RQRTlOWkhWQkdiN3c1a0w1d3FNQ2t0eXh0NmMzRE53SVd4a3dwZ01aa2M0bzduSHIzR2htNlJuVGFwdDhpMGRzb09KZjhJMGtDcDN5MVc0aGhRY1U1VjNCSUxNZDBjTWM?oc=5",
-      "summary": "China’s fusion reactor sets world record for 19,835 seconds plasma run Interesting Engineering",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -193,6 +193,16 @@
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
+      "title": "Proxima Fusion completes first 3D radial plate for stellarator coil - Interesting Engineering",
+      "date": "2026-11-30",
+      "region": "Europe · Global",
+      "tag": "Plasma",
+      "source": "Interesting Engineering",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRWRrWmFYQUlQbDRmWFlhbkRhWlY3TkZYOC1SUlNCTGVBM3AtMUdHdXhzd0lqVnVIR3M2N283MWlFYUZVOFk2N3pDTlRXeFJJRk1fU2xoQmRkLXF6ZkF1VWxFRldyc2VtMkdQeTBxdlFLRHF0Yml3TVFXSHpTVW9Gamt5b3cxOVNxZ0E?oc=5",
+      "summary": "Proxima Fusion completes first 3D radial plate for stellarator coil Interesting Engineering",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
       "title": "16th ITER International School announced in India: \"Tokamaks as Fusion Reactors\" - ITER",
       "date": "2026-11-30",
       "region": "Asia",
@@ -200,6 +210,16 @@
       "source": "ITER",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQ3VhZ3NNYlFXamJBY0VIam5FcDgwRlVpVnhFTnZpb2Jfb3FaQ2RTMlZVUERaWXk1YktlRE94TXI1THdyZ0xpSmZ3M2ZvbmlkNk1uR09US1dEV2pWMlZ6MWhFckJ2c3ZocUtFWFRJb05ZMmk5QTlJc3FOLVpKYnFBV1J5czdaMUpSLTJ1YWN5b0RyZEliWHlOSTdRdVlkajBSUWZNSVB3?oc=5",
       "summary": "16th ITER International School announced in India: \"Tokamaks as Fusion Reactors\" ITER",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
+      "title": "1,400-tonne ITER module clears 5 cm gaps in tightest tokamak lift yet - Interesting Engineering",
+      "date": "2026-11-27",
+      "region": "Europe · Global",
+      "tag": "Plasma",
+      "source": "Interesting Engineering",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVDdrUFJLX21tZ0xTYWk0WnZ4X1E2Vms5LVFrSENSTVhQSkZZZnhHRE0yeWdrWWNnc0ozR0pQWU9SUXFDN1hMaGF2V3NFVlFDa0ZfUk1LM1R1dDFXcmxyV21hOEtWU1ZxM0ZwRGVIcHBWcmczTWxRZFdRcWRLTmFFQVN4RURqNmlHZkdjcFY3cXA4X3FzOEt3Qm9HdEo?oc=5",
+      "summary": "1,400-tonne ITER module clears 5 cm gaps in tightest tokamak lift yet Interesting Engineering",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
