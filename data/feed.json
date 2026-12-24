@@ -1,7 +1,17 @@
 {
-  "updated": "2026-12-24T10:27:38Z",
+  "updated": "2026-12-24T20:41:04Z",
   "source_note": "Automated aggregator; article titles and abstracts link to original publishers. Verify claims independently.",
   "news": [
+    {
+      "title": "France releases report on nuclear project financing, announces 10-year fusion strategy - American Nuclear Society -- ANS",
+      "date": "2026-12-24",
+      "region": "North America",
+      "tag": "Global news",
+      "source": "American Nuclear Society -- ANS",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNY01UOHFUcHJtdGtEcGI3cFVId0pNMDAxVmRQNE9LRENmSm5weENpa1JvRjlYQ2dmbzBNS0pIRkRnTURMNlpydGRVOUVnWGpxNktPbDh0ZlRoUmtzS0lnbS0wNG1KN2syaFJRMGdlbEp3RjlWcTltTVhuanp5SnBCZWwzNVJya1JkMlhkTE1xSHUwNHoxbThLQjc2NE1GYjVVLXpnX3M3c3FwSXk0c3hQYjNPOGFEWHZWNmtEZ2JBWGo?oc=5",
+      "summary": "France releases report on nuclear project financing, announces 10-year fusion strategy American Nuclear Society -- ANS",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
     {
       "title": "In transition: Commercializing fusion power - American Nuclear Society -- ANS",
       "date": "2026-12-23",
@@ -44,32 +54,12 @@
     },
     {
       "title": "Chinese Fusion Reactor Breaks 23-Year-Old Record – It Can Hold Plasma Discharge For 19,835 Seconds - IFLScience",
-      "date": "2026-12-14",
+      "date": "2026-12-12",
       "region": "Global",
       "tag": "Plasma",
       "source": "IFLScience",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWEkzOUI4RTN1MUVVQlY1enNZQmxCVnNUZzI3LUhLLU1nMFRHYTcya2F3eVJzdzVqdDlXSUJQWVJzQmpYeFo2Xy1NQmJfQWtIRzlqV1lkS21WSnRwRXpOa3k3VTNxQUVVZW4tb0NXcXZTUHlpSjFHUVprMURxbkV3amV3Q0Q0SDBwZVpBYWlLY1RxdlpJaVZ5UFJtZVdKNEN5d0s3Q2d6YmVVVHdUdUNDQWVQb0VvNUswLUZ1eTFrU2dqYTI0V3hV?oc=5",
       "summary": "Chinese Fusion Reactor Breaks 23-Year-Old Record – It Can Hold Plasma Discharge For 19,835 Seconds IFLScience",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
-      "title": "US deploys 160 NVIDIA GPUs and quantum links for nuclear fusion - Interesting Engineering",
-      "date": "2026-12-14",
-      "region": "North America",
-      "tag": "Global news",
-      "source": "Interesting Engineering",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBTWU04djdnWHl6bmpTSU51cGJYa3BERXlLaGpqckZXMGdfZDVwWUVsNDQySks1YjZ6aVZZc2NKcy01TVhPRHlOZnczN1ZiNlFuc2poOE5Xc3pTakVONDlJbWFTeWE2aHktSml2YnlUbmhxWHF4Z193?oc=5",
-      "summary": "US deploys 160 NVIDIA GPUs and quantum links for nuclear fusion Interesting Engineering",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
-      "title": "China’s fusion reactor sets world record for 19,835 seconds plasma run - Interesting Engineering",
-      "date": "2026-12-13",
-      "region": "Asia",
-      "tag": "Plasma",
-      "source": "Interesting Engineering",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZ3R4UkJiSDhwR3V5UlA1TktGQ2pTWmNNV2FVMDlHN1RQRTlOWkhWQkdiN3c1a0w1d3FNQ2t0eXh0NmMzRE53SVd4a3dwZ01aa2M0bzduSHIzR2htNlJuVGFwdDhpMGRzb09KZjhJMGtDcDN5MVc0aGhRY1U1VjNCSUxNZDBjTWM?oc=5",
-      "summary": "China’s fusion reactor sets world record for 19,835 seconds plasma run Interesting Engineering",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -200,16 +190,6 @@
       "source": "ITER",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQ3VhZ3NNYlFXamJBY0VIam5FcDgwRlVpVnhFTnZpb2Jfb3FaQ2RTMlZVUERaWXk1YktlRE94TXI1THdyZ0xpSmZ3M2ZvbmlkNk1uR09US1dEV2pWMlZ6MWhFckJ2c3ZocUtFWFRJb05ZMmk5QTlJc3FOLVpKYnFBV1J5czdaMUpSLTJ1YWN5b0RyZEliWHlOSTdRdVlkajBSUWZNSVB3?oc=5",
       "summary": "16th ITER International School announced in India: \"Tokamaks as Fusion Reactors\" ITER",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
-      "title": "1,400-tonne ITER module clears 5 cm gaps in tightest tokamak lift yet - Interesting Engineering",
-      "date": "2026-11-27",
-      "region": "Europe · Global",
-      "tag": "Plasma",
-      "source": "Interesting Engineering",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVDdrUFJLX21tZ0xTYWk0WnZ4X1E2Vms5LVFrSENSTVhQSkZZZnhHRE0yeWdrWWNnc0ozR0pQWU9SUXFDN1hMaGF2V3NFVlFDa0ZfUk1LM1R1dDFXcmxyV21hOEtWU1ZxM0ZwRGVIcHBWcmczTWxRZFdRcWRLTmFFQVN4RURqNmlHZkdjcFY3cXA4X3FzOEt3Qm9HdEo?oc=5",
-      "summary": "1,400-tonne ITER module clears 5 cm gaps in tightest tokamak lift yet Interesting Engineering",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
