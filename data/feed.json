@@ -1,7 +1,17 @@
 {
-  "updated": "2026-12-23T20:43:58Z",
+  "updated": "2026-12-24T10:27:38Z",
   "source_note": "Automated aggregator; article titles and abstracts link to original publishers. Verify claims independently.",
   "news": [
+    {
+      "title": "In transition: Commercializing fusion power - American Nuclear Society -- ANS",
+      "date": "2026-12-23",
+      "region": "North America",
+      "tag": "Global news",
+      "source": "American Nuclear Society -- ANS",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxON3dTY0VMN3NiVW9laWFWNTFMX3RqQkIxR3RCYTFLTGNqTUFUQ1VUdW9MdER3NExTS01MWlpDRHF5QzdBLWt1M0NpWE9UNms2NkVabjFDUVR6WWFCaksybF9Oc3RyZUNMYTJEaVc0RG95MjVmNndmT2RvSTZ6UjVPa1R0YVR2TVdK?oc=5",
+      "summary": "In transition: Commercializing fusion power American Nuclear Society -- ANS",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
     {
       "title": "ITER vacuum vessel exempted from fission-based regulation - American Nuclear Society -- ANS",
       "date": "2026-12-23",
@@ -13,6 +23,16 @@
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
+      "title": "A Novel Path to Self-Heating Plasma for Fusion Ignition - Department of Energy (.gov)",
+      "date": "2026-12-21",
+      "region": "Global",
+      "tag": "Plasma",
+      "source": "Department of Energy (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUWNqZHlWVXhHUVdTZzRWekU4Q1dJaHRzMTdqZV9NNmx2Y1B3b2JpSjVvSlhHcGNfSDNrNGZBSGJCWUZ6Q3pvQm5sQkZCQlZuZ1lYQzQ4cWo1aVpwRFEwamE2ckMyLTJWT2JIeDByNFJrYTFwdWdWb1Q4NmZ0aklWdGxaS2ZXcl9udGpmVVp3MFFiMmc4?oc=5",
+      "summary": "A Novel Path to Self-Heating Plasma for Fusion Ignition Department of Energy (.gov)",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
       "title": "Nuclear fusion record smashed as Chinese company sustains superhot plasma for 5.5 hours - Live Science",
       "date": "2026-12-17",
       "region": "Global",
@@ -20,16 +40,6 @@
       "source": "Live Science",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNV19kekhhaGVxMzE2b0Z1cmNXXzJpa3FmWXo0eWpsWTZxWERFb2YzemtuaTNzWldzaHJ5MjBJNTVoNjV5ZkxJbE5ITkRHNXJKd1ZHMFM1R0tidFRLSzlSWFNNcTlJZDEzbEZ1TnpGRS1pLWJwV1pSOTA3V3N0aURBRm5MQUZmS3E1ZEdGdDBFQ25ZTW1TS2ZFY0dCSTNTTTdxcW8tMG80bGFiMzF4TUhQcEk1LW1FTnczYXpDV2J4QVIyQ2Q4bk54TklwaE9MQWNvQXVVM0hNRExoc28?oc=5",
       "summary": "Nuclear fusion record smashed as Chinese company sustains superhot plasma for 5.5 hours Live Science",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
-      "title": "Japan Passes Fusion Energy Promotion Act - Fusion Industry Association",
-      "date": "2026-12-15",
-      "region": "Asia",
-      "tag": "Global news",
-      "source": "Fusion Industry Association",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOLVpmVnd3QjJ6WXBWS1ZjejRvaGhydjlXNUIwNUZhV19MeEVGeWlrcTJhYkNQWndxZG9ObUxOeXdGTUJqaTV3dnlFX1k1WDRhZ3VtUU14ak4xQVdpLVd5dEZxVFZvQ2ZsMjZTaFItTkhsMFR1UVRQcXFva3RhRnNPQzZ0bjd4a1B6aThR?oc=5",
-      "summary": "Japan Passes Fusion Energy Promotion Act Fusion Industry Association",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -53,13 +63,13 @@
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
-      "title": "A Novel Path to Self-Heating Plasma for Fusion Ignition - Department of Energy (.gov)",
-      "date": "2026-12-11",
-      "region": "Global",
+      "title": "China’s fusion reactor sets world record for 19,835 seconds plasma run - Interesting Engineering",
+      "date": "2026-12-13",
+      "region": "Asia",
       "tag": "Plasma",
-      "source": "Department of Energy (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUWNqZHlWVXhHUVdTZzRWekU4Q1dJaHRzMTdqZV9NNmx2Y1B3b2JpSjVvSlhHcGNfSDNrNGZBSGJCWUZ6Q3pvQm5sQkZCQlZuZ1lYQzQ4cWo1aVpwRFEwamE2ckMyLTJWT2JIeDByNFJrYTFwdWdWb1Q4NmZ0aklWdGxaS2ZXcl9udGpmVVp3MFFiMmc4?oc=5",
-      "summary": "A Novel Path to Self-Heating Plasma for Fusion Ignition Department of Energy (.gov)",
+      "source": "Interesting Engineering",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZ3R4UkJiSDhwR3V5UlA1TktGQ2pTWmNNV2FVMDlHN1RQRTlOWkhWQkdiN3c1a0w1d3FNQ2t0eXh0NmMzRE53SVd4a3dwZ01aa2M0bzduSHIzR2htNlJuVGFwdDhpMGRzb09KZjhJMGtDcDN5MVc0aGhRY1U1VjNCSUxNZDBjTWM?oc=5",
+      "summary": "China’s fusion reactor sets world record for 19,835 seconds plasma run Interesting Engineering",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -103,16 +113,6 @@
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
-      "title": "China’s HH70 fusion reactor claims record 11,339-second plasma run - Interesting Engineering",
-      "date": "2026-12-08",
-      "region": "Asia",
-      "tag": "Plasma",
-      "source": "Interesting Engineering",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaWpzSkE0U0loYlRtbjhhaDlRUzVBYjRnS1NjZE1tc1ZLMkRvRTlkQWRmc3FDZVZuMUZ4eEtzZVR0a0g4UjhjejNxYTBXamV0Z29oeUVVNVA3Ykg2NXB5LXFJMnF5dlRkRmMwTm5WVmVFNEcyWlFRaFRNS1BwMW1HLXpscFZGdDhvNVM3Zzdn?oc=5",
-      "summary": "China’s HH70 fusion reactor claims record 11,339-second plasma run Interesting Engineering",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
       "title": "16th ITER International School concludes in India - ITER",
       "date": "2026-12-07",
       "region": "Asia",
@@ -140,16 +140,6 @@
       "source": "Science Daily",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1BZHBmNVp4VmtCS01ZUTlTNlF2WEJIOTYzYnNYUHY5SW9BNGFramE1NkV6c1VGdzFGNnEtZXR5aHJQU2NKaTdkRVlNcm5jRVBscFBFdVE4OHJET0Q0Rmc3aDJXbjRfZHRrN3ZJTDd5SQ?oc=5",
       "summary": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth Science Daily",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
-      "title": "Solid-state laser firing 10 times a second could power US fusion plant - Interesting Engineering",
-      "date": "2026-12-04",
-      "region": "North America",
-      "tag": "Global news",
-      "source": "Interesting Engineering",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcTBCRXBJX195V2gwT0hVU1g1aFNHaUNvWV9OWVJQOEFRY0k1UlMyRW8zTF9LSHBQZFhOUVA1TXZSaGJKbFR1U25Tc2dadmFzRmtocGFSc2FqWlNOTm9PemN3ZzN2ZFlDWXlESmF3UUtXWGgwNzB3XzFVY3hpSUlVWDBn?oc=5",
-      "summary": "Solid-state laser firing 10 times a second could power US fusion plant Interesting Engineering",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
