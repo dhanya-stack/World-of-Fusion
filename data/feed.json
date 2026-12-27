@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T10:22:16Z",
+  "updated": "2026-12-27T19:50:05Z",
   "source_note": "Automated aggregator; article titles and abstracts link to original publishers. Verify claims independently.",
   "news": [
     {
@@ -23,6 +23,16 @@
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
+      "title": "Chinese Fusion Reactor Breaks 23-Year-Old Record – It Can Hold Plasma Discharge For 19,835 Seconds - IFLScience",
+      "date": "2026-12-18",
+      "region": "Global",
+      "tag": "Plasma",
+      "source": "IFLScience",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWEkzOUI4RTN1MUVVQlY1enNZQmxCVnNUZzI3LUhLLU1nMFRHYTcya2F3eVJzdzVqdDlXSUJQWVJzQmpYeFo2Xy1NQmJfQWtIRzlqV1lkS21WSnRwRXpOa3k3VTNxQUVVZW4tb0NXcXZTUHlpSjFHUVprMURxbkV3amV3Q0Q0SDBwZVpBYWlLY1RxdlpJaVZ5UFJtZVdKNEN5d0s3Q2d6YmVVVHdUdUNDQWVQb0VvNUswLUZ1eTFrU2dqYTI0V3hV?oc=5",
+      "summary": "Chinese Fusion Reactor Breaks 23-Year-Old Record – It Can Hold Plasma Discharge For 19,835 Seconds IFLScience",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
       "title": "Nuclear fusion record smashed as Chinese company sustains superhot plasma for 5.5 hours - Live Science",
       "date": "2026-12-17",
       "region": "Global",
@@ -40,16 +50,6 @@
       "source": "Phys.org",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRERVUEItdzFwUDMtcDJlWEdNelI0ZXZVLTB1bXpUQWFta2hFWlN3RDlRWjB4RGlEbEowNDh3bFZuQmh4VWphWnNZZzRaQ0lwQUdhVjNfc1FTRWNUZzc5SzJfTDhMOG05M2RrUUtIVG1aS3o5bThtMmhDOWhPaHhyZFBaMW4?oc=5",
       "summary": "Frontier supercomputer shines new light on the secret to self-heating fusion plasma Phys.org",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
-      "title": "Chinese Fusion Reactor Breaks 23-Year-Old Record – It Can Hold Plasma Discharge For 19,835 Seconds - IFLScience",
-      "date": "2026-12-13",
-      "region": "Global",
-      "tag": "Plasma",
-      "source": "IFLScience",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWEkzOUI4RTN1MUVVQlY1enNZQmxCVnNUZzI3LUhLLU1nMFRHYTcya2F3eVJzdzVqdDlXSUJQWVJzQmpYeFo2Xy1NQmJfQWtIRzlqV1lkS21WSnRwRXpOa3k3VTNxQUVVZW4tb0NXcXZTUHlpSjFHUVprMURxbkV3amV3Q0Q0SDBwZVpBYWlLY1RxdlpJaVZ5UFJtZVdKNEN5d0s3Q2d6YmVVVHdUdUNDQWVQb0VvNUswLUZ1eTFrU2dqYTI0V3hV?oc=5",
-      "summary": "Chinese Fusion Reactor Breaks 23-Year-Old Record – It Can Hold Plasma Discharge For 19,835 Seconds IFLScience",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
