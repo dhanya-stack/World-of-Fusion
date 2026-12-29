@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T00:12:41Z",
+  "updated": "2026-12-29T11:05:40Z",
   "source_note": "Automated aggregator; article titles and abstracts link to original publishers. Verify claims independently.",
   "news": [
     {
@@ -90,16 +90,6 @@
       "source": "Science Daily",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1BZHBmNVp4VmtCS01ZUTlTNlF2WEJIOTYzYnNYUHY5SW9BNGFramE1NkV6c1VGdzFGNnEtZXR5aHJQU2NKaTdkRVlNcm5jRVBscFBFdVE4OHJET0Q0Rmc3aDJXbjRfZHRrN3ZJTDd5SQ?oc=5",
       "summary": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth Science Daily",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
-      "title": "EU launches fusion energy strategy - World Nuclear News",
-      "date": "2026-12-04",
-      "region": "Global",
-      "tag": "Global news",
-      "source": "World Nuclear News",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWmpnakFMeGlMazYxTzBIbnQ2VElEanFzaTRJM01EdzB6YkYxdkVubUpCLTJ2V2Jwa1VmSEpUXzlxNXJ0ZHUyTnJhaEs3ejdKSHhRYW8wQ3RHMUV0VzE0UEtrcDdISG9vRmVBVTNQQU9MQmx4azlfTFJlVFJHSGJZcXpJR18?oc=5",
-      "summary": "EU launches fusion energy strategy World Nuclear News",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -194,6 +184,36 @@
     }
   ],
   "papers": [
+    {
+      "title": "Detailed Design of a Runaway Electron Flux Probe for Measuring Runaway-Electron Parameters in Tokamaks",
+      "date": "2026-12-28",
+      "field": "Diagnostics",
+      "level": "Preprint · check review status",
+      "url": "http://arxiv.org/abs/2612.44387v1",
+      "authors": "Soumitra Banerjee, Santosh P. Pandya, Bhargav Soni et al.",
+      "summary": "Direct detection of Runaway Electrons in tokamaks remains challenging due to their extremely high energies and the associated intense heat loads. These energetic electrons can significantly degrade plasma performance, cause severe…",
+      "question": "What is new, what evidence is shown, and what are the limitations?"
+    },
+    {
+      "title": "Interpretation and practical resolution of numerical problem in MHD linear response analyses of tokamak plasmas using RESTOK code",
+      "date": "2026-12-28",
+      "field": "Simulation",
+      "level": "Preprint · check review status",
+      "url": "http://arxiv.org/abs/2612.44345v1",
+      "authors": "M. Furukawa, N. Aiba",
+      "summary": "A numerical code RESTOK (RESponse and STability of TOKamak plasmas) has been developed for computing ideal and resistive magnetohydrodynamics (MHD) linear stability and linear response of tokamak plasmas. The formulation and numer…",
+      "question": "What is new, what evidence is shown, and what are the limitations?"
+    },
+    {
+      "title": "Influence of wall geometry on vertical displacement events",
+      "date": "2026-12-26",
+      "field": "Simulation",
+      "level": "Preprint · check review status",
+      "url": "http://arxiv.org/abs/2612.43009v1",
+      "authors": "Jianliang Zheng, Ping Zhu, Haolong Li",
+      "summary": "Vertical displacement events (VDEs) can generate significant halo currents and electromagnetic loads on tokamak structures. We investigate the influence of resistive-wall geometry on free-drift VDEs using nonlinear resistive-MHD s…",
+      "question": "What is new, what evidence is shown, and what are the limitations?"
+    },
     {
       "title": "One quantum contact law unifies lattice and plasma fusion",
       "date": "2026-12-24",
@@ -382,36 +402,6 @@
       "url": "http://arxiv.org/abs/2612.28015v1",
       "authors": "Li Hengyu",
       "summary": "The Quasisymmetry Rigidity Theorem excludes noncircular magnetic axes in a class of toroidal equilibria with exact strong quasisymmetry. We study the quantitative design problem that arises when a noncircular axis is prescribed an…",
-      "question": "What is new, what evidence is shown, and what are the limitations?"
-    },
-    {
-      "title": "A proton spectrometer for high-repetition-rate inertial fusion energy experiments",
-      "date": "2026-12-16",
-      "field": "Simulation",
-      "level": "Preprint · check review status",
-      "url": "http://arxiv.org/abs/2612.27550v1",
-      "authors": "S. B. Reeve, X. Vaisseau, N. R. Schwartz et al.",
-      "summary": "A conceptual design of an active proton spectrometer intended for high-repetition-rate inertial fusion energy experiments is presented. The design builds on the Wedge Range Filter spectrometer by replacing the passive CR-39 detect…",
-      "question": "What is new, what evidence is shown, and what are the limitations?"
-    },
-    {
-      "title": "Quasisymmetry Rigidity Theorem: From strong quasisymmetry to axisymmetry in toroidal magnetohydrostatic equilibria",
-      "date": "2026-12-16",
-      "field": "Stellarator",
-      "level": "Preprint · check review status",
-      "url": "http://arxiv.org/abs/2612.27180v1",
-      "authors": "Li Hengyu, The University of Tokyo",
-      "summary": "In its geometric form, the Garren-Boozer conjecture asks whether exact quasisymmetry forces a toroidal plasma equilibrium to be axisymmetric. We prove this implication for strong quasisymmetry in smooth magnetohydrostatic equilibr…",
-      "question": "What is new, what evidence is shown, and what are the limitations?"
-    },
-    {
-      "title": "Low-collisionality radial neoclassical transport in piecewise omnigenous stellarators",
-      "date": "2026-12-16",
-      "field": "Stellarator",
-      "level": "Preprint · check review status",
-      "url": "http://arxiv.org/abs/2612.26303v1",
-      "authors": "Ivan Calvo, Jose Luis Velasco, Felix I. Parra",
-      "summary": "The recent concept of piecewise omnigenity has broadened the space of known stellarator magnetic fields with optimized radial neoclassical transport, i.e. the space of fields that do not lead to a $1/ν$ regime in the low-collision…",
       "question": "What is new, what evidence is shown, and what are the limitations?"
     }
   ]
