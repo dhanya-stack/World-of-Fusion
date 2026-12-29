@@ -1,17 +1,7 @@
 {
-  "updated": "2026-12-28T11:37:55Z",
+  "updated": "2026-12-29T00:12:41Z",
   "source_note": "Automated aggregator; article titles and abstracts link to original publishers. Verify claims independently.",
   "news": [
-    {
-      "title": "In transition: Commercializing fusion power - American Nuclear Society -- ANS",
-      "date": "2026-12-23",
-      "region": "North America",
-      "tag": "Global news",
-      "source": "American Nuclear Society -- ANS",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxON3dTY0VMN3NiVW9laWFWNTFMX3RqQkIxR3RCYTFLTGNqTUFUQ1VUdW9MdER3NExTS01MWlpDRHF5QzdBLWt1M0NpWE9UNms2NkVabjFDUVR6WWFCaksybF9Oc3RyZUNMYTJEaVc0RG95MjVmNndmT2RvSTZ6UjVPa1R0YVR2TVdK?oc=5",
-      "summary": "In transition: Commercializing fusion power American Nuclear Society -- ANS",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
     {
       "title": "A Novel Path to Self-Heating Plasma for Fusion Ignition - Department of Energy (.gov)",
       "date": "2026-12-21",
@@ -73,16 +63,6 @@
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
-      "title": "Realta Fusion reaches 41 million°F in experiment, advances fusion research - Interesting Engineering",
-      "date": "2026-12-09",
-      "region": "Global",
-      "tag": "Global news",
-      "source": "Interesting Engineering",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBVRTg2cDJMeWdoNjJ6V0hqNXZ0TkJuenZLSmlueF9DXzJwaC1saHBUNWxSM19BUWpoQ0NvWm9sZ1VoRGhFTmItRUZwaktVb0N1cW00aXpra20zWVdrNXBwWTdsbzh5M2sydzNIOFJSTFBXMGt4Wl8yOGpMYw?oc=5",
-      "summary": "Realta Fusion reaches 41 million°F in experiment, advances fusion research Interesting Engineering",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
       "title": "16th ITER International School concludes in India - ITER",
       "date": "2026-12-07",
       "region": "Asia",
@@ -110,6 +90,16 @@
       "source": "Science Daily",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1BZHBmNVp4VmtCS01ZUTlTNlF2WEJIOTYzYnNYUHY5SW9BNGFramE1NkV6c1VGdzFGNnEtZXR5aHJQU2NKaTdkRVlNcm5jRVBscFBFdVE4OHJET0Q0Rmc3aDJXbjRfZHRrN3ZJTDd5SQ?oc=5",
       "summary": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth Science Daily",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
+      "title": "EU launches fusion energy strategy - World Nuclear News",
+      "date": "2026-12-04",
+      "region": "Global",
+      "tag": "Global news",
+      "source": "World Nuclear News",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWmpnakFMeGlMazYxTzBIbnQ2VElEanFzaTRJM01EdzB6YkYxdkVubUpCLTJ2V2Jwa1VmSEpUXzlxNXJ0ZHUyTnJhaEs3ejdKSHhRYW8wQ3RHMUV0VzE0UEtrcDdISG9vRmVBVTNQQU9MQmx4azlfTFJlVFJHSGJZcXpJR18?oc=5",
+      "summary": "EU launches fusion energy strategy World Nuclear News",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
