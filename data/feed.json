@@ -1,17 +1,7 @@
 {
-  "updated": "2026-12-29T11:05:40Z",
+  "updated": "2026-12-29T21:51:03Z",
   "source_note": "Automated aggregator; article titles and abstracts link to original publishers. Verify claims independently.",
   "news": [
-    {
-      "title": "A Novel Path to Self-Heating Plasma for Fusion Ignition - Department of Energy (.gov)",
-      "date": "2026-12-21",
-      "region": "Global",
-      "tag": "Plasma",
-      "source": "Department of Energy (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUWNqZHlWVXhHUVdTZzRWekU4Q1dJaHRzMTdqZV9NNmx2Y1B3b2JpSjVvSlhHcGNfSDNrNGZBSGJCWUZ6Q3pvQm5sQkZCQlZuZ1lYQzQ4cWo1aVpwRFEwamE2ckMyLTJWT2JIeDByNFJrYTFwdWdWb1Q4NmZ0aklWdGxaS2ZXcl9udGpmVVp3MFFiMmc4?oc=5",
-      "summary": "A Novel Path to Self-Heating Plasma for Fusion Ignition Department of Energy (.gov)",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
     {
       "title": "Chinese Fusion Reactor Breaks 23-Year-Old Record – It Can Hold Plasma Discharge For 19,835 Seconds - IFLScience",
       "date": "2026-12-18",
@@ -33,13 +23,13 @@
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
-      "title": "Frontier supercomputer shines new light on the secret to self-heating fusion plasma - Phys.org",
-      "date": "2026-12-16",
-      "region": "Global",
-      "tag": "Plasma",
-      "source": "Phys.org",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRERVUEItdzFwUDMtcDJlWEdNelI0ZXZVLTB1bXpUQWFta2hFWlN3RDlRWjB4RGlEbEowNDh3bFZuQmh4VWphWnNZZzRaQ0lwQUdhVjNfc1FTRWNUZzc5SzJfTDhMOG05M2RrUUtIVG1aS3o5bThtMmhDOWhPaHhyZFBaMW4?oc=5",
-      "summary": "Frontier supercomputer shines new light on the secret to self-heating fusion plasma Phys.org",
+      "title": "US deploys 160 NVIDIA GPUs and quantum links for nuclear fusion - Interesting Engineering",
+      "date": "2026-12-14",
+      "region": "North America",
+      "tag": "Global news",
+      "source": "Interesting Engineering",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBTWU04djdnWHl6bmpTSU51cGJYa3BERXlLaGpqckZXMGdfZDVwWUVsNDQySks1YjZ6aVZZc2NKcy01TVhPRHlOZnczN1ZiNlFuc2poOE5Xc3pTakVONDlJbWFTeWE2aHktSml2YnlUbmhxWHF4Z193?oc=5",
+      "summary": "US deploys 160 NVIDIA GPUs and quantum links for nuclear fusion Interesting Engineering",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -100,16 +90,6 @@
       "source": "EU Science Hub",
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTWFSOWVVX3BGRTVsVEoySTNuOGZUOGFDRXVBaWp5QklQLTRTTkNjQk1zZ1NRODhuVzhiUzZKbTlCUEdFRjEycEMwc2U0VnF5OU16QmhFMjBnZzNqcHlfVldXTVNxMDVyR09ZME44VjQ4bzd6VHhsNW9PVmsxY0ZETnZ2SFN3eWMxdFppVURHUXFsTmhScE16WWpHZTczRFU2cVRiVS1WbTRvTjVSMEN2QlJkVXZCV3JxTDVFLU9LeGpzS0RPU19hM3ZrWGc1N2VuYURxOWtTTXdSTXVkZGw3cEJkdmNYSGtZ?oc=5",
       "summary": "Fusion energy: EU leads research, China drives innovation, the US tops investments EU Science Hub",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
-      "title": "Record-breaking 6-tesla US magnet could unlock next-gen fusion reactors, colliders - Interesting Engineering",
-      "date": "2026-12-03",
-      "region": "North America",
-      "tag": "Magnets",
-      "source": "Interesting Engineering",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcGpBMWNTSFFMMFNFYmJ1Wk9VekxDZG02T0lHcVIxaHhsY2ZLZXltMl8xdUp2SUZWS19TT3VlOWdZQXFNbGxoUG42ejJxMUZUZ2JUYUlLdUJ5OWswWnNGRnFIbEhrcUdtNHpPLXdybjNZd01GUzFreW9yMnhuUkFub1ZzWU5Jdw?oc=5",
-      "summary": "Record-breaking 6-tesla US magnet could unlock next-gen fusion reactors, colliders Interesting Engineering",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
