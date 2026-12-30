@@ -1,7 +1,27 @@
 {
-  "updated": "2026-12-30T10:49:31Z",
+  "updated": "2026-12-30T21:26:25Z",
   "source_note": "Automated aggregator; article titles and abstracts link to original publishers. Verify claims independently.",
   "news": [
+    {
+      "title": "Chinese firm achieves First Plasma on Nova-1 nuclear fusion prototype - Interesting Engineering",
+      "date": "2026-12-30",
+      "region": "Global",
+      "tag": "Plasma",
+      "source": "Interesting Engineering",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5IcGtrUWxDc2tQcmJoNWpQbXNMNTNrVEl2RzlOWkhnUlB2eF9xaEVDNmo5NExkNE83aWRLSlNHdDNyOFEtUjVIcVBxcDk4MGpnRW9uWEc3bW5tbWphM1I1R3EtOWU2cGRJa0s1c3V6LXdhSm9icVkxYlVB?oc=5",
+      "summary": "Chinese firm achieves First Plasma on Nova-1 nuclear fusion prototype Interesting Engineering",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
+      "title": "China’s 49,600-pound SWORD plasma device boosts particle flux 10× for fusion reactor testing - Interesting Engineering",
+      "date": "2026-12-30",
+      "region": "Asia",
+      "tag": "Plasma",
+      "source": "Interesting Engineering",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQWRsc0syT3F4MGNxLU1QNW5ObFV5eDc1aUp2eXdvdlZZaU5HX05wU1M4bFlZdERfOTRhaVB1MVhSajFLX1RfbmlWMTNqem9DQUdLeW9kU2NOekpmbzJpUzk0bG5YclloMmF4QlVjbXl0eXg5Smc3cnhnXzBGRU9oUEZxcmdzRUNPOGxJ?oc=5",
+      "summary": "China’s 49,600-pound SWORD plasma device boosts particle flux 10× for fusion reactor testing Interesting Engineering",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
     {
       "title": "A Novel Path to Self-Heating Plasma for Fusion Ignition - Department of Energy (.gov)",
       "date": "2026-12-21",
@@ -20,6 +40,16 @@
       "source": "IFLScience",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWEkzOUI4RTN1MUVVQlY1enNZQmxCVnNUZzI3LUhLLU1nMFRHYTcya2F3eVJzdzVqdDlXSUJQWVJzQmpYeFo2Xy1NQmJfQWtIRzlqV1lkS21WSnRwRXpOa3k3VTNxQUVVZW4tb0NXcXZTUHlpSjFHUVprMURxbkV3amV3Q0Q0SDBwZVpBYWlLY1RxdlpJaVZ5UFJtZVdKNEN5d0s3Q2d6YmVVVHdUdUNDQWVQb0VvNUswLUZ1eTFrU2dqYTI0V3hV?oc=5",
       "summary": "Chinese Fusion Reactor Breaks 23-Year-Old Record – It Can Hold Plasma Discharge For 19,835 Seconds IFLScience",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
+      "title": "Lattice-structured neutron management for compact D+D fusion sources: material-conditioned source terms, - Nature",
+      "date": "2026-12-18",
+      "region": "Global",
+      "tag": "Materials",
+      "source": "Nature",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE41UXBnTG1FX1pXUWxuQ2pSS191bnB4Q29nanJPck12SVQwYklpS3dPNmRFY21ELVJESUxvVWpRQi0xZFV4TXhDSjhyckg2c3Bkb2hxWVFxU3FYV0xScHdZ?oc=5",
+      "summary": "Lattice-structured neutron management for compact D+D fusion sources: material-conditioned source terms, Nature",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -60,6 +90,16 @@
       "source": "Interesting Engineering",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBTWU04djdnWHl6bmpTSU51cGJYa3BERXlLaGpqckZXMGdfZDVwWUVsNDQySks1YjZ6aVZZc2NKcy01TVhPRHlOZnczN1ZiNlFuc2poOE5Xc3pTakVONDlJbWFTeWE2aHktSml2YnlUbmhxWHF4Z193?oc=5",
       "summary": "US deploys 160 NVIDIA GPUs and quantum links for nuclear fusion Interesting Engineering",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
+      "title": "China’s fusion reactor sets world record for 19,835 seconds plasma run - Interesting Engineering",
+      "date": "2026-12-13",
+      "region": "Asia",
+      "tag": "Plasma",
+      "source": "Interesting Engineering",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZ3R4UkJiSDhwR3V5UlA1TktGQ2pTWmNNV2FVMDlHN1RQRTlOWkhWQkdiN3c1a0w1d3FNQ2t0eXh0NmMzRE53SVd4a3dwZ01aa2M0bzduSHIzR2htNlJuVGFwdDhpMGRzb09KZjhJMGtDcDN5MVc0aGhRY1U1VjNCSUxNZDBjTWM?oc=5",
+      "summary": "China’s fusion reactor sets world record for 19,835 seconds plasma run Interesting Engineering",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
