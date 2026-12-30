@@ -1,7 +1,17 @@
 {
-  "updated": "2026-12-29T21:51:03Z",
+  "updated": "2026-12-30T10:49:31Z",
   "source_note": "Automated aggregator; article titles and abstracts link to original publishers. Verify claims independently.",
   "news": [
+    {
+      "title": "A Novel Path to Self-Heating Plasma for Fusion Ignition - Department of Energy (.gov)",
+      "date": "2026-12-21",
+      "region": "Global",
+      "tag": "Plasma",
+      "source": "Department of Energy (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUWNqZHlWVXhHUVdTZzRWekU4Q1dJaHRzMTdqZV9NNmx2Y1B3b2JpSjVvSlhHcGNfSDNrNGZBSGJCWUZ6Q3pvQm5sQkZCQlZuZ1lYQzQ4cWo1aVpwRFEwamE2ckMyLTJWT2JIeDByNFJrYTFwdWdWb1Q4NmZ0aklWdGxaS2ZXcl9udGpmVVp3MFFiMmc4?oc=5",
+      "summary": "A Novel Path to Self-Heating Plasma for Fusion Ignition Department of Energy (.gov)",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
     {
       "title": "Chinese Fusion Reactor Breaks 23-Year-Old Record – It Can Hold Plasma Discharge For 19,835 Seconds - IFLScience",
       "date": "2026-12-18",
@@ -20,6 +30,26 @@
       "source": "Live Science",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNV19kekhhaGVxMzE2b0Z1cmNXXzJpa3FmWXo0eWpsWTZxWERFb2YzemtuaTNzWldzaHJ5MjBJNTVoNjV5ZkxJbE5ITkRHNXJKd1ZHMFM1R0tidFRLSzlSWFNNcTlJZDEzbEZ1TnpGRS1pLWJwV1pSOTA3V3N0aURBRm5MQUZmS3E1ZEdGdDBFQ25ZTW1TS2ZFY0dCSTNTTTdxcW8tMG80bGFiMzF4TUhQcEk1LW1FTnczYXpDV2J4QVIyQ2Q4bk54TklwaE9MQWNvQXVVM0hNRExoc28?oc=5",
       "summary": "Nuclear fusion record smashed as Chinese company sustains superhot plasma for 5.5 hours Live Science",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
+      "title": "Frontier supercomputer shines new light on the secret to self-heating fusion plasma - Phys.org",
+      "date": "2026-12-16",
+      "region": "Global",
+      "tag": "Plasma",
+      "source": "Phys.org",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRERVUEItdzFwUDMtcDJlWEdNelI0ZXZVLTB1bXpUQWFta2hFWlN3RDlRWjB4RGlEbEowNDh3bFZuQmh4VWphWnNZZzRaQ0lwQUdhVjNfc1FTRWNUZzc5SzJfTDhMOG05M2RrUUtIVG1aS3o5bThtMmhDOWhPaHhyZFBaMW4?oc=5",
+      "summary": "Frontier supercomputer shines new light on the secret to self-heating fusion plasma Phys.org",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
+      "title": "Japan Passes Fusion Energy Promotion Act - Fusion Industry Association",
+      "date": "2026-12-15",
+      "region": "Asia",
+      "tag": "Global news",
+      "source": "Fusion Industry Association",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOLVpmVnd3QjJ6WXBWS1ZjejRvaGhydjlXNUIwNUZhV19MeEVGeWlrcTJhYkNQWndxZG9ObUxOeXdGTUJqaTV3dnlFX1k1WDRhZ3VtUU14ak4xQVdpLVd5dEZxVFZvQ2ZsMjZTaFItTkhsMFR1UVRQcXFva3RhRnNPQzZ0bjd4a1B6aThR?oc=5",
+      "summary": "Japan Passes Fusion Energy Promotion Act Fusion Industry Association",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -93,6 +123,16 @@
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
+      "title": "Record-breaking 6-tesla US magnet could unlock next-gen fusion reactors, colliders - Interesting Engineering",
+      "date": "2026-12-03",
+      "region": "North America",
+      "tag": "Magnets",
+      "source": "Interesting Engineering",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcGpBMWNTSFFMMFNFYmJ1Wk9VekxDZG02T0lHcVIxaHhsY2ZLZXltMl8xdUp2SUZWS19TT3VlOWdZQXFNbGxoUG42ejJxMUZUZ2JUYUlLdUJ5OWswWnNGRnFIbEhrcUdtNHpPLXdybjNZd01GUzFreW9yMnhuUkFub1ZzWU5Jdw?oc=5",
+      "summary": "Record-breaking 6-tesla US magnet could unlock next-gen fusion reactors, colliders Interesting Engineering",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
       "title": "FIA Welcomes First-Ever EU Fusion Strategy: Time To Build Europe's Next Clean Energy Industry - Fusion Industry Association",
       "date": "2026-12-02",
       "region": "Europe · Global",
@@ -100,26 +140,6 @@
       "source": "Fusion Industry Association",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQ0F4eFdnWTRDcmM2TUhDblRUeFRRdTJGVXQ2bVNrZVdrOHRrUlVkR0dfSWZTMVYtVUZNUnY2b3pRWWROSFhuMjEtUlQ0V01Kb3d2S2toRmdNdkVEWVJ5Q0hBSXdCTnpSaG1MNzFRZ01nczVfeFZiNEJCZ21XcTFaa3BYakNnZEJYdk9JazhCMnZiOGpHVXRMY1p3cmRmWE11TC0ySG9MVm5oNkVMUElINFgzM3FPU3VxRm9kQU9JNEVQMENFTmNreDF3THlzRHc?oc=5",
       "summary": "FIA Welcomes First-Ever EU Fusion Strategy: Time To Build Europe's Next Clean Energy Industry Fusion Industry Association",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
-      "title": "40-year-old nuclear fusion reactor code on trapping hot plasma solved - Interesting Engineering",
-      "date": "2026-11-30",
-      "region": "Global",
-      "tag": "Plasma",
-      "source": "Interesting Engineering",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYm5VNk1femVQOENnUFZnQmxpR1I0TXdvRE9uM3NjSHVWVDdLTVAzRHZUeE9CdUd2U3JtNmd4THFaOHlaREJ5QXlGQXpiRmliTjFkMkxCNElPamN1b21pRmg0a0NuellBaUpVTEoySHBOdV9TS2hUTkhUaDZBSzVvNVF6ZlRDa25EQWkzUS1Gaw?oc=5",
-      "summary": "40-year-old nuclear fusion reactor code on trapping hot plasma solved Interesting Engineering",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
-      "title": "Proxima Fusion completes first 3D radial plate for stellarator coil - Interesting Engineering",
-      "date": "2026-11-30",
-      "region": "Europe · Global",
-      "tag": "Plasma",
-      "source": "Interesting Engineering",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRWRrWmFYQUlQbDRmWFlhbkRhWlY3TkZYOC1SUlNCTGVBM3AtMUdHdXhzd0lqVnVIR3M2N283MWlFYUZVOFk2N3pDTlRXeFJJRk1fU2xoQmRkLXF6ZkF1VWxFRldyc2VtMkdQeTBxdlFLRHF0Yml3TVFXSHpTVW9Gamt5b3cxOVNxZ0E?oc=5",
-      "summary": "Proxima Fusion completes first 3D radial plate for stellarator coil Interesting Engineering",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -164,6 +184,26 @@
     }
   ],
   "papers": [
+    {
+      "title": "A roadmap for laser-plasma acceleration of spin-polarized protons and electrons",
+      "date": "2026-12-29",
+      "field": "Plasma physics",
+      "level": "Preprint · check review status",
+      "url": "http://arxiv.org/abs/2612.47096v1",
+      "authors": "Lars Reichwein, Liangliang Ji, Alexander Pukhov et al.",
+      "summary": "High-energy, spin-polarized particle beams are relevant for many physics applications, ranging from nuclear physics to polarized fusion. Laser-plasma based accelerators provide significantly higher gradients than rf-based accelera…",
+      "question": "What is new, what evidence is shown, and what are the limitations?"
+    },
+    {
+      "title": "Geometry-based model for thresholds, growth rates, and heat flux of localized ITG modes in tokamaks",
+      "date": "2026-12-28",
+      "field": "Stellarator",
+      "level": "Preprint · check review status",
+      "url": "http://arxiv.org/abs/2612.45662v1",
+      "authors": "G. T. Roberg-Clark",
+      "summary": "Inspired by recent work studying transport in tokamaks and stellarators, we construct a phenomenological model for ion temperature gradient (ITG) heat fluxes from nonlinear gyrokinetic simulations, which supposes a linear scaling…",
+      "question": "What is new, what evidence is shown, and what are the limitations?"
+    },
     {
       "title": "Detailed Design of a Runaway Electron Flux Probe for Measuring Runaway-Electron Parameters in Tokamaks",
       "date": "2026-12-28",
@@ -362,26 +402,6 @@
       "url": "http://arxiv.org/abs/2612.28230v1",
       "authors": "Junhao Liu, Guodong Yu, Hengqian Liu et al.",
       "summary": "Modern stellarator optimization typically imposes stellarator symmetry to reduce the number of degrees of freedom required to describe the three-dimensional plasma boundary. However, stellarator symmetry is not a necessary conditi…",
-      "question": "What is new, what evidence is shown, and what are the limitations?"
-    },
-    {
-      "title": "Gyrokinetics in an inhomogeneous solar wind",
-      "date": "2026-12-17",
-      "field": "Simulation",
-      "level": "Preprint · check review status",
-      "url": "http://arxiv.org/abs/2612.28228v1",
-      "authors": "Vincent David, Toby Adkins, Jonathan Squire et al.",
-      "summary": "How turbulent heating is partitioned in weakly collisional plasmas remains an open question. Despite extensive efforts to predict the ion-to-electron and perpendicular-to-parallel heating ratios in the solar wind and other astroph…",
-      "question": "What is new, what evidence is shown, and what are the limitations?"
-    },
-    {
-      "title": "From Quasisymmetry Rigidity to a Penalty Theory for Magnetic-Axis Design",
-      "date": "2026-12-17",
-      "field": "Plasma physics",
-      "level": "Preprint · check review status",
-      "url": "http://arxiv.org/abs/2612.28015v1",
-      "authors": "Li Hengyu",
-      "summary": "The Quasisymmetry Rigidity Theorem excludes noncircular magnetic axes in a class of toroidal equilibria with exact strong quasisymmetry. We study the quantitative design problem that arises when a noncircular axis is prescribed an…",
       "question": "What is new, what evidence is shown, and what are the limitations?"
     }
   ]
