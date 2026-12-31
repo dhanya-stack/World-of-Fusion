@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T11:01:55Z",
+  "updated": "2026-12-31T21:25:25Z",
   "source_note": "Automated aggregator; article titles and abstracts link to original publishers. Verify claims independently.",
   "news": [
     {
@@ -13,6 +13,26 @@
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
+      "title": "China’s 49,600-pound SWORD plasma device boosts particle flux 10× for fusion reactor testing - Interesting Engineering",
+      "date": "2026-12-30",
+      "region": "Asia",
+      "tag": "Plasma",
+      "source": "Interesting Engineering",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQWRsc0syT3F4MGNxLU1QNW5ObFV5eDc1aUp2eXdvdlZZaU5HX05wU1M4bFlZdERfOTRhaVB1MVhSajFLX1RfbmlWMTNqem9DQUdLeW9kU2NOekpmbzJpUzk0bG5YclloMmF4QlVjbXl0eXg5Smc3cnhnXzBGRU9oUEZxcmdzRUNPOGxJ?oc=5",
+      "summary": "China’s 49,600-pound SWORD plasma device boosts particle flux 10× for fusion reactor testing Interesting Engineering",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
+      "title": "A Novel Path to Self-Heating Plasma for Fusion Ignition - Department of Energy (.gov)",
+      "date": "2026-12-21",
+      "region": "Global",
+      "tag": "Plasma",
+      "source": "Department of Energy (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUWNqZHlWVXhHUVdTZzRWekU4Q1dJaHRzMTdqZV9NNmx2Y1B3b2JpSjVvSlhHcGNfSDNrNGZBSGJCWUZ6Q3pvQm5sQkZCQlZuZ1lYQzQ4cWo1aVpwRFEwamE2ckMyLTJWT2JIeDByNFJrYTFwdWdWb1Q4NmZ0aklWdGxaS2ZXcl9udGpmVVp3MFFiMmc4?oc=5",
+      "summary": "A Novel Path to Self-Heating Plasma for Fusion Ignition Department of Energy (.gov)",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
       "title": "Chinese Fusion Reactor Breaks 23-Year-Old Record – It Can Hold Plasma Discharge For 19,835 Seconds - IFLScience",
       "date": "2026-12-18",
       "region": "Global",
@@ -23,6 +43,16 @@
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
+      "title": "Lattice-structured neutron management for compact D+D fusion sources: material-conditioned source terms, - Nature",
+      "date": "2026-12-18",
+      "region": "Global",
+      "tag": "Materials",
+      "source": "Nature",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE41UXBnTG1FX1pXUWxuQ2pSS191bnB4Q29nanJPck12SVQwYklpS3dPNmRFY21ELVJESUxvVWpRQi0xZFV4TXhDSjhyckg2c3Bkb2hxWVFxU3FYV0xScHdZ?oc=5",
+      "summary": "Lattice-structured neutron management for compact D+D fusion sources: material-conditioned source terms, Nature",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
       "title": "Nuclear fusion record smashed as Chinese company sustains superhot plasma for 5.5 hours - Live Science",
       "date": "2026-12-17",
       "region": "Global",
@@ -30,6 +60,26 @@
       "source": "Live Science",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNV19kekhhaGVxMzE2b0Z1cmNXXzJpa3FmWXo0eWpsWTZxWERFb2YzemtuaTNzWldzaHJ5MjBJNTVoNjV5ZkxJbE5ITkRHNXJKd1ZHMFM1R0tidFRLSzlSWFNNcTlJZDEzbEZ1TnpGRS1pLWJwV1pSOTA3V3N0aURBRm5MQUZmS3E1ZEdGdDBFQ25ZTW1TS2ZFY0dCSTNTTTdxcW8tMG80bGFiMzF4TUhQcEk1LW1FTnczYXpDV2J4QVIyQ2Q4bk54TklwaE9MQWNvQXVVM0hNRExoc28?oc=5",
       "summary": "Nuclear fusion record smashed as Chinese company sustains superhot plasma for 5.5 hours Live Science",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
+      "title": "Frontier supercomputer shines new light on the secret to self-heating fusion plasma - Phys.org",
+      "date": "2026-12-16",
+      "region": "Global",
+      "tag": "Plasma",
+      "source": "Phys.org",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRERVUEItdzFwUDMtcDJlWEdNelI0ZXZVLTB1bXpUQWFta2hFWlN3RDlRWjB4RGlEbEowNDh3bFZuQmh4VWphWnNZZzRaQ0lwQUdhVjNfc1FTRWNUZzc5SzJfTDhMOG05M2RrUUtIVG1aS3o5bThtMmhDOWhPaHhyZFBaMW4?oc=5",
+      "summary": "Frontier supercomputer shines new light on the secret to self-heating fusion plasma Phys.org",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
+      "title": "Japan Passes Fusion Energy Promotion Act - Fusion Industry Association",
+      "date": "2026-12-15",
+      "region": "Asia",
+      "tag": "Global news",
+      "source": "Fusion Industry Association",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOLVpmVnd3QjJ6WXBWS1ZjejRvaGhydjlXNUIwNUZhV19MeEVGeWlrcTJhYkNQWndxZG9ObUxOeXdGTUJqaTV3dnlFX1k1WDRhZ3VtUU14ak4xQVdpLVd5dEZxVFZvQ2ZsMjZTaFItTkhsMFR1UVRQcXFva3RhRnNPQzZ0bjd4a1B6aThR?oc=5",
+      "summary": "Japan Passes Fusion Energy Promotion Act Fusion Industry Association",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -53,6 +103,16 @@
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
+      "title": "EU spreads fusion energy bets beyond ITER - Science|Business",
+      "date": "2026-12-10",
+      "region": "Europe · Global",
+      "tag": "Global news",
+      "source": "Science|Business",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTTAybF8zbTNGcmdidjUxcG1fSUFYR1AxcFZKT09YYzFFOFZWbEhfMzluVkVKbmF0bFQweWduZFIySzUxdW5saFF6dUo5aE43eHp5a1FnWnVhdmFVVTFtd2NSTmd5dWNVVFhEcHhrWjZxTEtBaVhYbXZ2SnZOaVc5eVR6cmxqWGV5NFViRW1WMlpMM28?oc=5",
+      "summary": "EU spreads fusion energy bets beyond ITER Science|Business",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
       "title": "Europe unveils its first fusion energy strategy - ITER",
       "date": "2026-12-10",
       "region": "Europe · Global",
@@ -60,16 +120,6 @@
       "source": "ITER",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE91Z3gzd0d1Mzg2ZHJsaVpqOUJxRG94VXF1SEhCcWc2ekZ2NjV0T2d1b19nREsyanNveE9EMzFsR0UxVDZqZ1RFQ2JqMmFOb3FaYWJxOVg4bkFfckNiRXJabTV0UjJVUlhuWGtUWEtqcFJ3TWRlZDdR?oc=5",
       "summary": "Europe unveils its first fusion energy strategy ITER",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
-      "title": "China’s HH70 fusion reactor claims record 11,339-second plasma run - Interesting Engineering",
-      "date": "2026-12-08",
-      "region": "Asia",
-      "tag": "Plasma",
-      "source": "Interesting Engineering",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaWpzSkE0U0loYlRtbjhhaDlRUzVBYjRnS1NjZE1tc1ZLMkRvRTlkQWRmc3FDZVZuMUZ4eEtzZVR0a0g4UjhjejNxYTBXamV0Z29oeUVVNVA3Ykg2NXB5LXFJMnF5dlRkRmMwTm5WVmVFNEcyWlFRaFRNS1BwMW1HLXpscFZGdDhvNVM3Zzdn?oc=5",
-      "summary": "China’s HH70 fusion reactor claims record 11,339-second plasma run Interesting Engineering",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -100,6 +150,46 @@
       "source": "Science Daily",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1BZHBmNVp4VmtCS01ZUTlTNlF2WEJIOTYzYnNYUHY5SW9BNGFramE1NkV6c1VGdzFGNnEtZXR5aHJQU2NKaTdkRVlNcm5jRVBscFBFdVE4OHJET0Q0Rmc3aDJXbjRfZHRrN3ZJTDd5SQ?oc=5",
       "summary": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth Science Daily",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
+      "title": "Fusion energy: EU leads research, China drives innovation, the US tops investments - EU Science Hub",
+      "date": "2026-12-03",
+      "region": "Asia",
+      "tag": "Policy",
+      "source": "EU Science Hub",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTWFSOWVVX3BGRTVsVEoySTNuOGZUOGFDRXVBaWp5QklQLTRTTkNjQk1zZ1NRODhuVzhiUzZKbTlCUEdFRjEycEMwc2U0VnF5OU16QmhFMjBnZzNqcHlfVldXTVNxMDVyR09ZME44VjQ4bzd6VHhsNW9PVmsxY0ZETnZ2SFN3eWMxdFppVURHUXFsTmhScE16WWpHZTczRFU2cVRiVS1WbTRvTjVSMEN2QlJkVXZCV3JxTDVFLU9LeGpzS0RPU19hM3ZrWGc1N2VuYURxOWtTTXdSTXVkZGw3cEJkdmNYSGtZ?oc=5",
+      "summary": "Fusion energy: EU leads research, China drives innovation, the US tops investments EU Science Hub",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
+      "title": "Record-breaking 6-tesla US magnet could unlock next-gen fusion reactors, colliders - Interesting Engineering",
+      "date": "2026-12-03",
+      "region": "North America",
+      "tag": "Magnets",
+      "source": "Interesting Engineering",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcGpBMWNTSFFMMFNFYmJ1Wk9VekxDZG02T0lHcVIxaHhsY2ZLZXltMl8xdUp2SUZWS19TT3VlOWdZQXFNbGxoUG42ejJxMUZUZ2JUYUlLdUJ5OWswWnNGRnFIbEhrcUdtNHpPLXdybjNZd01GUzFreW9yMnhuUkFub1ZzWU5Jdw?oc=5",
+      "summary": "Record-breaking 6-tesla US magnet could unlock next-gen fusion reactors, colliders Interesting Engineering",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
+      "title": "US firm advances fusion technology with improved plasma stability - Interesting Engineering",
+      "date": "2026-12-02",
+      "region": "North America",
+      "tag": "Plasma",
+      "source": "Interesting Engineering",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE93ek5DelBRLXEyWDhnNVpTelJjcGxDTFlXMEF1YXBZMFNCaGRvaUp2SEVMZnFUTWU0Y0JqVkFKeWlyNlR2VkdFMHd2cGNzSzh2T2lKR0I1elVEZGRZVmgyTWo2Y2NxbV94LVdfbnp0VTU5eXlaWk8ySFNEUEF1QQ?oc=5",
+      "summary": "US firm advances fusion technology with improved plasma stability Interesting Engineering",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
+      "title": "FIA Welcomes First-Ever EU Fusion Strategy: Time To Build Europe's Next Clean Energy Industry - Fusion Industry Association",
+      "date": "2026-12-02",
+      "region": "Europe · Global",
+      "tag": "Global news",
+      "source": "Fusion Industry Association",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQ0F4eFdnWTRDcmM2TUhDblRUeFRRdTJGVXQ2bVNrZVdrOHRrUlVkR0dfSWZTMVYtVUZNUnY2b3pRWWROSFhuMjEtUlQ0V01Kb3d2S2toRmdNdkVEWVJ5Q0hBSXdCTnpSaG1MNzFRZ01nczVfeFZiNEJCZ21XcTFaa3BYakNnZEJYdk9JazhCMnZiOGpHVXRMY1p3cmRmWE11TC0ySG9MVm5oNkVMUElINFgzM3FPU3VxRm9kQU9JNEVQMENFTmNreDF3THlzRHc?oc=5",
+      "summary": "FIA Welcomes First-Ever EU Fusion Strategy: Time To Build Europe's Next Clean Energy Industry Fusion Industry Association",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
