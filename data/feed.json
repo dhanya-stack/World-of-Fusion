@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T21:25:25Z",
+  "updated": "2027-01-01T11:11:02Z",
   "source_note": "Automated aggregator; article titles and abstracts link to original publishers. Verify claims independently.",
   "news": [
     {
@@ -10,26 +10,6 @@
       "source": "Interesting Engineering",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5IcGtrUWxDc2tQcmJoNWpQbXNMNTNrVEl2RzlOWkhnUlB2eF9xaEVDNmo5NExkNE83aWRLSlNHdDNyOFEtUjVIcVBxcDk4MGpnRW9uWEc3bW5tbWphM1I1R3EtOWU2cGRJa0s1c3V6LXdhSm9icVkxYlVB?oc=5",
       "summary": "Chinese firm achieves First Plasma on Nova-1 nuclear fusion prototype Interesting Engineering",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
-      "title": "China’s 49,600-pound SWORD plasma device boosts particle flux 10× for fusion reactor testing - Interesting Engineering",
-      "date": "2026-12-30",
-      "region": "Asia",
-      "tag": "Plasma",
-      "source": "Interesting Engineering",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQWRsc0syT3F4MGNxLU1QNW5ObFV5eDc1aUp2eXdvdlZZaU5HX05wU1M4bFlZdERfOTRhaVB1MVhSajFLX1RfbmlWMTNqem9DQUdLeW9kU2NOekpmbzJpUzk0bG5YclloMmF4QlVjbXl0eXg5Smc3cnhnXzBGRU9oUEZxcmdzRUNPOGxJ?oc=5",
-      "summary": "China’s 49,600-pound SWORD plasma device boosts particle flux 10× for fusion reactor testing Interesting Engineering",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
-      "title": "A Novel Path to Self-Heating Plasma for Fusion Ignition - Department of Energy (.gov)",
-      "date": "2026-12-21",
-      "region": "Global",
-      "tag": "Plasma",
-      "source": "Department of Energy (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUWNqZHlWVXhHUVdTZzRWekU4Q1dJaHRzMTdqZV9NNmx2Y1B3b2JpSjVvSlhHcGNfSDNrNGZBSGJCWUZ6Q3pvQm5sQkZCQlZuZ1lYQzQ4cWo1aVpwRFEwamE2ckMyLTJWT2JIeDByNFJrYTFwdWdWb1Q4NmZ0aklWdGxaS2ZXcl9udGpmVVp3MFFiMmc4?oc=5",
-      "summary": "A Novel Path to Self-Heating Plasma for Fusion Ignition Department of Energy (.gov)",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -63,6 +43,16 @@
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
+      "title": "Global Leaders Highlight Fusion Energy at the 2026 G20 Summit - Fusion Industry Association",
+      "date": "2026-12-16",
+      "region": "North America",
+      "tag": "Global news",
+      "source": "Fusion Industry Association",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdG93MmV3SkpLSUFRYm5vNFZQUFJjRDY2c19xRGg4M2tTaWx4Z1FTb09yV2VVdk1QYlhvRDN4TjlSMnhFWm53VGVmZ0ZGY2Q0RzRwU2ZuMkppQWQyZWY1TVE0WGJpOVdkTFNZRXNmVEFhaXRCdnI5WVUzeS1PV2xVTWhfX2NIY2lqTEVLeFZFdm4xNk9oM2hqXzkzYWdobERMb2c2dXlETQ?oc=5",
+      "summary": "Global Leaders Highlight Fusion Energy at the 2026 G20 Summit Fusion Industry Association",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
       "title": "Frontier supercomputer shines new light on the secret to self-heating fusion plasma - Phys.org",
       "date": "2026-12-16",
       "region": "Global",
@@ -83,6 +73,16 @@
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
+      "title": "Moving inside to move forward - ITER",
+      "date": "2026-12-15",
+      "region": "Europe · Global",
+      "tag": "Global news",
+      "source": "ITER",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBUbURYV3hJdUstcFc0ZlJRNGRfeF9jUDU4a2hiRHR2bVlQSW9qZFhmRzNPWGM3NDROUF9jNjRQbFUtdmZWaWs4eG9PNzNzNWxpVWd6VnJYdjdJZURuZ0dhRF9EaGVYM1p5b3c?oc=5",
+      "summary": "Moving inside to move forward ITER",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
       "title": "US deploys 160 NVIDIA GPUs and quantum links for nuclear fusion - Interesting Engineering",
       "date": "2026-12-14",
       "region": "North America",
@@ -90,16 +90,6 @@
       "source": "Interesting Engineering",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBTWU04djdnWHl6bmpTSU51cGJYa3BERXlLaGpqckZXMGdfZDVwWUVsNDQySks1YjZ6aVZZc2NKcy01TVhPRHlOZnczN1ZiNlFuc2poOE5Xc3pTakVONDlJbWFTeWE2aHktSml2YnlUbmhxWHF4Z193?oc=5",
       "summary": "US deploys 160 NVIDIA GPUs and quantum links for nuclear fusion Interesting Engineering",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
-      "title": "China’s fusion reactor sets world record for 19,835 seconds plasma run - Interesting Engineering",
-      "date": "2026-12-13",
-      "region": "Asia",
-      "tag": "Plasma",
-      "source": "Interesting Engineering",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZ3R4UkJiSDhwR3V5UlA1TktGQ2pTWmNNV2FVMDlHN1RQRTlOWkhWQkdiN3c1a0w1d3FNQ2t0eXh0NmMzRE53SVd4a3dwZ01aa2M0bzduSHIzR2htNlJuVGFwdDhpMGRzb09KZjhJMGtDcDN5MVc0aGhRY1U1VjNCSUxNZDBjTWM?oc=5",
-      "summary": "China’s fusion reactor sets world record for 19,835 seconds plasma run Interesting Engineering",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -173,26 +163,6 @@
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
-      "title": "US firm advances fusion technology with improved plasma stability - Interesting Engineering",
-      "date": "2026-12-02",
-      "region": "North America",
-      "tag": "Plasma",
-      "source": "Interesting Engineering",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE93ek5DelBRLXEyWDhnNVpTelJjcGxDTFlXMEF1YXBZMFNCaGRvaUp2SEVMZnFUTWU0Y0JqVkFKeWlyNlR2VkdFMHd2cGNzSzh2T2lKR0I1elVEZGRZVmgyTWo2Y2NxbV94LVdfbnp0VTU5eXlaWk8ySFNEUEF1QQ?oc=5",
-      "summary": "US firm advances fusion technology with improved plasma stability Interesting Engineering",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
-      "title": "FIA Welcomes First-Ever EU Fusion Strategy: Time To Build Europe's Next Clean Energy Industry - Fusion Industry Association",
-      "date": "2026-12-02",
-      "region": "Europe · Global",
-      "tag": "Global news",
-      "source": "Fusion Industry Association",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQ0F4eFdnWTRDcmM2TUhDblRUeFRRdTJGVXQ2bVNrZVdrOHRrUlVkR0dfSWZTMVYtVUZNUnY2b3pRWWROSFhuMjEtUlQ0V01Kb3d2S2toRmdNdkVEWVJ5Q0hBSXdCTnpSaG1MNzFRZ01nczVfeFZiNEJCZ21XcTFaa3BYakNnZEJYdk9JazhCMnZiOGpHVXRMY1p3cmRmWE11TC0ySG9MVm5oNkVMUElINFgzM3FPU3VxRm9kQU9JNEVQMENFTmNreDF3THlzRHc?oc=5",
-      "summary": "FIA Welcomes First-Ever EU Fusion Strategy: Time To Build Europe's Next Clean Energy Industry Fusion Industry Association",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
       "title": "16th ITER International School announced in India: \"Tokamaks as Fusion Reactors\" - ITER",
       "date": "2026-11-30",
       "region": "Asia",
@@ -234,6 +204,66 @@
     }
   ],
   "papers": [
+    {
+      "title": "A ridge basis for inverse MHD equilibrium calculations with sharp plasma boundaries",
+      "date": "2026-12-31",
+      "field": "Materials",
+      "level": "Preprint · check review status",
+      "url": "http://arxiv.org/abs/2612.51088v1",
+      "authors": "Siena Hurwitz, Matt Landreman",
+      "summary": "The separatrix of a toroidal fusion plasma bounds the region that ideal MHD equilibria describe and plays a key role in divertor behavior. Even so, inverse equilibrium solvers such as VMEC and DESC struggle to model the sharp ridg…",
+      "question": "What is new, what evidence is shown, and what are the limitations?"
+    },
+    {
+      "title": "Axis-following equilibria in DESC: toroidal helices and a rotational-transform surrogate",
+      "date": "2026-12-31",
+      "field": "Stellarator",
+      "level": "Preprint · check review status",
+      "url": "http://arxiv.org/abs/2612.51011v1",
+      "authors": "Nadav Snir, Ori Saporta-Katz, Nimrod Tripto et al.",
+      "summary": "Toroidal-helix stellarators, in which a compact plasma winds around a helical magnetic axis, obtain a large rotational transform from axis torsion. We study twisted designs, which add rotating elliptical cross-sections and reach h…",
+      "question": "What is new, what evidence is shown, and what are the limitations?"
+    },
+    {
+      "title": "Collisional-radiative rate coefficients of molecular hydrogen and its isotopologues for edge-plasma modelling",
+      "date": "2026-12-31",
+      "field": "Plasma physics",
+      "level": "Preprint · check review status",
+      "url": "http://arxiv.org/abs/2612.50495v1",
+      "authors": "Seiki Saito",
+      "summary": "For models of the edge plasma of magnetic-confinement fusion reactors, we provide collisional-radiative rate coefficients for the destruction of H$_2$ in its vibrational and rotational levels $(v,J)$ and of HD, D$_2$, HT, DT and T…",
+      "question": "What is new, what evidence is shown, and what are the limitations?"
+    },
+    {
+      "title": "Transitions from high to low transport and spontaneous imbalance in interchange-driven Alfvénic turbulence",
+      "date": "2026-12-31",
+      "field": "Simulation",
+      "level": "Preprint · check review status",
+      "url": "http://arxiv.org/abs/2612.50387v1",
+      "authors": "William A. Clarke, Alexander A. Schekochihin, Toby Adkins et al.",
+      "summary": "We study a fluid model of the buoyancy-driven dynamics of an unstably stratified, magnetised plasma, which describes both a magnetically confined $Z$-pinch and a magnetically threaded atmosphere under gravity. We derive its equati…",
+      "question": "What is new, what evidence is shown, and what are the limitations?"
+    },
+    {
+      "title": "Generalized Drift-Kinetic Theory of Magnetic Islands with Finite-Width Chaotic Layer",
+      "date": "2026-12-31",
+      "field": "Simulation",
+      "level": "Preprint · check review status",
+      "url": "http://arxiv.org/abs/2612.49955v1",
+      "authors": "V. E. Khavin, A. V. Dudkovskaia, D. M. Orlov",
+      "summary": "The growth of a neoclassical tearing mode depends on how much of the pressure gradient survives across the magnetic island. Near the island separatrix, overlapping secondary island chains can form a layer of chaotic field lines, w…",
+      "question": "What is new, what evidence is shown, and what are the limitations?"
+    },
+    {
+      "title": "Tracer Diffusion in Strongly Coupled Plasmas",
+      "date": "2026-12-31",
+      "field": "Simulation",
+      "level": "Preprint · check review status",
+      "url": "http://arxiv.org/abs/2612.49658v1",
+      "authors": "Matt E Caplan, Nevin T Smith",
+      "summary": "Diffusion coefficients of trace ions in dense plasmas are used for modeling transport in astrophysics and fusion, but no general theory exists at strong coupling. We argue that a practical solution follows from simple theory where…",
+      "question": "What is new, what evidence is shown, and what are the limitations?"
+    },
     {
       "title": "Disruption-induced sideways forces in tokamaks with multiple resistive walls",
       "date": "2026-12-30",
@@ -392,66 +422,6 @@
       "url": "http://arxiv.org/abs/2612.32637v1",
       "authors": "Jan Scheffel",
       "summary": "An analytical model for the particle confinement time of plasma cusps, including the Novatron configuration, is presented. Owing to the magnetic field nulls, confinement is determined by the combined effects of effusion and diffus…",
-      "question": "What is new, what evidence is shown, and what are the limitations?"
-    },
-    {
-      "title": "The R-Matrix Method: Future Applications for Laboratory and Astrophysical Plasma Sources",
-      "date": "2026-12-18",
-      "field": "Simulation",
-      "level": "Preprint · check review status",
-      "url": "http://arxiv.org/abs/2612.31044v1",
-      "authors": "Anil K. Pradhan, Sultana N. Nahar, Man Mohan et al.",
-      "summary": "R-matrix method has long been employed as a powerful and versatile approach to treat a variety of atomic processes. Its main application has been in spectral analysis and modeling of astrophysical and laboratory sources. We descri…",
-      "question": "What is new, what evidence is shown, and what are the limitations?"
-    },
-    {
-      "title": "Inhomogeneous Doppler Shift Facilitates the Collapse of Turbulent Transport in H-mode Pedestals",
-      "date": "2026-12-18",
-      "field": "Simulation",
-      "level": "Preprint · check review status",
-      "url": "http://arxiv.org/abs/2612.31019v1",
-      "authors": "Baptiste J. Frei, Roberto Bilato, Wladimir Zholobenko et al.",
-      "summary": "Full-f gyrokinetic simulations of the ASDEX Upgrade H-mode show that the edge ion heat flux collapses through the cross phase, not the amplitude, while eddy decorrelation stays weak despite the strong ExB shear. The cross phase co…",
-      "question": "What is new, what evidence is shown, and what are the limitations?"
-    },
-    {
-      "title": "Mitigating Laser-Plasma Instabilities in Two-Color Light via Shared Langmuir Wave Decay and Cascaded Two-Ion Decay",
-      "date": "2026-12-18",
-      "field": "Simulation",
-      "level": "Preprint · check review status",
-      "url": "http://arxiv.org/abs/2612.31004v1",
-      "authors": "Deji Liu, Qing Wang, Z. Gong et al.",
-      "summary": "Effective control of laser-plasma instabilities is essential for high-gain laser fusion. Using Vlasov-Maxwell simulations of a low-density plasma, we identify two novel nonlinear cross-channel coupling mechanisms, shared Langmuir…",
-      "question": "What is new, what evidence is shown, and what are the limitations?"
-    },
-    {
-      "title": "Impact of profile effects on yield ratios from shock driven DT$^{3}$He-gas-filled inertial confinement fusion implosions",
-      "date": "2026-12-18",
-      "field": "Simulation",
-      "level": "Preprint · check review status",
-      "url": "http://arxiv.org/abs/2612.30965v1",
-      "authors": "Maria Gatu Johnson, Brian Appelbe, Chad Forrest et al.",
-      "summary": "Hydrodynamic profile effects represent the impact of spatially and temporally varying implosion ion temperature (T$_{ion}$) and density on nuclear reaction yields from an inertial confinement fusion (ICF) implosion. If the ratio o…",
-      "question": "What is new, what evidence is shown, and what are the limitations?"
-    },
-    {
-      "title": "Analytic three-dimensional toroidal MHD equilibria with non-parallel flow",
-      "date": "2026-12-18",
-      "field": "Stellarator",
-      "level": "Preprint · check review status",
-      "url": "http://arxiv.org/abs/2612.30621v1",
-      "authors": "D. A. Kaltsas, A. Evangelias, A. Kuiroukidis et al.",
-      "summary": "We construct exact, non-axisymmetric, three-dimensional (3D) magnetohydrodynamic equilibria with isotropic pressure, nested toroidal magnetic surfaces and incompressible flows non-parallel to the magnetic field. The construction e…",
-      "question": "What is new, what evidence is shown, and what are the limitations?"
-    },
-    {
-      "title": "FreeGSNKE-JAX: A differentiable framework for free-boundary plasma equilibrium calculations on CPUs and GPUs",
-      "date": "2026-12-17",
-      "field": "Plasma physics",
-      "level": "Preprint · check review status",
-      "url": "http://arxiv.org/abs/2612.31791v1",
-      "authors": "Ubaid Ali Qadri, Nicola Amorisco, George K. Holt et al.",
-      "summary": "Free-boundary Grad--Shafranov equilibrium calculations underpin many aspects of tokamak design, equilibrium reconstruction, plasma control, and scenario development. We present \\textsc{FreeGSNKE-JAX}, a differentiable and hardware…",
       "question": "What is new, what evidence is shown, and what are the limitations?"
     }
   ]
