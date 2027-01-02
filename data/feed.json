@@ -1,7 +1,17 @@
 {
-  "updated": "2027-01-01T21:42:13Z",
+  "updated": "2027-01-02T10:27:52Z",
   "source_note": "Automated aggregator; article titles and abstracts link to original publishers. Verify claims independently.",
   "news": [
+    {
+      "title": "Seoul National University builds compact VEST tokamak to advance fusion - DongA Science",
+      "date": "2027-01-01",
+      "region": "Global",
+      "tag": "Plasma",
+      "source": "DongA Science",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1hTXoxY1IwVkJQUWN3YnVtbHVEcWFzYWl0bS1CYmRCUzZya3ZMTUJua25zalZZbTNUSDBvSU8yb2xndE1La0N2dnhsREd1cVhteWlyRQ?oc=5",
+      "summary": "Seoul National University builds compact VEST tokamak to advance fusion DongA Science",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
     {
       "title": "AI-powered approach could unlock more powerful magnets for fusion energy - MIT News",
       "date": "2026-12-31",
@@ -60,6 +70,16 @@
       "source": "Fusion Industry Association",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdG93MmV3SkpLSUFRYm5vNFZQUFJjRDY2c19xRGg4M2tTaWx4Z1FTb09yV2VVdk1QYlhvRDN4TjlSMnhFWm53VGVmZ0ZGY2Q0RzRwU2ZuMkppQWQyZWY1TVE0WGJpOVdkTFNZRXNmVEFhaXRCdnI5WVUzeS1PV2xVTWhfX2NIY2lqTEVLeFZFdm4xNk9oM2hqXzkzYWdobERMb2c2dXlETQ?oc=5",
       "summary": "Global Leaders Highlight Fusion Energy at the 2026 G20 Summit Fusion Industry Association",
+      "why": "Aggregation: check the original reporting and publication date."
+    },
+    {
+      "title": "Frontier supercomputer shines new light on the secret to self-heating fusion plasma - Phys.org",
+      "date": "2026-12-16",
+      "region": "Global",
+      "tag": "Plasma",
+      "source": "Phys.org",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRERVUEItdzFwUDMtcDJlWEdNelI0ZXZVLTB1bXpUQWFta2hFWlN3RDlRWjB4RGlEbEowNDh3bFZuQmh4VWphWnNZZzRaQ0lwQUdhVjNfc1FTRWNUZzc5SzJfTDhMOG05M2RrUUtIVG1aS3o5bThtMmhDOWhPaHhyZFBaMW4?oc=5",
+      "summary": "Frontier supercomputer shines new light on the secret to self-heating fusion plasma Phys.org",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
@@ -140,26 +160,6 @@
       "source": "Science Daily",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1BZHBmNVp4VmtCS01ZUTlTNlF2WEJIOTYzYnNYUHY5SW9BNGFramE1NkV6c1VGdzFGNnEtZXR5aHJQU2NKaTdkRVlNcm5jRVBscFBFdVE4OHJET0Q0Rmc3aDJXbjRfZHRrN3ZJTDd5SQ?oc=5",
       "summary": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth Science Daily",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
-      "title": "Fusion energy: EU leads research, China drives innovation, the US tops investments - EU Science Hub",
-      "date": "2026-12-03",
-      "region": "Asia",
-      "tag": "Policy",
-      "source": "EU Science Hub",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTWFSOWVVX3BGRTVsVEoySTNuOGZUOGFDRXVBaWp5QklQLTRTTkNjQk1zZ1NRODhuVzhiUzZKbTlCUEdFRjEycEMwc2U0VnF5OU16QmhFMjBnZzNqcHlfVldXTVNxMDVyR09ZME44VjQ4bzd6VHhsNW9PVmsxY0ZETnZ2SFN3eWMxdFppVURHUXFsTmhScE16WWpHZTczRFU2cVRiVS1WbTRvTjVSMEN2QlJkVXZCV3JxTDVFLU9LeGpzS0RPU19hM3ZrWGc1N2VuYURxOWtTTXdSTXVkZGw3cEJkdmNYSGtZ?oc=5",
-      "summary": "Fusion energy: EU leads research, China drives innovation, the US tops investments EU Science Hub",
-      "why": "Aggregation: check the original reporting and publication date."
-    },
-    {
-      "title": "Record-breaking 6-tesla US magnet could unlock next-gen fusion reactors, colliders - Interesting Engineering",
-      "date": "2026-12-03",
-      "region": "North America",
-      "tag": "Magnets",
-      "source": "Interesting Engineering",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcGpBMWNTSFFMMFNFYmJ1Wk9VekxDZG02T0lHcVIxaHhsY2ZLZXltMl8xdUp2SUZWS19TT3VlOWdZQXFNbGxoUG42ejJxMUZUZ2JUYUlLdUJ5OWswWnNGRnFIbEhrcUdtNHpPLXdybjNZd01GUzFreW9yMnhuUkFub1ZzWU5Jdw?oc=5",
-      "summary": "Record-breaking 6-tesla US magnet could unlock next-gen fusion reactors, colliders Interesting Engineering",
       "why": "Aggregation: check the original reporting and publication date."
     },
     {
